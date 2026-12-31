@@ -1,6 +1,10 @@
 # concept-microscope
 
-**On the hunt for swappable modules of knowledge.** ("I know kung fu.")
+**On the hunt for swappable modules of knowledge.**
+
+[![Neo in The Matrix: "I know kung fu"](https://media1.tenor.com/m/jZRuViU6JEYAAAAd/i-know-kung-fu-neo.gif)](https://tenor.com/view/i-know-kung-fu-neo-keanu-reeves-the-matrix-karate-gif-22197104)
+
+<sub>From The Matrix, via the film's official account on Tenor.</sub>
 
 Can a skill or a concept be found inside one model, and moved into another? This repository works toward that with small models on one laptop, in three steps:
 
