@@ -1,0 +1,13 @@
+# Log
+
+Newest last. Mistakes stay in.
+
+## 2026-12-31
+
+- Chose the question: how does a small model keep learning from its own checked experience without getting worse?
+- Read the closest paper in part (Lee et al. 2025). The basic self-training loop is already studied; measuring what gets forgotten appears open.
+- Pilot (seed 0): the model solves reversing and sorting up to 3 digits and nothing at 4. Added a few longer examples to the starting data.
+- **Mistake:** called a fall in 2-digit subtraction (54% to 36%) a first sign of the effect. It was back at 64% five rounds later. The rules now average the last five rounds over three seeds.
+- Fixed and committed the [rules for paper 01](papers/01-starved-skills/RULES.md) before running it.
+- **Mistake:** a trial run crashed when a round had nothing to train on. It now stops with a message.
+- Built the sorting game. Its first labels turned out to be easy to earn by luck: a random player is "associative" 69% of the time with 2 picks. Every label is now reported beside the random rate.

@@ -14,6 +14,8 @@ Can a skill or a concept be found inside one model, and moved into another? This
 
 Nothing here has established that knowledge comes in modules that can be swapped. That is the thing being hunted, and negative results are part of the record.
 
+**Start here:** [the story](STORY.md), [the roadmap](ROADMAP.md), [the log](LOG.md).
+
 ## Papers in progress
 
 | # | Question | State |
