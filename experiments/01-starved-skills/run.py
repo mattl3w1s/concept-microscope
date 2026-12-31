@@ -80,6 +80,8 @@ def run(arm, seed):
                 pool = tasks.natural(accepted, rng, count * 3 // 4) + starting(rng, count // 4)
             else:
                 pool = tasks.natural(accepted, rng, count)
+            if len(pool) != count:
+                raise SystemExit(f"run.py: {arm}-{seed} round {number}: nothing passed to train on")
             rng.shuffle(pool)
             for i in range(STEPS):
                 trainer.train([item for _, item in pool[i * lab.BATCH:(i + 1) * lab.BATCH]])
