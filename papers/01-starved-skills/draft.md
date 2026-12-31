@@ -1,6 +1,6 @@
 # With a perfect checker, does self-training still starve a model's weak skills?
 
-**Draft. No results yet. The rules of the test are not yet fixed.**
+**Draft. No results yet. [Rules of the first test](RULES.md).**
 
 ## Question
 

@@ -14,7 +14,7 @@ Nothing here has established that knowledge comes in modules that can be swapped
 
 | # | Question | State |
 |---|---|---|
-| 01 | [With a perfect checker, does self-training still starve a model's weak skills?](papers/01-starved-skills/draft.md) | calibrating |
+| 01 | [With a perfect checker, does self-training still starve a model's weak skills?](papers/01-starved-skills/draft.md) | [rules fixed](papers/01-starved-skills/RULES.md), running |
 | 02 | [Do true concepts carry across models where pseudoconcepts do not?](papers/02-concept-formation/draft.md) | question written |
 
 ## How we work
@@ -27,7 +27,7 @@ Nothing here has established that knowledge comes in modules that can be swapped
 ## Run it
 
     python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-    .venv/bin/python -B experiments/01-starved-skills/calibrate.py
+    .venv/bin/python -B experiments/01-starved-skills/run.py
     python3 -m unittest discover -s tests
 
 Written with AI assistance (Claude Code). Earlier learning experiments are in [openwaldo-lab](https://github.com/mattl3w1s/openwaldo-lab).
