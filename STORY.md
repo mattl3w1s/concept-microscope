@@ -7,7 +7,7 @@
 Before anything can be moved, it has to be learned and found. So the work goes in that order, with models small enough to watch every step on one laptop.
 
 1. **Learning.** A model practises, a perfect checker keeps its right answers, and it trains on those. Every example is correct, but the model gets right what it already knows. Do its weak skills get crowded out? **Crowded out of the training, yes; worse, no.** The hypothesis was wrong in this setup. ([paper 01](papers/01-starved-skills/draft.md))
-2. **Forming.** A model has to work out a rule from examples while a misleading clue also gives the right answer. Does it pass through a stage of looking like it understands? ([paper 02](papers/02-concept-formation/draft.md))
+2. **Forming.** A model has to work out a rule from examples while a misleading clue also gives the right answer. Does it pass through a stage of looking like it understands? **With mostly giveaway clues it looked like it understood, and never got further in 40,000 steps.** ([paper 02](papers/02-concept-formation/draft.md))
 3. **Finding and moving.** Is the real rule, and the shortcut, something we can read inside the model and carry to another one? (paper 03)
 
 The idea behind 02 is Vygotsky and Sakharov's blocks game, in which children seem to use a concept well before they have it.

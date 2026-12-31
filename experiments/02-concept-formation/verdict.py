@@ -11,7 +11,10 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 
 def log(share, seed):
-    return ROOT / f"runs/02/c{round(share * 100):02d}-{seed}/probes.jsonl"
+    """A finished run's log: the local run if there is one, else the committed copy."""
+    name = f"c{round(share * 100):02d}-{seed}"
+    local = ROOT / f"runs/02/{name}/probes.jsonl"
+    return local if local.exists() else ROOT / f"papers/02-concept-formation/results/{name}.jsonl"
 
 
 def rule_step(rows):

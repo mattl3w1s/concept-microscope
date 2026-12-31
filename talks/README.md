@@ -9,6 +9,6 @@ One deck, four parts, each able to stand alone as a short talk (open with plate 
 | III. Vygotsky | VIII–X | Sounding right and understanding can be told apart by breaking a coincidence | yes |
 | IV. The hunt | XI–XVII | Learn it, watch it form, find it, move it | first result in; the rest to come |
 
-**To fill in:** the shortcut curve (XVI), transfer between models (XVII).
+**To fill in:** transfer between models (XVII).
 
 **Check before presenting:** the paper figures are from preprints read in part. Plate XIII is a single pilot run.

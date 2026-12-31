@@ -18,7 +18,7 @@ DECK = ROOT / "runs/deck/project"
 OUT = ROOT / "posts/images"
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 FONT = "https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&display=swap"
-PLATES = ("cover", "converge", "key", "blocks", "stages", "pseudo", "program", "loop", "pilot", "chance", "result")
+PLATES = ("cover", "converge", "key", "blocks", "stages", "pseudo", "program", "loop", "pilot", "chance", "result", "shortcut")
 INK, PAPER, BLUE, OCHRE, RED = "#2B241C", "#F2E9D4", "#2F5A68", "#8A5E14", "#9A3B28"
 
 

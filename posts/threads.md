@@ -45,6 +45,19 @@ Drafts for the repository owner to edit and post. Nothing here has been posted. 
 
 3/ Lesson: a label about how a model thinks means little without the rate a coin-flipper gets.
 
+## 5. A clue that's too good
+
+1/ I gave tiny models a rule to work out from examples, plus a "cheat mark" that also gives the answer. Then I made the mark lie. 🧵
+`images/shortcut.png`
+
+2/ With the mark in a quarter of training or less, all 6 models learned the real rule. With it in three quarters or more, none of 6 did in 40,000 steps: perfect while the mark was honest, often fooled when it wasn't.
+
+3/ Vygotsky called that a pseudoconcept. I hoped to watch models grow out of it. A couple started to, but none got all the way in 40,000 steps.
+
+4/ One thing I didn't settle: whether a little clue slows learning. The three runs disagree. Also my own test for the "stage" was worded badly, and the write-up says how.
+
+5/ Small models, one kind of clue, one laptop. Code, rules and logs: github.com/mattl3w1s/concept-microscope (built with AI assistance)
+
 ## 4. Break the coincidence (for teachers too)
 
 1/ A child calls every tall red block a "dax" and is right every time. Do they understand "dax"?

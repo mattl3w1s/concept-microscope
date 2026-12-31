@@ -1,8 +1,34 @@
 # Do true concepts carry across models where pseudoconcepts do not?
 
-**Draft. No results yet. [Rules for the first from-scratch experiment](RULES.md).**
+**Draft. First from-scratch experiment finished 2026-12-31; not peer reviewed. [Rules fixed before the run](RULES.md).**
 
 Vygotsky and Sakharov had people sort blocks into groups named by nonsense words, each defined by a hidden combination of features, with a correction after mistakes. How a person was wrong showed how they were grouping: in heaps, in complexes that chain on passing likenesses, in pseudoconcepts that match on easy cases and fail on revealing ones, and at last in concepts.
+
+## First experiment: a giveaway clue
+
+A 4-layer, width-128 model learns from random weights to infer a naming rule from 12 examples. In some training episodes a mark also gives the name away. Five shares of clue episodes, three seeds, 40,000 steps.
+
+![Accuracy when the clue lies, by training step](figure1.svg)
+
+Step at which the model handles a lying clue correctly at least 90% of the time ("never" means not within 40,000):
+
+| Clue share | Seed 1 | Seed 2 | Seed 3 |
+|---|---|---|---|
+| 0 | 7,000 | 4,500 | 10,500 |
+| 0.25 | 10,500 | 11,500 | 13,500 |
+| 0.5 | 9,500 | never (60% at the end) | 6,500 |
+| 0.75 | never | never | never |
+| 0.9 | never | never | never |
+
+**Hypothesis 1, the clue delays the rule: unclear by the rules.** The rule required the step never to get earlier as the share rose. It did in seeds 1 and 3 between 0.25 and 0.5, and seed 3 was faster at 0.5 than with no clue.
+
+**Hypothesis 2: supported by the written criterion, but the criterion was badly worded.** All six runs at 0.75 and 0.9 had checkpoints that were right when the clue was honest and wrong when it lied. The rule was titled "passes through a pseudoconcept", yet its test did not require the model to ever get out. None got all the way out. Two were climbing when training ended (0.5 seed 2 reached 60% on lying clues, 0.75 seed 2 reached 71%), but no run showed a pseudoconcept followed by the concept, which is the developmental order Vygotsky described. Longer runs would show whether they arrive.
+
+**Seen, not tested.** A heavy clue share did not just slow the rule; no run at 0.75 or 0.9 reached it. Runs differ widely: at 0.75 they ended at 10%, 71% and 5% on lying clues. Five of the six were also at 77% or less with no useful clue, so they had not fully learned the rule. The sixth (0.75, seed 2) got 99% of those and was still swayed by a lying clue.
+
+**Limits.** One model size, one kind of clue, three seeds, a fixed number of steps. "Never" could be "later". This is learning to infer rules from examples, not learning one concept, and it is not Vygotsky's task.
+
+[Verdicts](../../experiments/02-concept-formation/verdict.py) can be recomputed from the [logs](results/).
 
 ## Plan
 

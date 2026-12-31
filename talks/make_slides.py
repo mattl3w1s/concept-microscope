@@ -197,13 +197,13 @@ slide("pseudo", head("PART III · CATCHING A PSEUDOCONCEPT", "Break the coincide
   "Shortcut learning is well known in machine learning. What Vygotsky adds is a developmental order to look for.")
 
 # ---------- Part IV
-flow = [("Learn","Practise, keep what checks out, train on it.",AMBER,"tested once"),("Form","Catch the moment a rule replaces a shortcut.",ROSE,"designed"),("Find","Read the concept inside the model.",TEAL,"ahead"),("Move","Carry it into another model.",PAPER,"ahead")]
+flow = [("Learn","Practise, keep what checks out, train on it.",AMBER,"tested once"),("Form","Catch the moment a rule replaces a shortcut.",ROSE,"tested once"),("Find","Read the concept inside the model.",TEAL,"ahead"),("Move","Carry it into another model.",PAPER,"ahead")]
 body = head("PART IV · THE HUNT", "Learn it, watch it form, find it, move it", "The long goal: swappable modules of knowledge. Nobody has shown knowledge comes that way.")
 for n,(t,b,c,state) in enumerate(flow):
     body += f'<div class="card rise d{n+1}" style="position:absolute;left:{128+n*432}px;top:460px;width:368px;height:340px;border-color:{c}"><h3 style="color:{c}">{t}</h3><p class="lead">{b}</p></div>'
     body += lab(128+n*432, 820, 368, state.upper(), f"color:{c};letter-spacing:3px")
     if n<3: body += svg(498+n*432, 600, 60, 40, f'<path d="M4 20 H44 M34 8 L50 20 L34 32" fill="none" stroke="{MUTED}" stroke-width="4"/>', "Then")
-slide("program", body, "Be plain about state: one experiment done (its hypothesis failed), one designed, two are questions.", section="Part IV: The hunt")
+slide("program", body, "Be plain about state: two experiments done with mixed or negative results, two are questions.", section="Part IV: The hunt")
 
 loop = [("1. Answer","The model tries many problems.",760,380,TEAL),("2. Check","An exact checker keeps the right ones.",1240,620,AMBER),("3. Train","It learns from only those.",280,620,ROSE)]
 body = head("EXPERIMENT 1 · LEARNING", "A perfect checker can still play favorites")
@@ -255,10 +255,28 @@ for n,(k,v) in enumerate([(2,.69),(3,.57),(5,.39),(8,.22)]):
 body += foot("20,000 simulated random players per bar · so every label is reported beside the random rate")
 slide("chance", body, "A good slide for credibility: we tried to fool our own measure before using it on a model.")
 
-slide("shortcut", head("EXPERIMENT 2 · FORMING", "Shortcut first, rule later?", "A tiny model must infer a naming rule from examples, while a “mark” on each block also gives the answer away.")
-  + '<div class="card" style="position:absolute;left:128px;top:430px;width:790px;height:380px"><h3>The test</h3><p class="lead">On the last block the mark points to the wrong name. Does the model follow the mark or the rule, and does that change as it trains?</p></div>'
-  + '<div class="todo" style="position:absolute;left:1002px;top:430px;width:790px;height:380px"><h3>To come</h3><p class="lead">Curve of “followed the mark” against “followed the rule” over training.</p></div>',
-  "Code is written and smoke tested; no pilot yet.")
+def clue_chart():
+    logs = ROOT.parents[2] / "papers/02-concept-formation/results"
+    out = ""
+    for p, (tag, label) in enumerate((("00", "no clue"), ("25", "a quarter"), ("50", "half"), ("75", "three quarters"), ("90", "90%"))):
+        x0 = 90 + p * 316
+        for v in (0, .5, 1):
+            y = 290 - v * 250
+            out += f'<line x1="{x0}" x2="{x0+280}" y1="{y}" y2="{y}" stroke="{DIM}" stroke-dasharray="3 7"/>'
+            if p == 0:
+                out += f'<text x="{x0-12}" y="{y+8}" text-anchor="end" font-size="24" fill="{PAPER}">{v:.0%}</text>'
+        for seed, color in zip((1, 2, 3), (ROSE, TEAL, AMBER)):
+            rows = [json.loads(x) for x in (logs / f"c{tag}-{seed}.jsonl").read_text().splitlines()]
+            pts = " ".join(f"{x0+280*r['step']/40000:.0f},{290-r['conflict']*250:.0f}" for r in rows)
+            out += f'<polyline points="{pts}" fill="none" stroke="{color}" stroke-width="3"/>'
+        out += f'<text x="{x0}" y="328" font-size="26" fill="{PAPER}">{label}</text>'
+    return svg(128, 390, 1664, 345, out, "Accuracy when the clue lies, over 40,000 steps. With little clue the models learn the rule; with three quarters or more they do not.")
+
+slide("shortcut", head("EXPERIMENT 2 · RESULT", "A clue that’s too good", "Right answers when a giveaway mark lies, over 40,000 training steps. Panels: how often training showed the mark.")
+  + clue_chart()
+  + lab(128, 790, 1664, "<b>Three quarters or more: none of six models reached the rule.</b>", f"color:{ROSE};font-size:40px")
+  + foot("Tiny models, three seeds each · whether a smaller clue share slows learning is unclear"),
+  "They looked like they understood while the mark was honest. I hoped to watch them grow out of that. Two started to climb, none arrived within 40,000 steps. Do not claim the clue delays learning at low shares, the seeds disagree.")
 
 slide("move", head("EXPERIMENT 3 · FINDING AND MOVING", "Do true concepts travel better?", "Fit a map between two small models. Read the rule, and the shortcut, out of each through the other.")
   + turning(360, TEAL, 0, "First model's states") + turning(1260, AMBER, 100, "Second model's states rotating to match")

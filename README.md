@@ -21,7 +21,7 @@ Nothing here has established that knowledge comes in modules that can be swapped
 | # | Question | State |
 |---|---|---|
 | 01 | [With a perfect checker, does self-training still starve a model's weak skills?](papers/01-starved-skills/draft.md) | [done](papers/01-starved-skills/draft.md): no, the weak skills did not get worse |
-| 02 | [Do true concepts carry across models where pseudoconcepts do not?](papers/02-concept-formation/draft.md) | 02a [rules fixed](papers/02-concept-formation/RULES.md), running |
+| 02 | [Do true concepts carry across models where pseudoconcepts do not?](papers/02-concept-formation/draft.md) | [first experiment done](papers/02-concept-formation/draft.md): a heavy clue kept models from the rule |
 
 ## How we work
 

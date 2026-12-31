@@ -14,3 +14,4 @@ Newest last. Mistakes stay in.
 - Built the talk as scientific plates, with PNG and GIF figures for posts and four draft threads. Nothing has been posted.
 - **Paper 01 result: not supported.** Weak skills got a smaller share of the training but did not lose accuracy; balancing the shares changed little (0.010). Replaying a quarter of seed data did best. My hypothesis was wrong in this setup. Not tuning the setup until it comes out: moving on to paper 02.
 - Pilot for 02a (seed 0): with no clue the model learns the rule by about step 8,000, with half by about 16,000, and with 90% not by 20,000. Fixed the rules, then started the real run.
+- **02a results.** Delay hypothesis: unclear. Pseudoconcept hypothesis: supported by the written test. **Mistake:** that test did not require the model to leave the stage, though its title said "passes through". No run did. Future stage rules must require the order, not just the state.
