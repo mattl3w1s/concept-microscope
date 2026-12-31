@@ -27,7 +27,14 @@ Drafts for the repository owner to edit and post. Nothing here has been posted. 
 2/ Which examples you get. In a pilot, six skills were asked equally often. Addition ended up with 4% of the training, "find the largest digit" with 28%.
 `images/crowding.gif`
 
-3/ That doesn't yet show addition getting worse: in the pilot it swung up and down. So the rules of the real test were published before running it. Result to follow, whatever it is.
+3/ I expected the starved skills to get worse. I wrote down the test before running it: 4 ways of picking training data, 3 seeds, 30 rounds.
+
+4/ I was wrong. Weak skills got a smaller slice of the training but did not lose accuracy. Forcing equal slices changed almost nothing (+0.01).
+`images/result.png`
+
+5/ What did help: mixing a quarter of the original seed data back in. That isn't a fair fight, since it hands the model answers it never earned.
+
+6/ Limits: a 1.8M-parameter model, 30 rounds, toy skills. Less data per round could change it. Code and logs: github.com/mattl3w1s/concept-microscope (built with AI assistance)
 
 ## 3. I tried to fool my own measure
 

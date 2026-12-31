@@ -197,13 +197,13 @@ slide("pseudo", head("PART III · CATCHING A PSEUDOCONCEPT", "Break the coincide
   "Shortcut learning is well known in machine learning. What Vygotsky adds is a developmental order to look for.")
 
 # ---------- Part IV
-flow = [("Learn","Practise, keep what checks out, train on it.",AMBER,"running"),("Form","Catch the moment a rule replaces a shortcut.",ROSE,"designed"),("Find","Read the concept inside the model.",TEAL,"ahead"),("Move","Carry it into another model.",PAPER,"ahead")]
+flow = [("Learn","Practise, keep what checks out, train on it.",AMBER,"tested once"),("Form","Catch the moment a rule replaces a shortcut.",ROSE,"designed"),("Find","Read the concept inside the model.",TEAL,"ahead"),("Move","Carry it into another model.",PAPER,"ahead")]
 body = head("PART IV · THE HUNT", "Learn it, watch it form, find it, move it", "The long goal: swappable modules of knowledge. Nobody has shown knowledge comes that way.")
 for n,(t,b,c,state) in enumerate(flow):
     body += f'<div class="card rise d{n+1}" style="position:absolute;left:{128+n*432}px;top:460px;width:368px;height:340px;border-color:{c}"><h3 style="color:{c}">{t}</h3><p class="lead">{b}</p></div>'
     body += lab(128+n*432, 820, 368, state.upper(), f"color:{c};letter-spacing:3px")
     if n<3: body += svg(498+n*432, 600, 60, 40, f'<path d="M4 20 H44 M34 8 L50 20 L34 32" fill="none" stroke="{MUTED}" stroke-width="4"/>', "Then")
-slide("program", body, "Be plain about state: one experiment running, one designed, two are questions.", section="Part IV: The hunt")
+slide("program", body, "Be plain about state: one experiment done (its hypothesis failed), one designed, two are questions.", section="Part IV: The hunt")
 
 loop = [("1. Answer","The model tries many problems.",760,380,TEAL),("2. Check","An exact checker keeps the right ones.",1240,620,AMBER),("3. Train","It learns from only those.",280,620,ROSE)]
 body = head("EXPERIMENT 1 · LEARNING", "A perfect checker can still play favorites")
@@ -221,9 +221,32 @@ for n,(name,v,c) in enumerate(shares):
 body += foot("Pilot with one seed, used to tune the setup. It shows who gets the training, not yet that anyone got worse.")
 slide("pilot", body, "Do not claim forgetting. In the pilot the weak skills swung up and down; the controlled run exists to settle it.")
 
-slide("result", head("EXPERIMENT 1 · RESULT", "Do weak skills get worse?", "Four ways of choosing what to train on, three seeds, rules fixed and published before the run.")
-  + '<div class="todo" style="position:absolute;left:128px;top:420px;width:1664px;height:380px"><h3>Running now</h3><p class="lead">Figure 1 goes here: accuracy on the weak skills by round, for each arm.</p><p class="lead">Verdict: supported / held back but not lost / not supported / unclear</p></div>',
-  "Placeholder. Fill from papers/01-starved-skills once the run finishes, whatever it says.")
+def results_chart():
+    logs = ROOT.parents[2] / "papers/01-starved-skills/results"
+    colors = {"natural": ROSE, "balanced": TEAL, "replay": AMBER, "accumulate": "#8C8069"}
+    out = ""
+    for p, seed in enumerate((1, 2, 3)):
+        x0 = 90 + p * 530
+        for v in (.25, .5, .75):
+            y = 300 - (v - .25) * 560
+            out += f'<line x1="{x0}" x2="{x0+470}" y1="{y}" y2="{y}" stroke="{DIM}" stroke-dasharray="3 7"/>'
+            if p == 0:
+                out += f'<text x="{x0-14}" y="{y+8}" text-anchor="end" font-size="24" fill="{PAPER}">{v:.0%}</text>'
+        for arm, color in colors.items():
+            rows = [json.loads(x) for x in (logs / f"{arm}-{seed}.jsonl").read_text().splitlines()]
+            weak = rows[0]["weak"]
+            pts = " ".join(f"{x0+470*i/30:.0f},{300-(sum(r['accuracy'][c] for c in weak)/len(weak)-.25)*560:.0f}" for i, r in enumerate(rows))
+            out += f'<polyline points="{pts}" fill="none" stroke="{color}" stroke-width="4"/>'
+        out += f'<text x="{x0}" y="336" font-size="24" fill="{PAPER}">seed {seed} · round 0 to 30</text>'
+    for i, (arm, color) in enumerate(colors.items()):
+        out += f'<line x1="{90+i*260}" x2="{134+i*260}" y1="370" y2="370" stroke="{color}" stroke-width="6"/><text x="{146+i*260}" y="378" font-size="26" fill="{PAPER}">{arm}</text>'
+    return svg(128, 390, 1664, 390, out, "Accuracy on the weak skills over thirty rounds, three seeds. No arm falls; replay ends highest.")
+
+slide("result", head("EXPERIMENT 1 · RESULT", "They did not get worse", "Accuracy on the weak skills. Four ways of choosing training data, rules fixed before the run.")
+  + results_chart()
+  + lab(128, 810, 1664, "<b>Hypothesis not supported.</b> Forcing equal shares changed the outcome by 0.01.", f"color:{ROSE};font-size:40px")
+  + foot("1.8M-parameter model, three seeds · replay also gets seed answers the model did not earn"),
+  "Say it straight: I predicted the weak skills would decay and they did not. They got half to two thirds of an equal share and held anyway. Untested: less data per round, many more rounds, bigger models.")
 
 body = head("A CATCH FOUND EARLY", "A random player can look like a thinker", "How often picking blocks at random earns the label “associative complex”: every pick shares something with the example.")
 for n,(k,v) in enumerate([(2,.69),(3,.57),(5,.39),(8,.22)]):

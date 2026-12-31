@@ -4,7 +4,7 @@ import json
 import pathlib
 import statistics
 
-from verdict import ARMS, SEEDS
+from verdict import ARMS, SEEDS, log
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 COLORS = dict(zip(ARMS, ("#c4432b", "#2b6cc4", "#3a8f4d", "#8a55b5")))
@@ -47,7 +47,7 @@ def draw(curves):
 
 
 if __name__ == "__main__":
-    found = {(arm, seed): curve(ROOT / f"runs/01/{arm}-{seed}/rounds.jsonl")
+    found = {(arm, seed): curve(log(arm, seed))
              for arm in ARMS for seed in SEEDS}
     target = ROOT / "papers/01-starved-skills/figure1.svg"
     target.write_text(draw(found))
