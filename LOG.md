@@ -11,3 +11,4 @@ Newest last. Mistakes stay in.
 - Fixed and committed the [rules for paper 01](papers/01-starved-skills/RULES.md) before running it.
 - **Mistake:** a trial run crashed when a round had nothing to train on. It now stops with a message.
 - Built the sorting game. Its first labels turned out to be easy to earn by luck: a random player is "associative" 69% of the time with 2 picks. Every label is now reported beside the random rate.
+- Built the talk as scientific plates, with PNG and GIF figures for posts and four draft threads. Nothing has been posted.

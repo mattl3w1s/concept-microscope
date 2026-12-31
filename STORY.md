@@ -2,6 +2,8 @@
 
 **The hunt:** can a piece of knowledge be found inside one model and moved into another, like loading kung fu into Neo?
 
+![Plate: learn it, watch it form, find it, move it](posts/images/program.png)
+
 Before anything can be moved, it has to be learned and found. So the work goes in that order, with models small enough to watch every step on one laptop.
 
 1. **Learning.** A model practises, a perfect checker keeps its right answers, and it trains on those. Every example is correct, but the model gets right what it already knows. Do its weak skills get crowded out? ([paper 01](papers/01-starved-skills/draft.md))
@@ -11,3 +13,5 @@ Before anything can be moved, it has to be learned and found. So the work goes i
 The idea behind 02 is Vygotsky and Sakharov's blocks game, in which children seem to use a concept well before they have it.
 
 For what happened day by day, including the mistakes, see [LOG.md](LOG.md). For what is next, [ROADMAP.md](ROADMAP.md).
+
+**Talk and posts:** [talk outline](talks/README.md), [post drafts](posts/threads.md).
