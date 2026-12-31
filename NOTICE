@@ -1,0 +1,4 @@
+concept-microscope
+
+lib/blocks.py is modified from the trainer in https://github.com/mattl3w1s/openwaldo-lab,
+which follows the model of OpenWALDO's waldo, licensed under the Apache License 2.0.

@@ -1,0 +1,33 @@
+# concept-microscope
+
+**On the hunt for swappable modules of knowledge.** ("I know kung fu.")
+
+Can a skill or a concept be found inside one model, and moved into another? This repository works toward that with small models on one laptop, in three steps:
+
+1. **Learning.** How does a small model keep learning from its own checked experience without getting worse?
+2. **Finding.** When a concept forms, what does it look like inside, and is a shortcut different from the real thing?
+3. **Moving.** Does a concept found in one model carry over to another, of a different size or seed?
+
+Nothing here has established that knowledge comes in modules that can be swapped. That is the thing being hunted, and negative results are part of the record.
+
+## Papers in progress
+
+| # | Question | State |
+|---|---|---|
+| 01 | [With a perfect checker, does self-training still starve a model's weak skills?](papers/01-starved-skills/draft.md) | calibrating |
+| 02 | [Do true concepts carry across models where pseudoconcepts do not?](papers/02-concept-formation/draft.md) | question written |
+
+## How we work
+
+- The question, the comparison and what would prove it wrong are written before the run that answers it.
+- Pilot runs are for tuning and are never reported as results.
+- Every probe or map between models is compared with a random or shuffled one.
+- Failed runs stay in the record.
+
+## Run it
+
+    python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+    .venv/bin/python -B experiments/01-starved-skills/calibrate.py
+    python3 -m unittest discover -s tests
+
+Written with AI assistance (Claude Code). Earlier learning experiments are in [openwaldo-lab](https://github.com/mattl3w1s/openwaldo-lab).
