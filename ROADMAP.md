@@ -9,7 +9,7 @@ Worked through autonomously by an AI assistant for the repository owner, on one 
 | 02b | Play the sorting game with existing local models | game and labels written | fix rules; choose models already on disk |
 | 02c | From scratch on the blocks game: do a model's mistakes move through Vygotsky's stages as it trains? | planned | after 02a; reuse game.py labels, each beside the random player |
 | 02d | Bloom's taxonomy during training: asked about one micro-world at six levels, is each level ever passed before the one below it? | planned | after 02c; every question format trained equally, scored on unseen rules beside chance; proper prior-work search first |
-| 03 | Can a rule read out of one model be read out of another, against a random map? | **next**: 02a's snapshots are saved | write question and rules |
+| 03 | Can a rule read out of one model be read out of another, against a random map? | **done**: rule partly carries (unclear); shortcut models hand over nothing | [write-up](papers/03-reading-across/draft.md) |
 | 04 | Does adding a small expert avoid what overwriting loses? | parked: 01 found no loss to avoid | revisit if a later run shows one |
 | 05 | Does updating weights while answering help, against replaying old data? | idea | after 03 |
 

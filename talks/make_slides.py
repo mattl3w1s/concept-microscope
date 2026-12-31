@@ -197,13 +197,13 @@ slide("pseudo", head("PART III · CATCHING A PSEUDOCONCEPT", "Break the coincide
   "Shortcut learning is well known in machine learning. What Vygotsky adds is a developmental order to look for.")
 
 # ---------- Part IV
-flow = [("Learn","Practise, keep what checks out, train on it.",AMBER,"tested once"),("Form","Catch the moment a rule replaces a shortcut.",ROSE,"tested once"),("Find","Read the concept inside the model.",TEAL,"ahead"),("Move","Carry it into another model.",PAPER,"ahead")]
+flow = [("Learn","Practise, keep what checks out, train on it.",AMBER,"tested once"),("Form","Catch the moment a rule replaces a shortcut.",ROSE,"tested once"),("Find","Read the concept inside the model.",TEAL,"tested once"),("Move","Carry it into another model.",PAPER,"ahead")]
 body = head("PART IV · THE HUNT", "Learn it, watch it form, find it, move it", "The long goal: swappable modules of knowledge. Nobody has shown knowledge comes that way.")
 for n,(t,b,c,state) in enumerate(flow):
     body += f'<div class="card rise d{n+1}" style="position:absolute;left:{128+n*432}px;top:460px;width:368px;height:340px;border-color:{c}"><h3 style="color:{c}">{t}</h3><p class="lead">{b}</p></div>'
     body += lab(128+n*432, 820, 368, state.upper(), f"color:{c};letter-spacing:3px")
     if n<3: body += svg(498+n*432, 600, 60, 40, f'<path d="M4 20 H44 M34 8 L50 20 L34 32" fill="none" stroke="{MUTED}" stroke-width="4"/>', "Then")
-slide("program", body, "Be plain about state: two experiments done with mixed or negative results, two are questions.", section="Part IV: The hunt")
+slide("program", body, "Be plain about state: three experiments done with mixed or negative results, one is a question.", section="Part IV: The hunt")
 
 loop = [("1. Answer","The model tries many problems.",760,380,TEAL),("2. Check","An exact checker keeps the right ones.",1240,620,AMBER),("3. Train","It learns from only those.",280,620,ROSE)]
 body = head("EXPERIMENT 1 · LEARNING", "A perfect checker can still play favorites")
@@ -278,11 +278,17 @@ slide("shortcut", head("EXPERIMENT 2 · RESULT", "A clue that’s too good", "Ri
   + foot("Tiny models, three seeds each · whether a smaller clue share slows learning is unclear"),
   "They looked like they understood while the mark was honest. I hoped to watch them grow out of that. Two started to climb, none arrived within 40,000 steps. Do not claim the clue delays learning at low shares, the seeds disagree.")
 
-slide("move", head("EXPERIMENT 3 · FINDING AND MOVING", "Do true concepts travel better?", "Fit a map between two small models. Read the rule, and the shortcut, out of each through the other.")
-  + turning(360, TEAL, 0, "First model's states") + turning(1260, AMBER, 100, "Second model's states rotating to match")
-  + lab(810, 520, 300, "?", "font-size:120px", "rise d2")
-  + '<div class="todo" style="position:absolute;left:128px;top:750px;width:1664px;height:170px"><p>To come: transfer of true concepts against pseudoconcepts, each beside a random map.</p></div>',
-  "The open bet of the program. Either answer is interesting: shortcuts might travel just as well.")
+def bar(n, label, value, color):
+    y = 430 + n * 80
+    return (lab(128, y + 6, 640, label, "text-align:right") + box(800, y, int(value * 900), 52, color, cls=f"grow d{n+1}", r=8)
+            + lab(800 + int(value * 900) + 20, y + 6, 160, f"{value:.0%}", "text-align:left;font-weight:600"))
+
+slide("move", head("EXPERIMENT 3 · RESULT", "Same answers, different insides", "A simple map lets one model read the hidden rule out of another. How often it reads it right:")
+  + bar(0, "from its own states", .98, TEAL) + bar(1, "from another model that learned it", .56, TEAL)
+  + bar(2, "from a model that only follows the clue", .17, ROSE) + bar(3, "through a random rotation", .17, DIM)
+  + lab(128, 790, 1664, "<b>Partly carries.</b> I asked for half the gain over chance; it got 49%.", f"color:{ROSE};font-size:40px")
+  + foot("Median of 30 pairs; the clue-only bar is from a second test · tiny models · chance 17% · reading a rule is not using it"),
+  "The first two bars and the random one are medians over thirty pairs. The clue-only bar comes from the second test, on clue episodes, where those models answer correctly. Call part one unclear.")
 
 slide("close", '<div style="position:absolute;left:128px;top:250px;width:1100px"><p class="eyebrow">WHERE THIS IS GOING</p><h1 class="rise">“I know kung fu.”</h1><p class="lead rise d2" style="font-size:44px">Not yet. First: what exactly would be loaded, and how would we know it was understanding?</p><p class="rise d4" style="margin-top:48px">Code, rules and mistakes, in the open:<br>github.com/mattl3w1s/concept-microscope</p></div>'
   + svg(1200, 200, 620, 680, net(310, 340, 280, AMBER, 1), "A turning constellation")

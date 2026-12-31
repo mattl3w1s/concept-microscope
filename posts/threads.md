@@ -58,6 +58,19 @@ Drafts for the repository owner to edit and post. Nothing here has been posted. 
 
 5/ Small models, one kind of clue, one laptop. Code, rules and logs: github.com/mattl3w1s/concept-microscope (built with AI assistance)
 
+## 6. Same answers, different insides
+
+1/ Two tiny models give the same answers. One worked out the rule, the other only follows a cheat mark. Can you tell from inside?
+
+2/ I fitted a simple map (center, rotate, scale) from one model to another and asked the second to read the hidden rule out of the first.
+`images/move.png`
+
+3/ From models that learned the rule: right 48 to 69% of the time (chance 17%). From cheat-mark models: chance.
+
+4/ Between all models that learned it, the map kept 49% of the gain over chance that a model gets from itself. I had set 50% as the bar, so I'm calling that unclear, not a win.
+
+5/ Reading a rule isn't the same as using it. That's next. github.com/mattl3w1s/concept-microscope (built with AI assistance)
+
 ## 4. Break the coincidence (for teachers too)
 
 1/ A child calls every tall red block a "dax" and is right every time. Do they understand "dax"?
