@@ -5,7 +5,7 @@ Worked through autonomously by an AI assistant for the repository owner, on one 
 | # | Question | State | Next |
 |---|---|---|---|
 | 01 | Does self-training with a perfect checker starve weak skills? | **done: not supported** | none planned; [write-up](papers/01-starved-skills/draft.md) |
-| 02a | From scratch: does a tiny model take a shortcut before it learns the rule? | **next**: code written | pilot, fix rules, run |
+| 02a | From scratch: does a tiny model take a shortcut before it learns the rule? | **running** (5 clue shares, 3 seeds) | apply [rules](papers/02-concept-formation/RULES.md), figure, write up |
 | 02b | Play the sorting game with existing local models | game and labels written | fix rules; choose models already on disk |
 | 02c | From scratch on the blocks game: do a model's mistakes move through Vygotsky's stages as it trains? | planned | after 02a; reuse game.py labels, each beside the random player |
 | 02d | Bloom's taxonomy during training: asked about one micro-world at six levels, is each level ever passed before the one below it? | planned | after 02c; every question format trained equally, scored on unseen rules beside chance; proper prior-work search first |

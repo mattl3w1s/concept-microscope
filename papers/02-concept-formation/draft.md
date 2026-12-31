@@ -1,6 +1,6 @@
 # Do true concepts carry across models where pseudoconcepts do not?
 
-**Draft. Question only.**
+**Draft. No results yet. [Rules for the first from-scratch experiment](RULES.md).**
 
 Vygotsky and Sakharov had people sort blocks into groups named by nonsense words, each defined by a hidden combination of features, with a correction after mistakes. How a person was wrong showed how they were grouping: in heaps, in complexes that chain on passing likenesses, in pseudoconcepts that match on easy cases and fail on revealing ones, and at last in concepts.
 

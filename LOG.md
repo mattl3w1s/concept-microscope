@@ -13,3 +13,4 @@ Newest last. Mistakes stay in.
 - Built the sorting game. Its first labels turned out to be easy to earn by luck: a random player is "associative" 69% of the time with 2 picks. Every label is now reported beside the random rate.
 - Built the talk as scientific plates, with PNG and GIF figures for posts and four draft threads. Nothing has been posted.
 - **Paper 01 result: not supported.** Weak skills got a smaller share of the training but did not lose accuracy; balancing the shares changed little (0.010). Replaying a quarter of seed data did best. My hypothesis was wrong in this setup. Not tuning the setup until it comes out: moving on to paper 02.
+- Pilot for 02a (seed 0): with no clue the model learns the rule by about step 8,000, with half by about 16,000, and with 90% not by 20,000. Fixed the rules, then started the real run.
