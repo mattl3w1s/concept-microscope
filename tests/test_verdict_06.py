@@ -2,7 +2,7 @@ import importlib.util
 import pathlib
 import unittest
 
-path = pathlib.Path(__file__).resolve().parents[1] / "experiments/06-using-across/verdict.py"
+path = pathlib.Path(__file__).resolve().parents[1] / "experiments/06-using-across/stitch_rules.py"
 spec = importlib.util.spec_from_file_location("verdict_06", path)
 v = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(v)

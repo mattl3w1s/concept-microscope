@@ -93,7 +93,7 @@ def main():
 
 def confirm():
     sys.path.insert(0, str(HERE.parent / "06-using-across"))
-    from verdict import kept, linear_over_rotation, usable
+    from stitch_rules import kept, linear_over_rotation, usable
     out, results = HERE.parents[1] / "papers/08-robot-stitching/results.json", {}
     for links in (2, 3, 4):
         world = Reach(links)

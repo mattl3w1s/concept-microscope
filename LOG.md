@@ -34,3 +34,5 @@ Newest last. Mistakes stay in.
 - **08 robot reaching built.** Policies for 2, 3 and 4 link arms train in about 15 s on the CPU (98%, 95%, 81%). Mistake along the way: an unstable scripted controller.
 - **08 probe:** a trained sender was far ahead of a blank one with the cut after two layers, not after one (blank almost as good). Rules fixed before training new seeds.
 - **08 result: supported** on 2, 3 and 4 link arms; linear beat rotation in every pair. Next, the stricter question: a receiver that never learned half the workspace.
+- **Mistake (06):** the confirmatory run crashed after training, on a module name clash (`verdict.py`). The smoke test had skipped that import. Renamed and restarted; rules unchanged.
+- **08b probe: a skill was not borrowed.** A receiver that only saw right-side targets reached 0.26 and 0.25 of left-side ones with a sender's layers (alone: 0.22, 0.13; sender alone: 0.99, 0.92). A map that saw both sides did no better, as it copies the receiver's own activations. Matching maps cannot add what the receiver does not represent.

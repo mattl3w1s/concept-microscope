@@ -27,6 +27,9 @@ def main():
         world.half = 1
         right = demonstrate(world, 2000, 1)
         fit = demonstrate(world, 40, 77)[0]
+        world.half = 0
+        both = demonstrate(world, 40, 78)[0]          # diagnostic: a map that has seen both sides
+        world.half = 1
         senders = [train(*everywhere, links, seed=s) for s in SEEDS]
         receivers = [train(*right, links, seed=s) for s in SEEDS]
         mx.random.seed(100)
@@ -43,6 +46,9 @@ def main():
                     f = linear_map(up_to(source, fit, CUT), target)
                     scores.setdefault((name, who), []).append(
                         drive(world, lambda x: from_(receiver, f(up_to(source, x, CUT)), CUT)))
+                    g = linear_map(up_to(source, both, CUT), up_to(receiver, both, CUT))
+                    scores.setdefault((name, who + ", map saw both sides"), []).append(
+                        drive(world, lambda x: from_(receiver, g(up_to(source, x, CUT)), CUT)))
         for (side, who), v in scores.items():
             print(f"{links} links, targets on the {side}: {who} {statistics.median(v):.3f} [{min(v):.2f}-{max(v):.2f}]", flush=True)
 

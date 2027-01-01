@@ -33,7 +33,7 @@ def main():
     import mlx.core as mx
 
     import ladder as l
-    from verdict import kept, linear_over_rotation, usable
+    from stitch_rules import kept, linear_over_rotation, usable
 
     def load(name):
         model = l.Model()
