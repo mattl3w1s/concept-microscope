@@ -100,6 +100,22 @@ def measure(a, b, blank, fit_set, test, steps):
     return out
 
 
+def matched(sender, b, fit_set, test, steps=STEPS):
+    """The confirmatory measure: each map fitted to match B's states, and B's own."""
+    fit_xs, fit_ys, fit_name, _ = fit_set
+    xs, ys, name_x, _ = test
+    width = b.embedding.weight.shape[1]
+    source, shown, target = memory(sender, fit_xs), memory(sender, xs), memory(b, fit_xs)
+    mx.eval(source, shown, target)
+    rotate = rotation_map(source.reshape(-1, width), target.reshape(-1, width))
+    out = {"own": share(run(b, ys, 0, memory(b, xs)), name_x),
+           "rotation": share(run(b, ys, 0, rotate(shown.reshape(-1, width)).reshape(shown.shape)), name_x)}
+    for shape in SHAPES:
+        f = fit(shape, "match", source, target, b, fit_ys, fit_name, steps, seed=1)
+        out[shape] = share(run(b, ys, 0, f(shown)), name_x)
+    return out
+
+
 def blank_model(seed=0):
     mx.random.seed(seed)
     model = Model()
@@ -113,7 +129,7 @@ def main():
     parser.add_argument("--steps", type=int, default=STEPS)
     args = parser.parse_args()
     if not args.pilot:
-        parser.error("the confirmatory run waits for rules; use --pilot")
+        parser.error("the confirmatory run is confirm.py; use --pilot")
     fit_set, test = pairs("ladder-pilot-fit", 4000), pairs("ladder-pilot-test", 2000)
     blank = blank_model()
     for a_name, b_name in (("pilot-c00", "pilot-c50"), ("pilot-c50", "pilot-c00")):

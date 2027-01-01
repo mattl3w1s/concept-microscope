@@ -28,3 +28,4 @@ Newest last. Mistakes stay in.
 - **Mistake (07):** first probe gave two tasks the same inputs with nothing to tell them apart, so forgetting was forced. With a task cue, every method still forgot all of A by the end; now measured along the way.
 - **07 probe: no sign.** Fully nudged predictive coding kept no more of task A than backprop (one seed, batches of 64), and with single examples did not learn both tasks. Parked.
 - **02d pilot 1 unusable:** the models never tied names to definitions (right and other-name answers about equal). Format changed; second pilot queued behind the 06 pilot.
+- **06 pilot:** a full linear map beat the rotation and a blank sender in both pairs. Maps trained through the receiver failed their must-work check on one receiver and are left out. Rules fixed before training six new models.
