@@ -43,7 +43,7 @@ def shares(a, b):
     return any(x == y for x, y in zip(a, b))
 
 
-def label(picked, exemplar, board):
+def label(picked, exemplar, board, name_of=name):
     """One label for one attempt: picked is the ordered list chosen to go with exemplar.
 
     Checked from the strictest down:
@@ -58,7 +58,7 @@ def label(picked, exemplar, board):
     if not picks:
         return "heap"
     chosen = set(picks)
-    if chosen == {b for b in others if name(b) == name(exemplar)}:
+    if chosen == {b for b in others if name_of(b) == name_of(exemplar)}:
         return "concept"
     for feature in FEATURES:
         if chosen == {b for b in others if getattr(b, feature) == getattr(exemplar, feature)}:
