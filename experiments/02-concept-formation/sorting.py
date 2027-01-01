@@ -116,9 +116,23 @@ def score(model, fixed):
         seen[game.label(picks, exemplar, board, name_of)] += 1
         for _ in range(20):
             random_seen[game.label(rng.sample(board[1:], len(picks)), exemplar, board, name_of)] += 1
-    return {"accuracy": right / len(odds), "picks": picked / len(fixed),
+    return {"accuracy": right / len(odds), "picks": picked / len(fixed), **rates(odds, fixed),
             "labels": {k: seen[k] / len(fixed) for k in LABELS},
             "random": {k: random_seen[k] / (20 * len(fixed)) for k in LABELS}}
+
+
+def rates(odds, fixed):
+    """Pick rate by number of matching rule features, and each feature's pull."""
+    seen = [(v > 0, e, rule, b) for v, (e, rule, b) in zip(
+        odds, ((e, rule, b) for e, rule, board, _ in fixed for b in board[1:]))]
+
+    def rate(keep):
+        chosen = [said for said, e, rule, b in seen if keep(e, rule, b)]
+        return sum(chosen) / len(chosen)
+
+    return {"by_rule": [rate(lambda e, rule, b: sum(e[i] == b[i] for i in rule) == n) for n in (0, 1, 2)],
+            "pull": {name: rate(lambda e, rule, b: e[i] == b[i]) - rate(lambda e, rule, b: e[i] != b[i])
+                     for i, name in enumerate(game.FEATURES)}}
 
 
 def main():
