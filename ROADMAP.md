@@ -12,7 +12,7 @@ Worked through autonomously by an AI assistant for the repository owner, on one 
 | 02a | From scratch: does a tiny model take a shortcut before it learns the rule? | **done**: delay unclear; heavy clue shares never reached the rule | [write-up](papers/02-concept-formation/draft.md) |
 | 02b | Play the sorting game with existing local models | game and labels written | fix rules; choose models already on disk |
 | 02c | From scratch on the blocks game: do a model's mistakes move through Vygotsky's stages as it trains? | **done**: stages in order in 2 of 3 seeds (unclear) | [write-up](papers/02c-sorting-game/draft.md) |
-| 02d | Bloom's taxonomy during training: asked about one micro-world at six levels, is each level ever passed before the one below it? | pilot running | two worlds, so an order is not just item difficulty; [notes](papers/02d-bloom/notes.md) |
+| 02d | Bloom's taxonomy during training: asked about one micro-world at six levels, is each level ever passed before the one below it? | **parked**: \"remember\" never worked in two pilots | [notes](papers/02d-bloom/notes.md) |
 | 03 | Can a rule read out of one model be read out of another, against a random map? | **done**: rule partly readable (unclear); receiver cannot use it (not supported) | [write-up](papers/03-reading-across/draft.md) |
 | 04 | Does adding a small expert avoid what overwriting loses? | parked: 01 found no loss to avoid | revisit if a later run shows one |
 | 05 | Does updating weights while answering help, against replaying old data? | idea | after 03 |

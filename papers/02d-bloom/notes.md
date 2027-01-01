@@ -16,3 +16,9 @@
 ## Pilot 1 (seed 0, 20,000 steps, both worlds)
 
 "Remember" and "understand" stopped near a third of the way above chance. In 500 episodes the model picked the asked name's definition about as often as the other taught name's (kinds: 248 and 243): it found the taught definitions and never tied them to names. So the levels were not being measured, and no order is read from this pilot. Pilot 2 writes the name before every word of its definition.
+
+## Pilot 2, and parked (2027-01-01)
+
+Writing the name before every word did not help: "remember" ended at 0.31 and 0.32 above chance, as before. Parked, as said before the run. The design cannot measure its first level, so it cannot say anything about order.
+
+**If someone picks it up:** get "remember" to work alone first. It needs the model to fetch a definition by name and compare it with four others, which these small models did not learn while other levels were learnable. One pilot seed each; not a finding.

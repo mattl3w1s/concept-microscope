@@ -23,6 +23,7 @@ Distilled from what went right and wrong. Each rule names the mistake or near mi
 
 - **Pilot to tune, then confirm on models the pilot never touched.**
 - **Give every map and probe a control that could beat it:** random rotation, mismatched pairs, and for a flexible map, a sender that learned nothing.
+- **Get the easiest case working alone before building the whole design.** Six question levels were built before anyone saw that the models could not do the first.
 - **Include a positive control** that must work. Without one, a failure may be a bug.
 - **Save results before printing them,** and make long runs restartable. A reporting line crashed after a run.
 - **Estimate time from a measured smoke run,** not from memory of another model.
