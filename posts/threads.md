@@ -69,7 +69,9 @@ Drafts for the repository owner to edit and post. Nothing here has been posted. 
 
 4/ Between all models that learned it, the map kept 49% of the gain over chance that a model gets from itself. I had set 50% as the bar, so I'm calling that unclear, not a win.
 
-5/ Reading a rule isn't the same as using it. That's next. github.com/mattl3w1s/concept-microscope (built with AI assistance)
+5/ Reading isn't using. So I swapped one model's memory of the examples for another's. Translating the raw text: works (100%). After the other model had processed it even a little: mostly lost (32%, where guessing is 25%). No kung fu yet.
+
+6/ Tiny models, one kind of map. github.com/mattl3w1s/concept-microscope (built with AI assistance)
 
 ## 4. Break the coincidence (for teachers too)
 

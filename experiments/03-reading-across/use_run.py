@@ -60,10 +60,15 @@ def main():
                 rows.append(row)
         print("sender", a, "done", flush=True)
     OUT.write_text(json.dumps(rows, indent=1))
+    report(rows)
+
+
+def report(rows):
     for k in range(4):
         at = [r for r in rows if r["layer"] == k]
         print(f"layer {k}: " + "  ".join(f"{w} {statistics.median(r[w] for r in at):.3f}"
-              for w in ("own", "mapped", "random", "shuffled")) + f"  kept {statistics.median(map(kept, at)):.3f}")
+              for w in ("own", "mapped", "random", "shuffled")) + (f"  kept {statistics.median(map(kept, at)):.3f}" if all(
+                  r["own"] - max(r["random"], r["shuffled"]) > 0.05 for r in at) else "  kept: undefined, memory no longer matters"))
     one = [r for r in rows if r["layer"] == 1]
     print("part 3:", carries(one), f"(smallest margin {min(r['mapped'] - max(r['random'], r['shuffled']) for r in one):.3f})")
 

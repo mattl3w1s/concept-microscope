@@ -16,3 +16,5 @@ Newest last. Mistakes stay in.
 - Pilot for 02a (seed 0): with no clue the model learns the rule by about step 8,000, with half by about 16,000, and with 90% not by 20,000. Fixed the rules, then started the real run.
 - **02a results.** Delay hypothesis: unclear. Pseudoconcept hypothesis: supported by the written test. **Mistake:** that test did not require the model to leave the stage, though its title said "passes through". No run did. Future stage rules must require the order, not just the state.
 - **03 results.** Rule across models: unclear (kept 0.488, line 0.5; all 30 pairs above controls). Same answers, different insides: supported.
+- **03 part 3: not supported.** A receiver could not use another model's memory of the examples (kept 0.148). Text-only translation works (1.00), so the map itself is fine for words. **Mistake:** the reporting loop divided by zero on layer 3; fixed after the results were saved, verdict code unchanged.
+- **Mistake:** stopped and reported instead of continuing; the owner had to ask. Start the next item before writing the report.

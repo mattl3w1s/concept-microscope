@@ -28,8 +28,22 @@ On episodes where the clue agrees, models that learned the rule and models that 
 
 This is not a surprise: a model that never worked out the rule has no rule to hand over. It does show a reading that separates two kinds of model that their answers on these episodes do not.
 
+## Part 3: can the receiver use it? Not supported
+
+Models B reads one episode while its memory of the examples is replaced by model A's memory of a different one, mapped across. Share of the time B then gives A's answer, median of 30 pairs (a guess among four names is 0.25):
+
+| What is carried | B's own states | Mapped from A | Random rotation | Mismatched fit |
+|---|---|---|---|---|
+| word embeddings only (the text) | 1.00 | 1.00 | 0.26 | 0.26 |
+| **after layer 1 (counts)** | **0.80** | **0.32** | 0.23 | 0.23 |
+| after layer 2 | 0.53 | 0.24 | 0.16 | 0.17 |
+
+The map kept 0.148 of the gain over controls, under the 0.2 line. Translating the text into B's vocabulary works almost perfectly; after A has done even one layer of work on it, B can make little use of the result. So in this setup, what can be loaded from one model into another is the examples, not what the other model made of them.
+
+This does not contradict part 1: a rule can be partly readable and still not be in a form the receiver uses. It also does not show that no map could work, only this one, at these places.
+
 ## Limits
 
-One state at one position, a linear reading, tiny models sharing a tokenizer and a task. Reading a rule out is not the same as making the receiver *use* it. In the pilot, patching the mapped state into the receiver carried the answer across, but that late state is close to the output itself, so it is not counted as transfer of a rule.
+One state at one position, a linear reading, tiny models sharing a tokenizer and a task. Reading a rule out is not the same as making the receiver *use* it.
 
 [Numbers for every pair and layer](results.json); [code](../../experiments/03-reading-across/run.py).

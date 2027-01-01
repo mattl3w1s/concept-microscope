@@ -287,8 +287,8 @@ slide("move", head("EXPERIMENT 3 · RESULT", "Same answers, different insides", 
   + bar(0, "from its own states", .98, TEAL) + bar(1, "from another model that learned it", .56, TEAL)
   + bar(2, "from a model that only follows the clue", .17, ROSE) + bar(3, "through a random rotation", .17, DIM)
   + lab(128, 790, 1664, "<b>Partly carries.</b> I asked for half the gain over chance; it got 49%.", f"color:{ROSE};font-size:40px")
-  + foot("Median of 30 pairs; the clue-only bar is from a second test · tiny models · chance 17% · reading a rule is not using it"),
-  "The first two bars and the random one are medians over thirty pairs. The clue-only bar comes from the second test, on clue episodes, where those models answer correctly. Call part one unclear.")
+  + foot("Median of 30 pairs; the clue-only bar is from a second test · tiny models · chance 17% · when asked to use it, the receiver mostly could not"),
+  "Then say what failed: when the receiving model had to USE another model’s memory of the examples, not just be read, it mostly could not (32%, guessing 25%). The first two bars and the random one are medians over thirty pairs. The clue-only bar comes from the second test, on clue episodes, where those models answer correctly. Call part one unclear.")
 
 slide("close", '<div style="position:absolute;left:128px;top:250px;width:1100px"><p class="eyebrow">WHERE THIS IS GOING</p><h1 class="rise">“I know kung fu.”</h1><p class="lead rise d2" style="font-size:44px">Not yet. First: what exactly would be loaded, and how would we know it was understanding?</p><p class="rise d4" style="margin-top:48px">Code, rules and mistakes, in the open:<br>github.com/mattl3w1s/concept-microscope</p></div>'
   + svg(1200, 200, 620, 680, net(310, 340, 280, AMBER, 1), "A turning constellation")
