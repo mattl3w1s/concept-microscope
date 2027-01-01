@@ -30,3 +30,4 @@ Newest last. Mistakes stay in.
 - **02d pilot 1 unusable:** the models never tied names to definitions (right and other-name answers about equal). Format changed; second pilot queued behind the 06 pilot.
 - **06 pilot:** a full linear map beat the rotation and a blank sender in both pairs. Maps trained through the receiver failed their must-work check on one receiver and are left out. Rules fixed before training six new models.
 - **02d parked.** Pilot 2 still could not tie names to definitions. Lesson: check the easiest level alone before building all six.
+- Surveyed [robotics on a Mac](surveys/robotics.md) at the owner's request: feasible in simulation with small policies. Installing MuJoCo waits for their yes.
