@@ -283,6 +283,32 @@ def bar(n, label, value, color):
     return (lab(128, y + 6, 640, label, "text-align:right") + box(800, y, int(value * 900), 52, color, cls=f"grow d{n+1}", r=8)
             + lab(800 + int(value * 900) + 20, y + 6, 160, f"{value:.0%}", "text-align:left;font-weight:600"))
 
+def formation_chart():
+    logs = ROOT.parents[2] / "papers/02c-sorting-game/results"
+    lines = ((2, "matches both rule features", TEAL), (1, "matches one", AMBER), (0, "matches neither", ROSE))
+    out = ""
+    for p, seed in enumerate((1, 2, 3)):
+        x0 = 90 + p * 530
+        for v in (0, .5, 1):
+            y = 280 - v * 240
+            out += f'<line x1="{x0}" x2="{x0+470}" y1="{y}" y2="{y}" stroke="{DIM}" stroke-dasharray="3 7"/>'
+            if p == 0:
+                out += f'<text x="{x0-12}" y="{y+8}" text-anchor="end" font-size="24" fill="{PAPER}">{v:.0%}</text>'
+        rows = [json.loads(x) for x in (logs / f"seed-{seed}.jsonl").read_text().splitlines()]
+        for n, _, color in lines:
+            pts = " ".join(f"{x0+470*r['step']/3000:.0f},{280-r['by_rule'][n]*240:.0f}" for r in rows if r["step"] <= 3000)
+            out += f'<polyline points="{pts}" fill="none" stroke="{color}" stroke-width="4"/>'
+        out += f'<text x="{x0}" y="316" font-size="24" fill="{PAPER}">seed {seed} · steps 0 to 3,000</text>'
+    for i, (_, label, color) in enumerate(lines):
+        out += f'<line x1="{90+i*440}" x2="{134+i*440}" y1="356" y2="356" stroke="{color}" stroke-width="6"/><text x="{146+i*440}" y="364" font-size="26" fill="{PAPER}">{label}</text>'
+    return svg(128, 390, 1664, 380, out, "How often blocks are picked as training goes, three seeds. Picks narrow from loose likeness to exactly the blocks that match the rule.")
+
+slide("formation", head("EXPERIMENT 2 · WATCHING IT FORM", "From likeness to concept", "A tiny model plays the sorting game from scratch. How often it picks a block, by how much of the hidden rule the block matches.")
+  + formation_chart()
+  + lab(128, 800, 1664, "<b>One feature, then likeness, then the concept: in 2 of 3 models.</b> I asked for 3.", f"color:{ROSE};font-size:40px")
+  + foot("Our own blocks and stage definitions, not Vygotsky’s · tiny models · verdict: unclear"),
+  "All three narrowed from likeness to the concept. The third missed the one-feature stage by my definition. A smooth shift in weights could produce this too, so say stages are a description.")
+
 slide("move", head("EXPERIMENT 3 · RESULT", "Same answers, different insides", "A simple map lets one model read the hidden rule out of another. How often it reads it right:")
   + bar(0, "from its own states", .98, TEAL) + bar(1, "from another model that learned it", .56, TEAL)
   + bar(2, "from a model that only follows the clue", .17, ROSE) + bar(3, "through a random rotation", .17, DIM)

@@ -22,6 +22,7 @@ Nothing here has established that knowledge comes in modules that can be swapped
 |---|---|---|
 | 01 | [With a perfect checker, does self-training still starve a model's weak skills?](papers/01-starved-skills/draft.md) | [done](papers/01-starved-skills/draft.md): no, the weak skills did not get worse |
 | 02 | [Do true concepts carry across models where pseudoconcepts do not?](papers/02-concept-formation/draft.md) | [first experiment done](papers/02-concept-formation/draft.md): a heavy clue kept models from the rule |
+| 02c | [Does sorting go through stages from scratch?](papers/02c-sorting-game/draft.md) | [done](papers/02c-sorting-game/draft.md): in 2 of 3 models (unclear) |
 | 03 | [Can a rule be read out of one model through another?](papers/03-reading-across/draft.md) | [done](papers/03-reading-across/draft.md): rule partly readable, but the receiver barely uses it |
 
 ## How we work

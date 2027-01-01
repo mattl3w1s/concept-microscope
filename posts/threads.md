@@ -73,6 +73,17 @@ Drafts for the repository owner to edit and post. Nothing here has been posted. 
 
 6/ Tiny models, one kind of map. github.com/mattl3w1s/concept-microscope (built with AI assistance)
 
+## 7. Watching a concept form
+
+1/ Vygotsky watched children sort blocks and saw the concept arrive in stages. I had a tiny model learn a sorting game from scratch and saved it as it went. 🧵
+`images/formation.png`
+
+2/ Early on it sorts by one feature. Then by overall likeness: the more a block resembles the example, the likelier it picks it. Then exactly the right blocks.
+
+3/ All three models went likeness → concept. The one-feature step showed in 2 of 3 by the definition I fixed beforehand, so I'm calling it unclear.
+
+4/ Not a replication: my own blocks, my own stage definitions, and a smooth change could look like stages. github.com/mattl3w1s/concept-microscope (built with AI assistance)
+
 ## 4. Break the coincidence (for teachers too)
 
 1/ A child calls every tall red block a "dax" and is right every time. Do they understand "dax"?

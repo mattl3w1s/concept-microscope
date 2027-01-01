@@ -18,3 +18,5 @@ Newest last. Mistakes stay in.
 - **03 results.** Rule across models: unclear (kept 0.488, line 0.5; all 30 pairs above controls). Same answers, different insides: supported.
 - **03 part 3: not supported.** A receiver could not use another model's memory of the examples (kept 0.148). Text-only translation works (1.00), so the map itself is fine for words. **Mistake:** the reporting loop divided by zero on layer 3; fixed after the results were saved, verdict code unchanged.
 - **Mistake:** stopped and reported instead of continuing; the owner had to ask. Start the next item before writing the report.
+- Pilot for 02c showed that the "associative" label also catches a nearly right concept, so stages are defined from pick rates instead.
+- **02c result: unclear.** Stages in order in seeds 1 and 3; seed 2 missed the one-feature definition (a second pull of 0.22 to 0.34). All three went from likeness to concept.
