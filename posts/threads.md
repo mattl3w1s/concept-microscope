@@ -92,3 +92,17 @@ Drafts for the repository owner to edit and post. Nothing here has been posted. 
 `images/pseudo.png`
 
 3/ I'm building the same trap for small AI models and watching for the moment, if there is one, when the rule replaces the shortcut.
+
+## 8. Did anything actually transfer?
+
+1/ I joined the first layers of one small model to the rest of another, through a fitted map. It worked! Then I did the same with a model that had learned nothing. 🧵
+
+2/ In one robot setup (reaching with a 2-link arm, cut after one layer): trained sender 0.94 of targets, blank sender 0.90. Almost all of that "transfer" was the map.
+
+3/ Cut one layer deeper: trained 0.92, blank 0.15. There something the sender computed really was being used. Six new policies per arm, pass lines written first.
+
+4/ In language models the same check went the other way: a stronger map looked promising on two pairs, then on new models trained and blank senders came out about even (0.29 and 0.28).
+
+5/ Random-network controls are an old idea in model stitching (Lenc & Vedaldi, arXiv 1411.5908; see also arXiv 2303.11277). I'm repeating it because it changed my conclusion twice.
+
+6/ Tiny models, one laptop. Code and rules: github.com/mattl3w1s/concept-microscope (built with AI assistance)
