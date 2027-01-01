@@ -1,4 +1,5 @@
-import json, math, pathlib, random
+import json
+import statistics, math, pathlib, random
 ROOT = pathlib.Path(__file__).resolve().parents[1] / "runs/deck/project"
 (ROOT / "slides").mkdir(parents=True, exist_ok=True)
 INK, PAPER, AMBER, TEAL, ROSE, MUTED, DIM = "#F2E9D4", "#2B241C", "#8A5E14", "#2F5A68", "#9A3B28", "#5C5142", "#B8AA8C"
@@ -33,7 +34,7 @@ p {{ font-size:32px; line-height:1.4; margin:0; }}
 .todo {{ box-sizing:border-box; border:2px dashed {AMBER}; border-radius:2px; padding:32px; }}
 """
 order, sections = [], {}
-ROMAN = "I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX".split()
+ROMAN = "I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX XXI XXII".split()
 def frame(n):
     ticks = "".join(f'<line x1="{x}" y1="8" x2="{x}" y2="{20 if x%200==0 else 14}" stroke="{PAPER}" stroke-width="1"/>' for x in range(40, 1840, 40))
     return (f'<svg data-alt="decorative" style="position:absolute;left:28px;top:28px" width="1864" height="1024" viewBox="0 0 1864 1024">'
@@ -197,13 +198,13 @@ slide("pseudo", head("PART III · CATCHING A PSEUDOCONCEPT", "Break the coincide
   "Shortcut learning is well known in machine learning. What Vygotsky adds is a developmental order to look for.")
 
 # ---------- Part IV
-flow = [("Learn","Practise, keep what checks out, train on it.",AMBER,"tested once"),("Form","Catch the moment a rule replaces a shortcut.",ROSE,"tested once"),("Find","Read the concept inside the model.",TEAL,"tested once"),("Move","Carry it into another model.",PAPER,"ahead")]
+flow = [("Learn","Practise, keep what checks out, train on it.",AMBER,"tested once"),("Form","Catch the moment a rule replaces a shortcut.",ROSE,"tested once"),("Find","Read the concept inside the model.",TEAL,"tested once"),("Move","Carry it into another model.",PAPER,"first tries")]
 body = head("PART IV · THE HUNT", "Learn it, watch it form, find it, move it", "The long goal: swappable modules of knowledge. Nobody has shown knowledge comes that way.")
 for n,(t,b,c,state) in enumerate(flow):
     body += f'<div class="card rise d{n+1}" style="position:absolute;left:{128+n*432}px;top:460px;width:368px;height:340px;border-color:{c}"><h3 style="color:{c}">{t}</h3><p class="lead">{b}</p></div>'
     body += lab(128+n*432, 820, 368, state.upper(), f"color:{c};letter-spacing:3px")
     if n<3: body += svg(498+n*432, 600, 60, 40, f'<path d="M4 20 H44 M34 8 L50 20 L34 32" fill="none" stroke="{MUTED}" stroke-width="4"/>', "Then")
-slide("program", body, "Be plain about state: three experiments done with mixed or negative results, one is a question.", section="Part IV: The hunt")
+slide("program", body, "Be plain about state: first experiments done everywhere, results mixed; the robot transfer is the clearest.", section="Part IV: The hunt")
 
 loop = [("1. Answer","The model tries many problems.",760,380,TEAL),("2. Check","An exact checker keeps the right ones.",1240,620,AMBER),("3. Train","It learns from only those.",280,620,ROSE)]
 body = head("EXPERIMENT 1 · LEARNING", "A perfect checker can still play favorites")
@@ -315,6 +316,37 @@ slide("move", head("EXPERIMENT 3 · RESULT", "Same answers, different insides", 
   + lab(128, 790, 1664, "<b>Partly carries.</b> I asked for half the gain over chance; it got 49%.", f"color:{ROSE};font-size:40px")
   + foot("Median of 30 pairs; the clue-only bar is from a second test · tiny models · chance 17% · when asked to use it, the receiver mostly could not"),
   "Then say what failed: when the receiving model had to USE another model’s memory of the examples, not just be read, it mostly could not (32%, guessing 25%). The first two bars and the random one are medians over thirty pairs. The clue-only bar comes from the second test, on clue episodes, where those models answer correctly. Call part one unclear.")
+
+def transfer_bars():
+    rows = json.loads((ROOT.parents[2] / "papers/08-robot-stitching/results.json").read_text())["3"]["2"]
+    med = lambda k: statistics.median(r[k] for r in rows)
+    return (bar(0, "the receiver on its own", med("own"), TEAL) + bar(1, "with a trained model’s layers", med("sender linear"), TEAL)
+            + bar(2, "same, but only a rotation map", med("sender rotation"), AMBER) + bar(3, "with layers that learned nothing", med("blank linear"), ROSE))
+
+slide("transfer", head("EXPERIMENT 4 · IN A BODY", "Did anything actually transfer?", "Small policies steer a three-link arm. One policy’s first two layers feed another’s last. Share of targets reached:")
+  + transfer_bars()
+  + lab(128, 790, 1664, "<b>Yes, through a linear map.</b> The layers that learned nothing are the check.", f"color:{ROSE};font-size:40px")
+  + foot("Median of 30 pairs · tiny policies, one body, joint angles only · a receiver did not pick up a skill it never learned this way"),
+  "Always show the blank sender. Cut one layer earlier and it did nearly as well as a trained one. Random-network controls are known in model stitching; not our idea.")
+
+def shortcut_curves():
+    rows = json.loads((ROOT.parents[2] / "papers/09-shortcut/results.json").read_text())
+    shares = sorted({r["share"] for r in rows})
+    x = lambda i: 110 + i * 330
+    y = lambda v: 300 - v * 260
+    out = "".join(f'<line x1="90" x2="1450" y1="{y(v)}" y2="{y(v)}" stroke="{DIM}" stroke-dasharray="3 7"/><text x="78" y="{y(v)+8}" text-anchor="end" font-size="24" fill="{PAPER}">{v:.0%}</text>' for v in (0, .5, 1))
+    for key, color, name in (("success", TEAL, "normal success"), ("reliance", AMBER, "reliance score"), ("goal", ROSE, "goal, marker moved")):
+        pts = [(x(i), y(statistics.median(r[key] for r in rows if r["share"] == s))) for i, s in enumerate(shares)]
+        out += f'<polyline points="{" ".join(f"{a},{b:.0f}" for a, b in pts)}" fill="none" stroke="{color}" stroke-width="5"/>'
+        out += f'<text x="1465" y="{pts[-1][1]+8:.0f}" font-size="24" fill="{color}">{name}</text>'
+    out += "".join(f'<text x="{x(i)}" y="340" text-anchor="middle" font-size="26" fill="{PAPER}">{s:.0%}</text>' for i, s in enumerate(shares))
+    return svg(128, 390, 1790, 355, out, "As the marker sits on the goal more often in training, normal success stays near 97 percent while success with a moved marker falls from 85 to 10 percent")
+
+slide("quiet", head("EXPERIMENT 5 · SHORTCUTS", "Perfect until the marker moves", "A marker usually sat on the goal during training. Across: how often it did. Eight policies each, medians.")
+  + shortcut_curves()
+  + lab(128, 790, 1664, "<b>Ordinary testing sees nothing.</b> Predicting failure policy by policy: no verdict.", f"color:{ROSE};font-size:40px")
+  + foot("One toy arm with a planted cue · shortcut learning is long known · the score was not the pre-set test"),
+  "The reliance score falls in step but is badly calibrated: 0.71 for a policy that reaches one goal in ten. The pre-set test could not be judged, so show this as an observation.")
 
 slide("close", '<div style="position:absolute;left:128px;top:250px;width:1100px"><p class="eyebrow">WHERE THIS IS GOING</p><h1 class="rise">“I know kung fu.”</h1><p class="lead rise d2" style="font-size:44px">Not yet. First: what exactly would be loaded, and how would we know it was understanding?</p><p class="rise d4" style="margin-top:48px">Code, rules and mistakes, in the open:<br>github.com/mattl3w1s/concept-microscope</p></div>'
   + svg(1200, 200, 620, 680, net(310, 340, 280, AMBER, 1), "A turning constellation")

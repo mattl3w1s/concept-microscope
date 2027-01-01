@@ -7,7 +7,7 @@ One deck, four parts, each able to stand alone as a short talk (open with plate 
 | I. Plato | III–IV | Different learners may find the same shape | yes |
 | II. Plato's Key | V–VII | A fact can be moved between models with a very simple map; concepts are untested by us | yes, on the published paper |
 | III. Vygotsky | VIII–X | Sounding right and understanding can be told apart by breaking a coincidence | yes |
-| IV. The hunt | XI–XVIII | Learn it, watch it form, find it, move it | three first results in; moving a concept is still to come |
+| IV. The hunt | XI–XXI | Learn it, watch it form, find it, move it | three first results in; moving a concept is still to come |
 
 **Still open:** whether a receiving model can *use* what is carried across.
 
