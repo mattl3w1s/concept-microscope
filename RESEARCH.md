@@ -12,6 +12,7 @@ Distilled from what went right and wrong. Each rule names the mistake or near mi
 
 ## Writing the rules
 
+- **Pilot the spread, not only the average.** A test that ranked policies within a setting found seeds nearly identical there.
 - **Write the pass line before the run.** 0.488 against a line of 0.5 would have been easy to call a success.
 - **Make the test require what the title says.** A hypothesis about "passing through" a stage passed although no model left it.
 - **Check a label against a random player.** "Associative" was earned by luck 69% of the time with two picks.
