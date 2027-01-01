@@ -24,6 +24,7 @@ Nothing here has established that knowledge comes in modules that can be swapped
 | 02 | [Do true concepts carry across models where pseudoconcepts do not?](papers/02-concept-formation/draft.md) | [first experiment done](papers/02-concept-formation/draft.md): a heavy clue kept models from the rule |
 | 02c | [Does sorting go through stages from scratch?](papers/02c-sorting-game/draft.md) | [done](papers/02c-sorting-game/draft.md): in 2 of 3 models (unclear) |
 | 03 | [Can a rule be read out of one model through another?](papers/03-reading-across/draft.md) | [done](papers/03-reading-across/draft.md): rule partly readable, but the receiver barely uses it |
+| 08 | [Can one reaching policy use what another computed?](papers/08-robot-stitching/draft.md) | [done](papers/08-robot-stitching/draft.md): yes through a linear map, same body |
 
 ## How we work
 

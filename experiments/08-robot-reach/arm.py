@@ -31,12 +31,15 @@ class Reach:
         self.model = arm(links)
         self.data = mujoco.MjData(self.model)
         self.jacobian = np.zeros((3, links))
+        self.half = 0        # +1 or -1 keeps targets on that side of the base
 
     def reset(self, rng):
         mujoco.mj_resetData(self.model, self.data)
         self.data.qpos[:] = rng.uniform(-2.0, 2.0, self.links)
         radius, angle = REACH * np.sqrt(rng.uniform(0.09, 0.81)), rng.uniform(-np.pi, np.pi)
         self.target = radius * np.array([np.cos(angle), np.sin(angle)])
+        if self.half:
+            self.target[0] = abs(self.target[0]) * self.half
         mujoco.mj_forward(self.model, self.data)
 
     def tip(self):

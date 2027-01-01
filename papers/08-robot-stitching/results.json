@@ -1,0 +1,1820 @@
+{
+ "2": {
+  "1": [
+   {
+    "from": 10,
+    "to": 11,
+    "own": 0.97,
+    "sender rotation": 0.115,
+    "sender linear": 0.96,
+    "blank rotation": 0.02,
+    "blank linear": 0.85,
+    "raw linear": 0.035
+   },
+   {
+    "from": 10,
+    "to": 12,
+    "own": 0.925,
+    "sender rotation": 0.43,
+    "sender linear": 0.92,
+    "blank rotation": 0.04,
+    "blank linear": 0.885,
+    "raw linear": 0.115
+   },
+   {
+    "from": 10,
+    "to": 13,
+    "own": 0.965,
+    "sender rotation": 0.235,
+    "sender linear": 0.92,
+    "blank rotation": 0.03,
+    "blank linear": 0.87,
+    "raw linear": 0.015
+   },
+   {
+    "from": 10,
+    "to": 14,
+    "own": 0.965,
+    "sender rotation": 0.21,
+    "sender linear": 0.895,
+    "blank rotation": 0.025,
+    "blank linear": 0.88,
+    "raw linear": 0.015
+   },
+   {
+    "from": 10,
+    "to": 15,
+    "own": 0.995,
+    "sender rotation": 0.185,
+    "sender linear": 1.0,
+    "blank rotation": 0.005,
+    "blank linear": 0.97,
+    "raw linear": 0.005
+   },
+   {
+    "from": 11,
+    "to": 10,
+    "own": 0.985,
+    "sender rotation": 0.155,
+    "sender linear": 0.94,
+    "blank rotation": 0.02,
+    "blank linear": 0.975,
+    "raw linear": 0.085
+   },
+   {
+    "from": 11,
+    "to": 12,
+    "own": 0.925,
+    "sender rotation": 0.23,
+    "sender linear": 0.865,
+    "blank rotation": 0.045,
+    "blank linear": 0.91,
+    "raw linear": 0.115
+   },
+   {
+    "from": 11,
+    "to": 13,
+    "own": 0.965,
+    "sender rotation": 0.205,
+    "sender linear": 0.93,
+    "blank rotation": 0.02,
+    "blank linear": 0.91,
+    "raw linear": 0.015
+   },
+   {
+    "from": 11,
+    "to": 14,
+    "own": 0.965,
+    "sender rotation": 0.28,
+    "sender linear": 0.93,
+    "blank rotation": 0.025,
+    "blank linear": 0.84,
+    "raw linear": 0.015
+   },
+   {
+    "from": 11,
+    "to": 15,
+    "own": 0.995,
+    "sender rotation": 0.15,
+    "sender linear": 0.99,
+    "blank rotation": 0.005,
+    "blank linear": 0.95,
+    "raw linear": 0.005
+   },
+   {
+    "from": 12,
+    "to": 10,
+    "own": 0.985,
+    "sender rotation": 0.195,
+    "sender linear": 0.975,
+    "blank rotation": 0.015,
+    "blank linear": 0.97,
+    "raw linear": 0.085
+   },
+   {
+    "from": 12,
+    "to": 11,
+    "own": 0.97,
+    "sender rotation": 0.185,
+    "sender linear": 0.96,
+    "blank rotation": 0.02,
+    "blank linear": 0.895,
+    "raw linear": 0.035
+   },
+   {
+    "from": 12,
+    "to": 13,
+    "own": 0.965,
+    "sender rotation": 0.265,
+    "sender linear": 0.975,
+    "blank rotation": 0.005,
+    "blank linear": 0.87,
+    "raw linear": 0.015
+   },
+   {
+    "from": 12,
+    "to": 14,
+    "own": 0.965,
+    "sender rotation": 0.21,
+    "sender linear": 0.895,
+    "blank rotation": 0.04,
+    "blank linear": 0.885,
+    "raw linear": 0.015
+   },
+   {
+    "from": 12,
+    "to": 15,
+    "own": 0.995,
+    "sender rotation": 0.14,
+    "sender linear": 0.975,
+    "blank rotation": 0.03,
+    "blank linear": 0.955,
+    "raw linear": 0.005
+   },
+   {
+    "from": 13,
+    "to": 10,
+    "own": 0.985,
+    "sender rotation": 0.15,
+    "sender linear": 0.925,
+    "blank rotation": 0.03,
+    "blank linear": 0.97,
+    "raw linear": 0.085
+   },
+   {
+    "from": 13,
+    "to": 11,
+    "own": 0.97,
+    "sender rotation": 0.285,
+    "sender linear": 0.935,
+    "blank rotation": 0.025,
+    "blank linear": 0.87,
+    "raw linear": 0.035
+   },
+   {
+    "from": 13,
+    "to": 12,
+    "own": 0.925,
+    "sender rotation": 0.285,
+    "sender linear": 0.905,
+    "blank rotation": 0.04,
+    "blank linear": 0.885,
+    "raw linear": 0.115
+   },
+   {
+    "from": 13,
+    "to": 14,
+    "own": 0.965,
+    "sender rotation": 0.23,
+    "sender linear": 0.945,
+    "blank rotation": 0.055,
+    "blank linear": 0.84,
+    "raw linear": 0.015
+   },
+   {
+    "from": 13,
+    "to": 15,
+    "own": 0.995,
+    "sender rotation": 0.095,
+    "sender linear": 0.935,
+    "blank rotation": 0.01,
+    "blank linear": 0.965,
+    "raw linear": 0.005
+   },
+   {
+    "from": 14,
+    "to": 10,
+    "own": 0.985,
+    "sender rotation": 0.125,
+    "sender linear": 0.965,
+    "blank rotation": 0.015,
+    "blank linear": 0.985,
+    "raw linear": 0.085
+   },
+   {
+    "from": 14,
+    "to": 11,
+    "own": 0.97,
+    "sender rotation": 0.21,
+    "sender linear": 0.955,
+    "blank rotation": 0.005,
+    "blank linear": 0.895,
+    "raw linear": 0.035
+   },
+   {
+    "from": 14,
+    "to": 12,
+    "own": 0.925,
+    "sender rotation": 0.17,
+    "sender linear": 0.91,
+    "blank rotation": 0.035,
+    "blank linear": 0.905,
+    "raw linear": 0.115
+   },
+   {
+    "from": 14,
+    "to": 13,
+    "own": 0.965,
+    "sender rotation": 0.11,
+    "sender linear": 0.94,
+    "blank rotation": 0.005,
+    "blank linear": 0.9,
+    "raw linear": 0.015
+   },
+   {
+    "from": 14,
+    "to": 15,
+    "own": 0.995,
+    "sender rotation": 0.16,
+    "sender linear": 0.97,
+    "blank rotation": 0.02,
+    "blank linear": 0.94,
+    "raw linear": 0.005
+   },
+   {
+    "from": 15,
+    "to": 10,
+    "own": 0.985,
+    "sender rotation": 0.18,
+    "sender linear": 0.94,
+    "blank rotation": 0.03,
+    "blank linear": 0.97,
+    "raw linear": 0.085
+   },
+   {
+    "from": 15,
+    "to": 11,
+    "own": 0.97,
+    "sender rotation": 0.11,
+    "sender linear": 0.96,
+    "blank rotation": 0.03,
+    "blank linear": 0.88,
+    "raw linear": 0.035
+   },
+   {
+    "from": 15,
+    "to": 12,
+    "own": 0.925,
+    "sender rotation": 0.23,
+    "sender linear": 0.89,
+    "blank rotation": 0.015,
+    "blank linear": 0.91,
+    "raw linear": 0.115
+   },
+   {
+    "from": 15,
+    "to": 13,
+    "own": 0.965,
+    "sender rotation": 0.07,
+    "sender linear": 0.93,
+    "blank rotation": 0.005,
+    "blank linear": 0.875,
+    "raw linear": 0.015
+   },
+   {
+    "from": 15,
+    "to": 14,
+    "own": 0.965,
+    "sender rotation": 0.2,
+    "sender linear": 0.905,
+    "blank rotation": 0.04,
+    "blank linear": 0.9,
+    "raw linear": 0.015
+   }
+  ],
+  "2": [
+   {
+    "from": 10,
+    "to": 11,
+    "own": 0.97,
+    "sender rotation": 0.52,
+    "sender linear": 0.94,
+    "blank rotation": 0.0,
+    "blank linear": 0.16,
+    "raw linear": 0.0
+   },
+   {
+    "from": 10,
+    "to": 12,
+    "own": 0.925,
+    "sender rotation": 0.485,
+    "sender linear": 0.905,
+    "blank rotation": 0.005,
+    "blank linear": 0.205,
+    "raw linear": 0.005
+   },
+   {
+    "from": 10,
+    "to": 13,
+    "own": 0.965,
+    "sender rotation": 0.36,
+    "sender linear": 0.895,
+    "blank rotation": 0.0,
+    "blank linear": 0.13,
+    "raw linear": 0.0
+   },
+   {
+    "from": 10,
+    "to": 14,
+    "own": 0.965,
+    "sender rotation": 0.54,
+    "sender linear": 0.87,
+    "blank rotation": 0.0,
+    "blank linear": 0.17,
+    "raw linear": 0.0
+   },
+   {
+    "from": 10,
+    "to": 15,
+    "own": 0.995,
+    "sender rotation": 0.535,
+    "sender linear": 0.85,
+    "blank rotation": 0.0,
+    "blank linear": 0.125,
+    "raw linear": 0.005
+   },
+   {
+    "from": 11,
+    "to": 10,
+    "own": 0.985,
+    "sender rotation": 0.625,
+    "sender linear": 0.95,
+    "blank rotation": 0.0,
+    "blank linear": 0.23,
+    "raw linear": 0.005
+   },
+   {
+    "from": 11,
+    "to": 12,
+    "own": 0.925,
+    "sender rotation": 0.52,
+    "sender linear": 0.935,
+    "blank rotation": 0.005,
+    "blank linear": 0.21,
+    "raw linear": 0.005
+   },
+   {
+    "from": 11,
+    "to": 13,
+    "own": 0.965,
+    "sender rotation": 0.385,
+    "sender linear": 0.935,
+    "blank rotation": 0.0,
+    "blank linear": 0.13,
+    "raw linear": 0.0
+   },
+   {
+    "from": 11,
+    "to": 14,
+    "own": 0.965,
+    "sender rotation": 0.48,
+    "sender linear": 0.925,
+    "blank rotation": 0.005,
+    "blank linear": 0.15,
+    "raw linear": 0.0
+   },
+   {
+    "from": 11,
+    "to": 15,
+    "own": 0.995,
+    "sender rotation": 0.45,
+    "sender linear": 0.94,
+    "blank rotation": 0.01,
+    "blank linear": 0.175,
+    "raw linear": 0.005
+   },
+   {
+    "from": 12,
+    "to": 10,
+    "own": 0.985,
+    "sender rotation": 0.51,
+    "sender linear": 0.89,
+    "blank rotation": 0.0,
+    "blank linear": 0.11,
+    "raw linear": 0.005
+   },
+   {
+    "from": 12,
+    "to": 11,
+    "own": 0.97,
+    "sender rotation": 0.615,
+    "sender linear": 0.895,
+    "blank rotation": 0.0,
+    "blank linear": 0.07,
+    "raw linear": 0.0
+   },
+   {
+    "from": 12,
+    "to": 13,
+    "own": 0.965,
+    "sender rotation": 0.37,
+    "sender linear": 0.875,
+    "blank rotation": 0.015,
+    "blank linear": 0.05,
+    "raw linear": 0.0
+   },
+   {
+    "from": 12,
+    "to": 14,
+    "own": 0.965,
+    "sender rotation": 0.485,
+    "sender linear": 0.895,
+    "blank rotation": 0.0,
+    "blank linear": 0.14,
+    "raw linear": 0.0
+   },
+   {
+    "from": 12,
+    "to": 15,
+    "own": 0.995,
+    "sender rotation": 0.31,
+    "sender linear": 0.94,
+    "blank rotation": 0.0,
+    "blank linear": 0.085,
+    "raw linear": 0.005
+   },
+   {
+    "from": 13,
+    "to": 10,
+    "own": 0.985,
+    "sender rotation": 0.555,
+    "sender linear": 0.96,
+    "blank rotation": 0.01,
+    "blank linear": 0.18,
+    "raw linear": 0.005
+   },
+   {
+    "from": 13,
+    "to": 11,
+    "own": 0.97,
+    "sender rotation": 0.51,
+    "sender linear": 0.93,
+    "blank rotation": 0.0,
+    "blank linear": 0.15,
+    "raw linear": 0.0
+   },
+   {
+    "from": 13,
+    "to": 12,
+    "own": 0.925,
+    "sender rotation": 0.45,
+    "sender linear": 0.905,
+    "blank rotation": 0.0,
+    "blank linear": 0.215,
+    "raw linear": 0.005
+   },
+   {
+    "from": 13,
+    "to": 14,
+    "own": 0.965,
+    "sender rotation": 0.435,
+    "sender linear": 0.805,
+    "blank rotation": 0.0,
+    "blank linear": 0.17,
+    "raw linear": 0.0
+   },
+   {
+    "from": 13,
+    "to": 15,
+    "own": 0.995,
+    "sender rotation": 0.46,
+    "sender linear": 0.855,
+    "blank rotation": 0.005,
+    "blank linear": 0.13,
+    "raw linear": 0.005
+   },
+   {
+    "from": 14,
+    "to": 10,
+    "own": 0.985,
+    "sender rotation": 0.44,
+    "sender linear": 0.94,
+    "blank rotation": 0.0,
+    "blank linear": 0.12,
+    "raw linear": 0.005
+   },
+   {
+    "from": 14,
+    "to": 11,
+    "own": 0.97,
+    "sender rotation": 0.605,
+    "sender linear": 0.97,
+    "blank rotation": 0.005,
+    "blank linear": 0.09,
+    "raw linear": 0.0
+   },
+   {
+    "from": 14,
+    "to": 12,
+    "own": 0.925,
+    "sender rotation": 0.49,
+    "sender linear": 0.915,
+    "blank rotation": 0.0,
+    "blank linear": 0.13,
+    "raw linear": 0.005
+   },
+   {
+    "from": 14,
+    "to": 13,
+    "own": 0.965,
+    "sender rotation": 0.27,
+    "sender linear": 0.95,
+    "blank rotation": 0.0,
+    "blank linear": 0.07,
+    "raw linear": 0.0
+   },
+   {
+    "from": 14,
+    "to": 15,
+    "own": 0.995,
+    "sender rotation": 0.46,
+    "sender linear": 0.96,
+    "blank rotation": 0.0,
+    "blank linear": 0.135,
+    "raw linear": 0.005
+   },
+   {
+    "from": 15,
+    "to": 10,
+    "own": 0.985,
+    "sender rotation": 0.36,
+    "sender linear": 0.93,
+    "blank rotation": 0.0,
+    "blank linear": 0.175,
+    "raw linear": 0.005
+   },
+   {
+    "from": 15,
+    "to": 11,
+    "own": 0.97,
+    "sender rotation": 0.405,
+    "sender linear": 0.92,
+    "blank rotation": 0.0,
+    "blank linear": 0.17,
+    "raw linear": 0.0
+   },
+   {
+    "from": 15,
+    "to": 12,
+    "own": 0.925,
+    "sender rotation": 0.245,
+    "sender linear": 0.93,
+    "blank rotation": 0.0,
+    "blank linear": 0.25,
+    "raw linear": 0.005
+   },
+   {
+    "from": 15,
+    "to": 13,
+    "own": 0.965,
+    "sender rotation": 0.285,
+    "sender linear": 0.895,
+    "blank rotation": 0.0,
+    "blank linear": 0.205,
+    "raw linear": 0.0
+   },
+   {
+    "from": 15,
+    "to": 14,
+    "own": 0.965,
+    "sender rotation": 0.36,
+    "sender linear": 0.905,
+    "blank rotation": 0.0,
+    "blank linear": 0.135,
+    "raw linear": 0.0
+   }
+  ]
+ },
+ "3": {
+  "1": [
+   {
+    "from": 10,
+    "to": 11,
+    "own": 0.92,
+    "sender rotation": 0.255,
+    "sender linear": 0.545,
+    "blank rotation": 0.015,
+    "blank linear": 0.48,
+    "raw linear": 0.03
+   },
+   {
+    "from": 10,
+    "to": 12,
+    "own": 0.93,
+    "sender rotation": 0.2,
+    "sender linear": 0.605,
+    "blank rotation": 0.02,
+    "blank linear": 0.49,
+    "raw linear": 0.06
+   },
+   {
+    "from": 10,
+    "to": 13,
+    "own": 0.94,
+    "sender rotation": 0.16,
+    "sender linear": 0.58,
+    "blank rotation": 0.015,
+    "blank linear": 0.465,
+    "raw linear": 0.025
+   },
+   {
+    "from": 10,
+    "to": 14,
+    "own": 0.95,
+    "sender rotation": 0.11,
+    "sender linear": 0.625,
+    "blank rotation": 0.02,
+    "blank linear": 0.48,
+    "raw linear": 0.02
+   },
+   {
+    "from": 10,
+    "to": 15,
+    "own": 0.92,
+    "sender rotation": 0.17,
+    "sender linear": 0.555,
+    "blank rotation": 0.01,
+    "blank linear": 0.445,
+    "raw linear": 0.075
+   },
+   {
+    "from": 11,
+    "to": 10,
+    "own": 0.93,
+    "sender rotation": 0.095,
+    "sender linear": 0.65,
+    "blank rotation": 0.0,
+    "blank linear": 0.435,
+    "raw linear": 0.015
+   },
+   {
+    "from": 11,
+    "to": 12,
+    "own": 0.93,
+    "sender rotation": 0.17,
+    "sender linear": 0.555,
+    "blank rotation": 0.0,
+    "blank linear": 0.575,
+    "raw linear": 0.06
+   },
+   {
+    "from": 11,
+    "to": 13,
+    "own": 0.94,
+    "sender rotation": 0.125,
+    "sender linear": 0.64,
+    "blank rotation": 0.01,
+    "blank linear": 0.5,
+    "raw linear": 0.025
+   },
+   {
+    "from": 11,
+    "to": 14,
+    "own": 0.95,
+    "sender rotation": 0.14,
+    "sender linear": 0.62,
+    "blank rotation": 0.035,
+    "blank linear": 0.455,
+    "raw linear": 0.02
+   },
+   {
+    "from": 11,
+    "to": 15,
+    "own": 0.92,
+    "sender rotation": 0.12,
+    "sender linear": 0.565,
+    "blank rotation": 0.02,
+    "blank linear": 0.495,
+    "raw linear": 0.075
+   },
+   {
+    "from": 12,
+    "to": 10,
+    "own": 0.93,
+    "sender rotation": 0.175,
+    "sender linear": 0.61,
+    "blank rotation": 0.02,
+    "blank linear": 0.46,
+    "raw linear": 0.015
+   },
+   {
+    "from": 12,
+    "to": 11,
+    "own": 0.92,
+    "sender rotation": 0.235,
+    "sender linear": 0.565,
+    "blank rotation": 0.01,
+    "blank linear": 0.47,
+    "raw linear": 0.03
+   },
+   {
+    "from": 12,
+    "to": 13,
+    "own": 0.94,
+    "sender rotation": 0.21,
+    "sender linear": 0.485,
+    "blank rotation": 0.015,
+    "blank linear": 0.455,
+    "raw linear": 0.025
+   },
+   {
+    "from": 12,
+    "to": 14,
+    "own": 0.95,
+    "sender rotation": 0.205,
+    "sender linear": 0.62,
+    "blank rotation": 0.02,
+    "blank linear": 0.525,
+    "raw linear": 0.02
+   },
+   {
+    "from": 12,
+    "to": 15,
+    "own": 0.92,
+    "sender rotation": 0.17,
+    "sender linear": 0.595,
+    "blank rotation": 0.0,
+    "blank linear": 0.475,
+    "raw linear": 0.075
+   },
+   {
+    "from": 13,
+    "to": 10,
+    "own": 0.93,
+    "sender rotation": 0.155,
+    "sender linear": 0.64,
+    "blank rotation": 0.015,
+    "blank linear": 0.475,
+    "raw linear": 0.015
+   },
+   {
+    "from": 13,
+    "to": 11,
+    "own": 0.92,
+    "sender rotation": 0.16,
+    "sender linear": 0.58,
+    "blank rotation": 0.005,
+    "blank linear": 0.47,
+    "raw linear": 0.03
+   },
+   {
+    "from": 13,
+    "to": 12,
+    "own": 0.93,
+    "sender rotation": 0.255,
+    "sender linear": 0.61,
+    "blank rotation": 0.02,
+    "blank linear": 0.54,
+    "raw linear": 0.06
+   },
+   {
+    "from": 13,
+    "to": 14,
+    "own": 0.95,
+    "sender rotation": 0.195,
+    "sender linear": 0.535,
+    "blank rotation": 0.01,
+    "blank linear": 0.52,
+    "raw linear": 0.02
+   },
+   {
+    "from": 13,
+    "to": 15,
+    "own": 0.92,
+    "sender rotation": 0.175,
+    "sender linear": 0.58,
+    "blank rotation": 0.005,
+    "blank linear": 0.455,
+    "raw linear": 0.075
+   },
+   {
+    "from": 14,
+    "to": 10,
+    "own": 0.93,
+    "sender rotation": 0.155,
+    "sender linear": 0.585,
+    "blank rotation": 0.015,
+    "blank linear": 0.445,
+    "raw linear": 0.015
+   },
+   {
+    "from": 14,
+    "to": 11,
+    "own": 0.92,
+    "sender rotation": 0.175,
+    "sender linear": 0.525,
+    "blank rotation": 0.01,
+    "blank linear": 0.555,
+    "raw linear": 0.03
+   },
+   {
+    "from": 14,
+    "to": 12,
+    "own": 0.93,
+    "sender rotation": 0.225,
+    "sender linear": 0.585,
+    "blank rotation": 0.015,
+    "blank linear": 0.465,
+    "raw linear": 0.06
+   },
+   {
+    "from": 14,
+    "to": 13,
+    "own": 0.94,
+    "sender rotation": 0.175,
+    "sender linear": 0.565,
+    "blank rotation": 0.01,
+    "blank linear": 0.525,
+    "raw linear": 0.025
+   },
+   {
+    "from": 14,
+    "to": 15,
+    "own": 0.92,
+    "sender rotation": 0.14,
+    "sender linear": 0.59,
+    "blank rotation": 0.02,
+    "blank linear": 0.445,
+    "raw linear": 0.075
+   },
+   {
+    "from": 15,
+    "to": 10,
+    "own": 0.93,
+    "sender rotation": 0.195,
+    "sender linear": 0.585,
+    "blank rotation": 0.005,
+    "blank linear": 0.475,
+    "raw linear": 0.015
+   },
+   {
+    "from": 15,
+    "to": 11,
+    "own": 0.92,
+    "sender rotation": 0.19,
+    "sender linear": 0.575,
+    "blank rotation": 0.03,
+    "blank linear": 0.475,
+    "raw linear": 0.03
+   },
+   {
+    "from": 15,
+    "to": 12,
+    "own": 0.93,
+    "sender rotation": 0.175,
+    "sender linear": 0.57,
+    "blank rotation": 0.01,
+    "blank linear": 0.49,
+    "raw linear": 0.06
+   },
+   {
+    "from": 15,
+    "to": 13,
+    "own": 0.94,
+    "sender rotation": 0.165,
+    "sender linear": 0.595,
+    "blank rotation": 0.02,
+    "blank linear": 0.5,
+    "raw linear": 0.025
+   },
+   {
+    "from": 15,
+    "to": 14,
+    "own": 0.95,
+    "sender rotation": 0.16,
+    "sender linear": 0.545,
+    "blank rotation": 0.02,
+    "blank linear": 0.475,
+    "raw linear": 0.02
+   }
+  ],
+  "2": [
+   {
+    "from": 10,
+    "to": 11,
+    "own": 0.92,
+    "sender rotation": 0.24,
+    "sender linear": 0.495,
+    "blank rotation": 0.005,
+    "blank linear": 0.015,
+    "raw linear": 0.015
+   },
+   {
+    "from": 10,
+    "to": 12,
+    "own": 0.93,
+    "sender rotation": 0.35,
+    "sender linear": 0.6,
+    "blank rotation": 0.01,
+    "blank linear": 0.025,
+    "raw linear": 0.02
+   },
+   {
+    "from": 10,
+    "to": 13,
+    "own": 0.94,
+    "sender rotation": 0.165,
+    "sender linear": 0.58,
+    "blank rotation": 0.01,
+    "blank linear": 0.025,
+    "raw linear": 0.02
+   },
+   {
+    "from": 10,
+    "to": 14,
+    "own": 0.95,
+    "sender rotation": 0.25,
+    "sender linear": 0.535,
+    "blank rotation": 0.005,
+    "blank linear": 0.035,
+    "raw linear": 0.005
+   },
+   {
+    "from": 10,
+    "to": 15,
+    "own": 0.92,
+    "sender rotation": 0.275,
+    "sender linear": 0.55,
+    "blank rotation": 0.0,
+    "blank linear": 0.02,
+    "raw linear": 0.005
+   },
+   {
+    "from": 11,
+    "to": 10,
+    "own": 0.93,
+    "sender rotation": 0.24,
+    "sender linear": 0.615,
+    "blank rotation": 0.0,
+    "blank linear": 0.025,
+    "raw linear": 0.0
+   },
+   {
+    "from": 11,
+    "to": 12,
+    "own": 0.93,
+    "sender rotation": 0.305,
+    "sender linear": 0.625,
+    "blank rotation": 0.01,
+    "blank linear": 0.015,
+    "raw linear": 0.02
+   },
+   {
+    "from": 11,
+    "to": 13,
+    "own": 0.94,
+    "sender rotation": 0.25,
+    "sender linear": 0.505,
+    "blank rotation": 0.01,
+    "blank linear": 0.03,
+    "raw linear": 0.02
+   },
+   {
+    "from": 11,
+    "to": 14,
+    "own": 0.95,
+    "sender rotation": 0.28,
+    "sender linear": 0.58,
+    "blank rotation": 0.0,
+    "blank linear": 0.04,
+    "raw linear": 0.005
+   },
+   {
+    "from": 11,
+    "to": 15,
+    "own": 0.92,
+    "sender rotation": 0.25,
+    "sender linear": 0.53,
+    "blank rotation": 0.005,
+    "blank linear": 0.015,
+    "raw linear": 0.005
+   },
+   {
+    "from": 12,
+    "to": 10,
+    "own": 0.93,
+    "sender rotation": 0.275,
+    "sender linear": 0.565,
+    "blank rotation": 0.005,
+    "blank linear": 0.015,
+    "raw linear": 0.0
+   },
+   {
+    "from": 12,
+    "to": 11,
+    "own": 0.92,
+    "sender rotation": 0.24,
+    "sender linear": 0.51,
+    "blank rotation": 0.005,
+    "blank linear": 0.045,
+    "raw linear": 0.015
+   },
+   {
+    "from": 12,
+    "to": 13,
+    "own": 0.94,
+    "sender rotation": 0.28,
+    "sender linear": 0.535,
+    "blank rotation": 0.005,
+    "blank linear": 0.045,
+    "raw linear": 0.02
+   },
+   {
+    "from": 12,
+    "to": 14,
+    "own": 0.95,
+    "sender rotation": 0.16,
+    "sender linear": 0.51,
+    "blank rotation": 0.005,
+    "blank linear": 0.035,
+    "raw linear": 0.005
+   },
+   {
+    "from": 12,
+    "to": 15,
+    "own": 0.92,
+    "sender rotation": 0.195,
+    "sender linear": 0.525,
+    "blank rotation": 0.01,
+    "blank linear": 0.04,
+    "raw linear": 0.005
+   },
+   {
+    "from": 13,
+    "to": 10,
+    "own": 0.93,
+    "sender rotation": 0.175,
+    "sender linear": 0.585,
+    "blank rotation": 0.005,
+    "blank linear": 0.02,
+    "raw linear": 0.0
+   },
+   {
+    "from": 13,
+    "to": 11,
+    "own": 0.92,
+    "sender rotation": 0.26,
+    "sender linear": 0.685,
+    "blank rotation": 0.01,
+    "blank linear": 0.03,
+    "raw linear": 0.015
+   },
+   {
+    "from": 13,
+    "to": 12,
+    "own": 0.93,
+    "sender rotation": 0.31,
+    "sender linear": 0.47,
+    "blank rotation": 0.01,
+    "blank linear": 0.0,
+    "raw linear": 0.02
+   },
+   {
+    "from": 13,
+    "to": 14,
+    "own": 0.95,
+    "sender rotation": 0.205,
+    "sender linear": 0.64,
+    "blank rotation": 0.0,
+    "blank linear": 0.02,
+    "raw linear": 0.005
+   },
+   {
+    "from": 13,
+    "to": 15,
+    "own": 0.92,
+    "sender rotation": 0.17,
+    "sender linear": 0.475,
+    "blank rotation": 0.01,
+    "blank linear": 0.01,
+    "raw linear": 0.005
+   },
+   {
+    "from": 14,
+    "to": 10,
+    "own": 0.93,
+    "sender rotation": 0.21,
+    "sender linear": 0.59,
+    "blank rotation": 0.015,
+    "blank linear": 0.035,
+    "raw linear": 0.0
+   },
+   {
+    "from": 14,
+    "to": 11,
+    "own": 0.92,
+    "sender rotation": 0.29,
+    "sender linear": 0.505,
+    "blank rotation": 0.01,
+    "blank linear": 0.02,
+    "raw linear": 0.015
+   },
+   {
+    "from": 14,
+    "to": 12,
+    "own": 0.93,
+    "sender rotation": 0.24,
+    "sender linear": 0.53,
+    "blank rotation": 0.015,
+    "blank linear": 0.01,
+    "raw linear": 0.02
+   },
+   {
+    "from": 14,
+    "to": 13,
+    "own": 0.94,
+    "sender rotation": 0.25,
+    "sender linear": 0.535,
+    "blank rotation": 0.005,
+    "blank linear": 0.04,
+    "raw linear": 0.02
+   },
+   {
+    "from": 14,
+    "to": 15,
+    "own": 0.92,
+    "sender rotation": 0.24,
+    "sender linear": 0.415,
+    "blank rotation": 0.005,
+    "blank linear": 0.01,
+    "raw linear": 0.005
+   },
+   {
+    "from": 15,
+    "to": 10,
+    "own": 0.93,
+    "sender rotation": 0.255,
+    "sender linear": 0.675,
+    "blank rotation": 0.0,
+    "blank linear": 0.01,
+    "raw linear": 0.0
+   },
+   {
+    "from": 15,
+    "to": 11,
+    "own": 0.92,
+    "sender rotation": 0.27,
+    "sender linear": 0.585,
+    "blank rotation": 0.005,
+    "blank linear": 0.01,
+    "raw linear": 0.015
+   },
+   {
+    "from": 15,
+    "to": 12,
+    "own": 0.93,
+    "sender rotation": 0.34,
+    "sender linear": 0.67,
+    "blank rotation": 0.005,
+    "blank linear": 0.025,
+    "raw linear": 0.02
+   },
+   {
+    "from": 15,
+    "to": 13,
+    "own": 0.94,
+    "sender rotation": 0.285,
+    "sender linear": 0.54,
+    "blank rotation": 0.01,
+    "blank linear": 0.02,
+    "raw linear": 0.02
+   },
+   {
+    "from": 15,
+    "to": 14,
+    "own": 0.95,
+    "sender rotation": 0.205,
+    "sender linear": 0.595,
+    "blank rotation": 0.0,
+    "blank linear": 0.045,
+    "raw linear": 0.005
+   }
+  ]
+ },
+ "4": {
+  "1": [
+   {
+    "from": 10,
+    "to": 11,
+    "own": 0.72,
+    "sender rotation": 0.055,
+    "sender linear": 0.13,
+    "blank rotation": 0.005,
+    "blank linear": 0.1,
+    "raw linear": 0.02
+   },
+   {
+    "from": 10,
+    "to": 12,
+    "own": 0.68,
+    "sender rotation": 0.11,
+    "sender linear": 0.2,
+    "blank rotation": 0.015,
+    "blank linear": 0.075,
+    "raw linear": 0.025
+   },
+   {
+    "from": 10,
+    "to": 13,
+    "own": 0.665,
+    "sender rotation": 0.075,
+    "sender linear": 0.23,
+    "blank rotation": 0.005,
+    "blank linear": 0.07,
+    "raw linear": 0.03
+   },
+   {
+    "from": 10,
+    "to": 14,
+    "own": 0.735,
+    "sender rotation": 0.125,
+    "sender linear": 0.27,
+    "blank rotation": 0.015,
+    "blank linear": 0.125,
+    "raw linear": 0.06
+   },
+   {
+    "from": 10,
+    "to": 15,
+    "own": 0.735,
+    "sender rotation": 0.09,
+    "sender linear": 0.195,
+    "blank rotation": 0.015,
+    "blank linear": 0.075,
+    "raw linear": 0.02
+   },
+   {
+    "from": 11,
+    "to": 10,
+    "own": 0.75,
+    "sender rotation": 0.04,
+    "sender linear": 0.225,
+    "blank rotation": 0.005,
+    "blank linear": 0.14,
+    "raw linear": 0.045
+   },
+   {
+    "from": 11,
+    "to": 12,
+    "own": 0.68,
+    "sender rotation": 0.045,
+    "sender linear": 0.215,
+    "blank rotation": 0.015,
+    "blank linear": 0.085,
+    "raw linear": 0.025
+   },
+   {
+    "from": 11,
+    "to": 13,
+    "own": 0.665,
+    "sender rotation": 0.07,
+    "sender linear": 0.115,
+    "blank rotation": 0.005,
+    "blank linear": 0.08,
+    "raw linear": 0.03
+   },
+   {
+    "from": 11,
+    "to": 14,
+    "own": 0.735,
+    "sender rotation": 0.1,
+    "sender linear": 0.15,
+    "blank rotation": 0.015,
+    "blank linear": 0.125,
+    "raw linear": 0.06
+   },
+   {
+    "from": 11,
+    "to": 15,
+    "own": 0.735,
+    "sender rotation": 0.09,
+    "sender linear": 0.185,
+    "blank rotation": 0.01,
+    "blank linear": 0.11,
+    "raw linear": 0.02
+   },
+   {
+    "from": 12,
+    "to": 10,
+    "own": 0.75,
+    "sender rotation": 0.1,
+    "sender linear": 0.245,
+    "blank rotation": 0.01,
+    "blank linear": 0.055,
+    "raw linear": 0.045
+   },
+   {
+    "from": 12,
+    "to": 11,
+    "own": 0.72,
+    "sender rotation": 0.125,
+    "sender linear": 0.185,
+    "blank rotation": 0.0,
+    "blank linear": 0.09,
+    "raw linear": 0.02
+   },
+   {
+    "from": 12,
+    "to": 13,
+    "own": 0.665,
+    "sender rotation": 0.09,
+    "sender linear": 0.195,
+    "blank rotation": 0.005,
+    "blank linear": 0.05,
+    "raw linear": 0.03
+   },
+   {
+    "from": 12,
+    "to": 14,
+    "own": 0.735,
+    "sender rotation": 0.125,
+    "sender linear": 0.19,
+    "blank rotation": 0.02,
+    "blank linear": 0.085,
+    "raw linear": 0.06
+   },
+   {
+    "from": 12,
+    "to": 15,
+    "own": 0.735,
+    "sender rotation": 0.08,
+    "sender linear": 0.185,
+    "blank rotation": 0.01,
+    "blank linear": 0.07,
+    "raw linear": 0.02
+   },
+   {
+    "from": 13,
+    "to": 10,
+    "own": 0.75,
+    "sender rotation": 0.14,
+    "sender linear": 0.21,
+    "blank rotation": 0.015,
+    "blank linear": 0.1,
+    "raw linear": 0.045
+   },
+   {
+    "from": 13,
+    "to": 11,
+    "own": 0.72,
+    "sender rotation": 0.085,
+    "sender linear": 0.21,
+    "blank rotation": 0.01,
+    "blank linear": 0.12,
+    "raw linear": 0.02
+   },
+   {
+    "from": 13,
+    "to": 12,
+    "own": 0.68,
+    "sender rotation": 0.075,
+    "sender linear": 0.19,
+    "blank rotation": 0.0,
+    "blank linear": 0.05,
+    "raw linear": 0.025
+   },
+   {
+    "from": 13,
+    "to": 14,
+    "own": 0.735,
+    "sender rotation": 0.095,
+    "sender linear": 0.205,
+    "blank rotation": 0.015,
+    "blank linear": 0.06,
+    "raw linear": 0.06
+   },
+   {
+    "from": 13,
+    "to": 15,
+    "own": 0.735,
+    "sender rotation": 0.085,
+    "sender linear": 0.165,
+    "blank rotation": 0.01,
+    "blank linear": 0.1,
+    "raw linear": 0.02
+   },
+   {
+    "from": 14,
+    "to": 10,
+    "own": 0.75,
+    "sender rotation": 0.06,
+    "sender linear": 0.145,
+    "blank rotation": 0.0,
+    "blank linear": 0.05,
+    "raw linear": 0.045
+   },
+   {
+    "from": 14,
+    "to": 11,
+    "own": 0.72,
+    "sender rotation": 0.07,
+    "sender linear": 0.22,
+    "blank rotation": 0.005,
+    "blank linear": 0.085,
+    "raw linear": 0.02
+   },
+   {
+    "from": 14,
+    "to": 12,
+    "own": 0.68,
+    "sender rotation": 0.05,
+    "sender linear": 0.19,
+    "blank rotation": 0.01,
+    "blank linear": 0.05,
+    "raw linear": 0.025
+   },
+   {
+    "from": 14,
+    "to": 13,
+    "own": 0.665,
+    "sender rotation": 0.15,
+    "sender linear": 0.165,
+    "blank rotation": 0.015,
+    "blank linear": 0.08,
+    "raw linear": 0.03
+   },
+   {
+    "from": 14,
+    "to": 15,
+    "own": 0.735,
+    "sender rotation": 0.065,
+    "sender linear": 0.185,
+    "blank rotation": 0.01,
+    "blank linear": 0.065,
+    "raw linear": 0.02
+   },
+   {
+    "from": 15,
+    "to": 10,
+    "own": 0.75,
+    "sender rotation": 0.095,
+    "sender linear": 0.29,
+    "blank rotation": 0.01,
+    "blank linear": 0.08,
+    "raw linear": 0.045
+   },
+   {
+    "from": 15,
+    "to": 11,
+    "own": 0.72,
+    "sender rotation": 0.11,
+    "sender linear": 0.24,
+    "blank rotation": 0.0,
+    "blank linear": 0.07,
+    "raw linear": 0.02
+   },
+   {
+    "from": 15,
+    "to": 12,
+    "own": 0.68,
+    "sender rotation": 0.09,
+    "sender linear": 0.23,
+    "blank rotation": 0.0,
+    "blank linear": 0.085,
+    "raw linear": 0.025
+   },
+   {
+    "from": 15,
+    "to": 13,
+    "own": 0.665,
+    "sender rotation": 0.065,
+    "sender linear": 0.275,
+    "blank rotation": 0.01,
+    "blank linear": 0.1,
+    "raw linear": 0.03
+   },
+   {
+    "from": 15,
+    "to": 14,
+    "own": 0.735,
+    "sender rotation": 0.1,
+    "sender linear": 0.235,
+    "blank rotation": 0.015,
+    "blank linear": 0.115,
+    "raw linear": 0.06
+   }
+  ],
+  "2": [
+   {
+    "from": 10,
+    "to": 11,
+    "own": 0.72,
+    "sender rotation": 0.2,
+    "sender linear": 0.335,
+    "blank rotation": 0.0,
+    "blank linear": 0.005,
+    "raw linear": 0.005
+   },
+   {
+    "from": 10,
+    "to": 12,
+    "own": 0.68,
+    "sender rotation": 0.175,
+    "sender linear": 0.31,
+    "blank rotation": 0.0,
+    "blank linear": 0.0,
+    "raw linear": 0.01
+   },
+   {
+    "from": 10,
+    "to": 13,
+    "own": 0.665,
+    "sender rotation": 0.135,
+    "sender linear": 0.355,
+    "blank rotation": 0.005,
+    "blank linear": 0.0,
+    "raw linear": 0.005
+   },
+   {
+    "from": 10,
+    "to": 14,
+    "own": 0.735,
+    "sender rotation": 0.22,
+    "sender linear": 0.44,
+    "blank rotation": 0.005,
+    "blank linear": 0.005,
+    "raw linear": 0.01
+   },
+   {
+    "from": 10,
+    "to": 15,
+    "own": 0.735,
+    "sender rotation": 0.165,
+    "sender linear": 0.32,
+    "blank rotation": 0.005,
+    "blank linear": 0.035,
+    "raw linear": 0.005
+   },
+   {
+    "from": 11,
+    "to": 10,
+    "own": 0.75,
+    "sender rotation": 0.17,
+    "sender linear": 0.27,
+    "blank rotation": 0.005,
+    "blank linear": 0.005,
+    "raw linear": 0.0
+   },
+   {
+    "from": 11,
+    "to": 12,
+    "own": 0.68,
+    "sender rotation": 0.125,
+    "sender linear": 0.305,
+    "blank rotation": 0.0,
+    "blank linear": 0.0,
+    "raw linear": 0.01
+   },
+   {
+    "from": 11,
+    "to": 13,
+    "own": 0.665,
+    "sender rotation": 0.17,
+    "sender linear": 0.435,
+    "blank rotation": 0.0,
+    "blank linear": 0.02,
+    "raw linear": 0.005
+   },
+   {
+    "from": 11,
+    "to": 14,
+    "own": 0.735,
+    "sender rotation": 0.195,
+    "sender linear": 0.34,
+    "blank rotation": 0.0,
+    "blank linear": 0.005,
+    "raw linear": 0.01
+   },
+   {
+    "from": 11,
+    "to": 15,
+    "own": 0.735,
+    "sender rotation": 0.12,
+    "sender linear": 0.385,
+    "blank rotation": 0.0,
+    "blank linear": 0.025,
+    "raw linear": 0.005
+   },
+   {
+    "from": 12,
+    "to": 10,
+    "own": 0.75,
+    "sender rotation": 0.155,
+    "sender linear": 0.315,
+    "blank rotation": 0.015,
+    "blank linear": 0.0,
+    "raw linear": 0.0
+   },
+   {
+    "from": 12,
+    "to": 11,
+    "own": 0.72,
+    "sender rotation": 0.125,
+    "sender linear": 0.39,
+    "blank rotation": 0.005,
+    "blank linear": 0.005,
+    "raw linear": 0.005
+   },
+   {
+    "from": 12,
+    "to": 13,
+    "own": 0.665,
+    "sender rotation": 0.22,
+    "sender linear": 0.365,
+    "blank rotation": 0.005,
+    "blank linear": 0.015,
+    "raw linear": 0.005
+   },
+   {
+    "from": 12,
+    "to": 14,
+    "own": 0.735,
+    "sender rotation": 0.085,
+    "sender linear": 0.38,
+    "blank rotation": 0.0,
+    "blank linear": 0.025,
+    "raw linear": 0.01
+   },
+   {
+    "from": 12,
+    "to": 15,
+    "own": 0.735,
+    "sender rotation": 0.19,
+    "sender linear": 0.285,
+    "blank rotation": 0.005,
+    "blank linear": 0.02,
+    "raw linear": 0.005
+   },
+   {
+    "from": 13,
+    "to": 10,
+    "own": 0.75,
+    "sender rotation": 0.16,
+    "sender linear": 0.31,
+    "blank rotation": 0.01,
+    "blank linear": 0.0,
+    "raw linear": 0.0
+   },
+   {
+    "from": 13,
+    "to": 11,
+    "own": 0.72,
+    "sender rotation": 0.175,
+    "sender linear": 0.375,
+    "blank rotation": 0.0,
+    "blank linear": 0.005,
+    "raw linear": 0.005
+   },
+   {
+    "from": 13,
+    "to": 12,
+    "own": 0.68,
+    "sender rotation": 0.18,
+    "sender linear": 0.29,
+    "blank rotation": 0.005,
+    "blank linear": 0.015,
+    "raw linear": 0.01
+   },
+   {
+    "from": 13,
+    "to": 14,
+    "own": 0.735,
+    "sender rotation": 0.19,
+    "sender linear": 0.4,
+    "blank rotation": 0.0,
+    "blank linear": 0.015,
+    "raw linear": 0.01
+   },
+   {
+    "from": 13,
+    "to": 15,
+    "own": 0.735,
+    "sender rotation": 0.205,
+    "sender linear": 0.34,
+    "blank rotation": 0.005,
+    "blank linear": 0.01,
+    "raw linear": 0.005
+   },
+   {
+    "from": 14,
+    "to": 10,
+    "own": 0.75,
+    "sender rotation": 0.22,
+    "sender linear": 0.325,
+    "blank rotation": 0.005,
+    "blank linear": 0.01,
+    "raw linear": 0.0
+   },
+   {
+    "from": 14,
+    "to": 11,
+    "own": 0.72,
+    "sender rotation": 0.23,
+    "sender linear": 0.455,
+    "blank rotation": 0.0,
+    "blank linear": 0.015,
+    "raw linear": 0.005
+   },
+   {
+    "from": 14,
+    "to": 12,
+    "own": 0.68,
+    "sender rotation": 0.105,
+    "sender linear": 0.33,
+    "blank rotation": 0.01,
+    "blank linear": 0.005,
+    "raw linear": 0.01
+   },
+   {
+    "from": 14,
+    "to": 13,
+    "own": 0.665,
+    "sender rotation": 0.1,
+    "sender linear": 0.435,
+    "blank rotation": 0.0,
+    "blank linear": 0.01,
+    "raw linear": 0.005
+   },
+   {
+    "from": 14,
+    "to": 15,
+    "own": 0.735,
+    "sender rotation": 0.12,
+    "sender linear": 0.385,
+    "blank rotation": 0.005,
+    "blank linear": 0.0,
+    "raw linear": 0.005
+   },
+   {
+    "from": 15,
+    "to": 10,
+    "own": 0.75,
+    "sender rotation": 0.22,
+    "sender linear": 0.48,
+    "blank rotation": 0.0,
+    "blank linear": 0.005,
+    "raw linear": 0.0
+   },
+   {
+    "from": 15,
+    "to": 11,
+    "own": 0.72,
+    "sender rotation": 0.23,
+    "sender linear": 0.475,
+    "blank rotation": 0.005,
+    "blank linear": 0.0,
+    "raw linear": 0.005
+   },
+   {
+    "from": 15,
+    "to": 12,
+    "own": 0.68,
+    "sender rotation": 0.195,
+    "sender linear": 0.405,
+    "blank rotation": 0.005,
+    "blank linear": 0.02,
+    "raw linear": 0.01
+   },
+   {
+    "from": 15,
+    "to": 13,
+    "own": 0.665,
+    "sender rotation": 0.215,
+    "sender linear": 0.49,
+    "blank rotation": 0.005,
+    "blank linear": 0.0,
+    "raw linear": 0.005
+   },
+   {
+    "from": 15,
+    "to": 14,
+    "own": 0.735,
+    "sender rotation": 0.165,
+    "sender linear": 0.425,
+    "blank rotation": 0.0,
+    "blank linear": 0.01,
+    "raw linear": 0.01
+   }
+  ]
+ }
+}
