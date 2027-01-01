@@ -20,3 +20,5 @@ Newest last. Mistakes stay in.
 - **Mistake:** stopped and reported instead of continuing; the owner had to ask. Start the next item before writing the report.
 - Pilot for 02c showed that the "associative" label also catches a nearly right concept, so stages are defined from pick rates instead.
 - **02c result: unclear.** Stages in order in seeds 1 and 3; seed 2 missed the one-feature definition (a second pull of 0.22 to 0.34). All three went from likeness to concept.
+
+- 2027-01-01: looping experiment (openwaldo-lab 007) done: no gain at about 10M parameters. 02d built (two worlds, six levels) and its pilot started.
