@@ -2,8 +2,11 @@
 
 Worked through autonomously by an AI assistant for the repository owner, on one M2 Pro laptop. Rules in the [README](README.md).
 
+**Lead thread (2027-01-01): when can one model use what another learned?** Experiment 03 could partly read a rule across models but not make the receiver use it. Learning from its own experience (01, 05) waits, and comes back as: does continued learning change what carries over?
+
 | # | Question | State | Next |
 |---|---|---|---|
+| 06 | What does it take for the receiver to use the sender's memory: a stronger map, a map trained through the receiver, or is there nothing to use? | built; pilot next | rules after the pilot; confirm on six new models |
 | 01 | Does self-training with a perfect checker starve weak skills? | **done: not supported** | none planned; [write-up](papers/01-starved-skills/draft.md) |
 | 02a | From scratch: does a tiny model take a shortcut before it learns the rule? | **done**: delay unclear; heavy clue shares never reached the rule | [write-up](papers/02-concept-formation/draft.md) |
 | 02b | Play the sorting game with existing local models | game and labels written | fix rules; choose models already on disk |

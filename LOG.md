@@ -22,3 +22,5 @@ Newest last. Mistakes stay in.
 - **02c result: unclear.** Stages in order in seeds 1 and 3; seed 2 missed the one-feature definition (a second pull of 0.22 to 0.34). All three went from likeness to concept.
 
 - 2027-01-01: looping experiment (openwaldo-lab 007) done: no gain at about 10M parameters. 02d built (two worlds, six levels) and its pilot started.
+- **Reprioritized** (owner agreed): the lead thread is now when one model can use what another learned. Wrote [RESEARCH.md](RESEARCH.md) from the mistakes so far.
+- Searched before building 06 (two searches): passing a KV cache between models with linear or trained maps is an active 2026 area ([Cache-to-Cache](https://arxiv.org/abs/2510.03215) trains the map through the receiver). So 06 asks why use fails, with a sender that learned nothing as a control, not for a better transfer method.
