@@ -23,3 +23,13 @@ Fixed on 2026-12-31, before reading any state of a seed 1 to 3 model. The pilot 
 - *Unclear:* anything else.
 
 **Limits known in advance.** One state at one position, a linear reading, tiny models that share a tokenizer and a task. Part 2 would mostly show that a shortcut model never worked the rule out; it is a check on what behaviour alone cannot tell, not a surprise. Reading a rule is not the same as the receiver using it.
+
+## Part 3: can the receiver use what is carried? (added 2027-01-01, before running it on seed 1 to 3 models)
+
+The pilot (seed 0 models) picked the layer: after layer 1 the receiver gave the sender's answer 0.41 and 0.57 of the time, controls about 0.25, its own states 0.77 and 0.93. Layers 2 and 3 were weaker.
+
+**Test.** Episodes X and Y share the block to be named and differ in rule, names, examples and right answer. Model B reads Y, but its states at the 72 example positions after layer k are replaced by model A's states for X, mapped into B with one map fitted over all example positions. Score: how often B gives X's answer.
+
+All 30 ordered pairs of the six learners. The same controls and the same measure of *kept* as Part 1.
+- **Only layer 1 counts.** *Supported:* median kept at least 0.5, and mapped beats both controls by at least 0.1 in every pair. *Not supported:* median kept below 0.2. *Unclear:* anything else.
+- **Reported:** layers 2 and 3, and *layer 0*, which translates only the word embeddings. Layer 0 is just handing B the text of X in its own vocabulary. If layer 1 does no better than layer 0, what was used is a translation of the examples and not anything A worked out.
