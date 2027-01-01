@@ -12,3 +12,7 @@
 **What the levels mean here** (ours, and debatable): remember the definition taught; understand it in other words; apply it to a case; analyze examples to find the definition; evaluate which of four claims is wrong; create something that satisfies it. Code: [worlds.py](../../experiments/02d-bloom/worlds.py).
 
 **Known before the pilot.** In the kinds world, creating something that is two kinds at once means copying two definitions into one thing. A 500-step smoke test already had it mostly right while every other level was at chance. Whatever "create" means in Bloom, this version of it is not the hardest thing here.
+
+## Pilot 1 (seed 0, 20,000 steps, both worlds)
+
+"Remember" and "understand" stopped near a third of the way above chance. In 500 episodes the model picked the asked name's definition about as often as the other taught name's (kinds: 248 and 243): it found the taught definitions and never tied them to names. So the levels were not being measured, and no order is read from this pilot. Pilot 2 writes the name before every word of its definition.

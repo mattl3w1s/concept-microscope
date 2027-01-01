@@ -35,8 +35,8 @@ class Bloom(unittest.TestCase):
             tokens, start, _ = w.episode(rng, wd, "apply", w.pool(wd, False))
             words = [w.TOKENS[t] for t in tokens]
             asked = words[words.index("Q-apply") + 1]
-            at = words.index(asked) + 2
-            definition = words[at:at + 2]
+            at = words.index(asked)                      # [ name word name word ]
+            definition = words[at + 1:at + 4:2]
             right = [k for k, thing in options(tokens, start).items() if wd.fits(thing, definition)]
             self.assertEqual(right, [words[start]])
 

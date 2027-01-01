@@ -24,7 +24,7 @@ WORDS = [v for f in FEATURES for v in f] + list(OPS) + list(PLACES)
 TOKENS = (MARKS + NAMES + LETTERS + DIGITS + WORDS
           + [f"{w}'" for w in WORDS])          # w' is another word for w
 ID = {t: i for i, t in enumerate(TOKENS)}
-LENGTH = 64
+LENGTH = 80
 
 
 def held_out(world, definition):
@@ -195,7 +195,8 @@ def episode(rng, w, level, allowed):
         if level != "create" or w.can_create(first, second):
             break
     taught = list(zip(names, (first, second)))
-    tokens = [t for name, d in taught for t in ("[", name, ":", *d, "]")]
+    # the name goes before every word of its definition: pilot 1 could not tie them otherwise
+    tokens = [t for name, d in taught for t in ("[", *(x for word in d for x in (name, word)), "]")]
     tokens.append(f"Q-{level}")
     (name, definition), (_, other) = rng.sample(taught, 2)
     check = None
