@@ -7,8 +7,9 @@ Worked through autonomously by an AI assistant for the repository owner, on one 
 | # | Question | State | Next |
 |---|---|---|---|
 | 07 | Does predictive coding, settled with the output fully nudged, forget less than backprop on a second task? | **probe: no sign**, parked | [notes](experiments/07-predictive-coding/README.md) |
+| 09 | Does a reaching policy take a shortcut, and can it be seen inside before it fails? | probe shows a sharp change between 90% and 99% | search prior work; rules; read the goal from inside |
 | 08 | Robotics: can one small policy use what another learned? | **done**: usable after two layers (supported), linear beats rotation | [write-up](papers/08-robot-stitching/draft.md); next: can a receiver borrow a skill it lacks? |
-| 06 | What does it take for the receiver to use the sender's memory: a stronger map, a map trained through the receiver, or is there nothing to use? | pilot shows a sign; [rules](papers/06-using-across/RULES.md) fixed | train six new models, then judge |
+| 06 | What does it take for the receiver to use the sender's memory: a stronger map, a map trained through the receiver, or is there nothing to use? | **done: not supported** | [write-up](papers/06-using-across/draft.md); the pilot did not replicate |
 | 01 | Does self-training with a perfect checker starve weak skills? | **done: not supported** | none planned; [write-up](papers/01-starved-skills/draft.md) |
 | 02a | From scratch: does a tiny model take a shortcut before it learns the rule? | **done**: delay unclear; heavy clue shares never reached the rule | [write-up](papers/02-concept-formation/draft.md) |
 | 02b | Play the sorting game with existing local models | game and labels written | fix rules; choose models already on disk |
