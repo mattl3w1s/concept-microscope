@@ -31,3 +31,4 @@ Newest last. Mistakes stay in.
 - **06 pilot:** a full linear map beat the rotation and a blank sender in both pairs. Maps trained through the receiver failed their must-work check on one receiver and are left out. Rules fixed before training six new models.
 - **02d parked.** Pilot 2 still could not tie names to definitions. Lesson: check the easiest level alone before building all six.
 - Surveyed [robotics on a Mac](surveys/robotics.md) at the owner's request: feasible in simulation with small policies. Installing MuJoCo waits for their yes.
+- **08 robot reaching built.** Policies for 2, 3 and 4 link arms train in about 15 s on the CPU (98%, 95%, 81%). Mistake along the way: an unstable scripted controller.

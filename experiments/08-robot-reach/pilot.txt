@@ -1,0 +1,15 @@
+controller 1.000   doing nothing 0.000
+2000 demonstrations in 7s
+step 2000 loss 0.0071 reaches 0.850 at 9s
+step 4000 loss 0.0026 reaches 0.985 at 12s
+step 6000 loss 0.0051 reaches 0.980 at 14s
+controller 1.000   doing nothing 0.005
+2000 demonstrations in 7s
+step 2000 loss 0.0075 reaches 0.510 at 10s
+step 4000 loss 0.0025 reaches 0.825 at 12s
+step 6000 loss 0.0024 reaches 0.950 at 15s
+controller 1.000   doing nothing 0.000
+2000 demonstrations in 8s
+step 2000 loss 0.0072 reaches 0.450 at 10s
+step 4000 loss 0.0041 reaches 0.700 at 13s
+step 6000 loss 0.0033 reaches 0.805 at 15s

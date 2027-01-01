@@ -23,3 +23,8 @@ A low-cost arm (SO-101) would allow real-robot checks. It costs money, not price
 
 ## First step
 Install MuJoCo, build one reaching task, train a small policy by imitating a scripted controller, and time it. Only then choose among R1 to R3.
+
+## Done: the first step (2027-01-01)
+[Reaching task](../experiments/08-robot-reach/arm.py) and [imitation pilot](../experiments/08-robot-reach/imitate.py), [numbers](../experiments/08-robot-reach/pilot.txt). Arms with 2, 3 and 4 links; one scripted controller reaches with all of them. A small policy copying it from joint angles (no camera) reached 98%, 95% and 81% of targets after about 15 seconds on the CPU, one seed each. So state-based experiments are very cheap here; camera-based ones have not been timed. Installed: MuJoCo 4.2.0, into `.venv` in this repository.
+
+**Mistake:** the first controller jittered and reached 1 in 10, because the model left out motor inertia and the gain was too high for 20 ms control steps. The test that the controller reaches now runs with the suite.
