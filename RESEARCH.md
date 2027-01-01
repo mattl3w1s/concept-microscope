@@ -5,7 +5,8 @@ Distilled from what went right and wrong. Each rule names the mistake or near mi
 ## Before choosing a question
 
 - **Show the problem exists before testing a fix.** Experiment 01 set out to repair weak skills that were starved; they got less data and did no worse.
-- **One lead thread.** Five threads at once left the main question with one experiment. Side threads get what is left.
+- **Breadth first, cheaply, until a path shows itself** (owner, 2027-01-01). A probe is an hour or so with a clear sign that would make it worth more. Only a probe that shows its sign gets rules, seeds and a write-up.
+- **Make sure the measure can move.** The first predictive-coding probe gave no way to tell two tasks apart, and the second forgot everything under every method.
 - **Search for earlier work first**, and write down how far the search went. A few searches is not a review.
 - **Ask what result would surprise someone.** "A model that never learned a rule cannot pass it on" was never going to.
 

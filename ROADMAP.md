@@ -2,10 +2,11 @@
 
 Worked through autonomously by an AI assistant for the repository owner, on one M2 Pro laptop. Rules in the [README](README.md).
 
-**Lead thread (2027-01-01): when can one model use what another learned?** Experiment 03 could partly read a rule across models but not make the receiver use it. Learning from its own experience (01, 05) waits, and comes back as: does continued learning change what carries over?
+**Now (2027-01-01): breadth first until a path shows itself. The strongest so far: when can one model use what another learned?** Experiment 03 could partly read a rule across models but not make the receiver use it. Learning from its own experience (01, 05) waits, and comes back as: does continued learning change what carries over?
 
 | # | Question | State | Next |
 |---|---|---|---|
+| 07 | Does predictive coding, settled with the output fully nudged, forget less than backprop on a second task? | probe running | worth more only if it keeps more of A than its own slightly-nudged version |
 | 06 | What does it take for the receiver to use the sender's memory: a stronger map, a map trained through the receiver, or is there nothing to use? | built; pilot next | rules after the pilot; confirm on six new models |
 | 01 | Does self-training with a perfect checker starve weak skills? | **done: not supported** | none planned; [write-up](papers/01-starved-skills/draft.md) |
 | 02a | From scratch: does a tiny model take a shortcut before it learns the rule? | **done**: delay unclear; heavy clue shares never reached the rule | [write-up](papers/02-concept-formation/draft.md) |
