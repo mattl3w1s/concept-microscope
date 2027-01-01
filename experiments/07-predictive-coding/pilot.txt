@@ -1,0 +1,19 @@
+A left when B reaches 30%, 40%, 50%, 60%; guessing is 12%
+depth 1 backprop rate 0.03: 0.37 0.26 0.19 0.15
+depth 1 backprop rate 0.1: 0.31 0.26 0.19 0.14
+depth 1 pc-small rate 0.03: 0.37 0.28 0.19 0.15
+depth 1 pc-small rate 0.1: 0.30 0.25 0.19 0.14
+depth 1 pc-full rate 0.03: 0.33 0.24 0.16 0.12
+depth 1 pc-full rate 0.1: 0.32 0.20 0.16 0.11
+depth 3 backprop rate 0.03: 0.40 0.32 0.24 0.18
+depth 3 backprop rate 0.1: 0.40 0.27 0.19 0.16
+depth 3 pc-small rate 0.03: 0.39 0.30 0.23 0.17
+depth 3 pc-small rate 0.1: 0.39 0.27 0.20 0.16
+depth 3 pc-full rate 0.03: 0.34 0.25 0.17 0.13
+depth 3 pc-full rate 0.1: 0.33 0.22 0.17 0.12
+depth 5 backprop rate 0.03: 0.39 0.30 0.22 0.18
+depth 5 backprop rate 0.1: 0.35 0.27 0.21 0.18
+depth 5 pc-small rate 0.03: 0.36 0.27 0.21 0.17
+depth 5 pc-small rate 0.1: 0.34 0.23 0.21 0.18
+depth 5 pc-full rate 0.03: did not learn both
+depth 5 pc-full rate 0.1: did not learn both

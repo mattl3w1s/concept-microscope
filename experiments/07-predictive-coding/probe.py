@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """07 pilot: does predictive coding forget less than backprop when a second task arrives?
 
-A network learns task A (to 90% right), then task B with no more A. We ask how much of A
-is left when B first reaches 40%, 60% and 80%. Comparing at the same B score means a
+A network learns task A (to 65% right, a bar every method can reach), then task B with no more A. We ask how much of A
+is left when B first reaches 30%, 40%, 50% and 60%. Comparing at the same B score means a
 method cannot look better just by having moved less far on B.
 
     backprop   the usual gradient
@@ -11,15 +11,17 @@ method cannot look better just by having moved less far on B.
 
 Every method gets the same grid of learning rates and reports its best. Pilot only.
 """
+import sys
+
 import mlx.core as mx
 
 mx.set_default_device(mx.cpu)
 
 INPUTS, HIDDEN, CLASSES, BATCH = 32, 64, 8, 64
 RELAX, RELAX_RATE, CUE = 40, 0.15, 4.0
-RATES = (0.1, 0.3, 1.0)
+RATES = (0.03, 0.1)
 METHODS = {"backprop": None, "pc-small": 0.05, "pc-full": 1.0}
-LIMIT, TARGET, MILESTONES = 6000, 0.9, (0.4, 0.6, 0.8)
+LIMIT, TARGET, MILESTONES = 6000, 0.65, (0.3, 0.4, 0.5, 0.6)
 
 
 def task(seed):
@@ -95,7 +97,7 @@ def learn(params, draw, beta, rate, check, key, targets, watch=None):
         grads = step_for(beta, len(params))(params, x, y)
         params = [(w - rate * gw, b - rate * gb) for (w, b), (gw, gb) in zip(params, grads)]
         mx.eval(params)
-        if step % 5 == 0:
+        if step % 5 == 0 or step < 100:
             score = accuracy(params, check)
             while len(seen) < len(targets) and score >= targets[len(seen)]:
                 seen.append((step, accuracy(params, watch) if watch else None))
@@ -116,8 +118,11 @@ def trial(depth, beta, rate, seed):
 
 
 def main():
+    global BATCH, RATES
+    if "--online" in sys.argv:             # one example per update
+        BATCH, RATES = 1, (0.003, 0.01, 0.03)
     print("A left when B reaches " + ", ".join(f"{m:.0%}" for m in MILESTONES) + "; guessing is 12%")
-    for depth in (1, 3, 5):
+    for depth in ((1, 3) if BATCH == 1 else (1, 3, 5)):
         for name, beta in METHODS.items():
             for rate in RATES:
                 kept = trial(depth, beta, rate, 0)
