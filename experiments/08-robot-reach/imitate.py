@@ -52,6 +52,25 @@ class Policy(nn.Module):
         return self.layers[-1](x)
 
 
+def train(seen, did, outputs, steps=6000, seed=0, width=128, report=None):
+    """A policy copying the demonstrations."""
+    mx.random.seed(seed)
+    policy = Policy(seen.shape[1], outputs, width)
+    optimizer = optim.Adam(learning_rate=1e-3)
+
+    def loss(policy, i):
+        return ((policy(seen[i]) - did[i]) ** 2).mean()
+
+    grad = nn.value_and_grad(policy, loss)
+    for step in range(1, steps + 1):
+        value, gradients = grad(policy, mx.random.randint(0, seen.shape[0], (256,)))
+        optimizer.update(policy, gradients)
+        mx.eval(policy.parameters(), optimizer.state)
+        if report and step % (steps // 3) == 0:
+            report(step, value.item(), policy)
+    return policy
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--links", type=int, default=2)
@@ -62,21 +81,11 @@ def main():
     print(f"controller {success(world, Reach.expert):.3f}   doing nothing {success(world, lambda w: np.zeros(w.links)):.3f}")
     seen, did = demonstrate(world, args.episodes, 0)
     print(f"{args.episodes} demonstrations in {time.time() - started:.0f}s", flush=True)
-    mx.random.seed(0)
-    policy = Policy(seen.shape[1], args.links)
-    optimizer = optim.Adam(learning_rate=1e-3)
+    def report(step, value, policy):
+        hit = success(world, lambda w: np.array(policy(mx.array(w.observe()[None]))[0]))
+        print(f"step {step} loss {value:.4f} reaches {hit:.3f} at {time.time() - started:.0f}s", flush=True)
 
-    def loss(policy, i):
-        return ((policy(seen[i]) - did[i]) ** 2).mean()
-
-    grad = nn.value_and_grad(policy, loss)
-    for step in range(1, args.steps + 1):
-        value, gradients = grad(policy, mx.random.randint(0, seen.shape[0], (256,)))
-        optimizer.update(policy, gradients)
-        mx.eval(policy.parameters(), optimizer.state)
-        if step % (args.steps // 3) == 0:
-            hit = success(world, lambda w: np.array(policy(mx.array(w.observe()[None]))[0]))
-            print(f"step {step} loss {value.item():.4f} reaches {hit:.3f} at {time.time() - started:.0f}s", flush=True)
+    train(seen, did, args.links, args.steps, report=report)
 
 
 if __name__ == "__main__":

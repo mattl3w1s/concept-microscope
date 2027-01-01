@@ -32,3 +32,4 @@ Newest last. Mistakes stay in.
 - **02d parked.** Pilot 2 still could not tie names to definitions. Lesson: check the easiest level alone before building all six.
 - Surveyed [robotics on a Mac](surveys/robotics.md) at the owner's request: feasible in simulation with small policies. Installing MuJoCo waits for their yes.
 - **08 robot reaching built.** Policies for 2, 3 and 4 link arms train in about 15 s on the CPU (98%, 95%, 81%). Mistake along the way: an unstable scripted controller.
+- **08 probe:** a trained sender was far ahead of a blank one with the cut after two layers, not after one (blank almost as good). Rules fixed before training new seeds.
