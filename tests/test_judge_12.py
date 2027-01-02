@@ -27,6 +27,12 @@ class Judge(unittest.TestCase):
     def test_a_working_mispaired_map_voids(self):
         self.assertIn("void", judge12.judge([run(0.5, 0.05, mispaired=0.5)] * 6)["H1"]["verdict"])
 
+    def test_a_model_that_did_not_learn_gives_no_verdict(self):
+        good = dict(run(0.5, 0.05), learned={"sender": 0.99, "receiver": 0.95})
+        bad = dict(run(0.5, 0.05), learned={"sender": 0.99, "receiver": 0.6})
+        self.assertEqual(judge12.judge([good] * 6)["H1"]["verdict"], "supported")
+        self.assertIn("no verdict", judge12.judge([good] * 5 + [bad])["H1"]["verdict"])
+
 
 if __name__ == "__main__":
     unittest.main()

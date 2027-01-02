@@ -22,6 +22,8 @@ EPOCHS, SEED = int(os.environ.get("EPOCHS", 8)), int(os.environ.get("SEED", 1))
 
 # RESULTS set: the confirmatory conditions only, written to that file
 RESULTS = os.environ.get("RESULTS")
+# 12b: gradient clipping and a falling learning rate
+HOW = {"clip": 1.0, "decay": True} if os.environ.get("STABLE") else {}
 DEPTHS = (0.45, 0.6) if RESULTS else move.DEPTHS
 PLANS = (((240, False), (60, False), (240, True)) if RESULTS
          else ((240, False), (120, False), (60, False), (20, False), (240, True)))
@@ -48,11 +50,14 @@ def main():
     wants = ([home[p] for p in unknown], [PLACES[home[p]] for p in unknown])
     asks = (("{p} lives in the city of", cities), ("{p} lives in the country of", countries))
 
-    deltas = {}
+    deltas, learned = {}, {}
     for who, name, known in (("sender", sender_name, names), ("receiver", receiver_name, shared)):
         model, tok = load(name)
         bare = states(model, tok, names)
-        control.teach(model, tok, {p: home[p] for p in known}, EPOCHS, rng)
+        control.teach(model, tok, {p: home[p] for p in known}, EPOCHS, rng, **HOW)
+        said = control.ask(model, tok, known, *asks[0], adapter=True)
+        learned[who] = sum(c == home[p] for c, p in zip(said, known)) / len(known)
+        print(f"{who} learned %.2f of its people" % learned[who], flush=True)
         taught = states(model, tok, names, taught=True)
         deltas[who] = {d: taught[d] - bare[d] for d in DEPTHS}
         if who == "receiver":
@@ -88,7 +93,7 @@ def main():
             print(line + f"  ({time.time() - started:.0f}s)", flush=True)
     if RESULTS:
         pathlib.Path(RESULTS).write_text(json.dumps({"sender": sender_name, "receiver": receiver_name,
-                                                     "seed": SEED, "rows": rows}, indent=1))
+                                                     "seed": SEED, "learned": learned, "rows": rows}, indent=1))
 
 
 if __name__ == "__main__":

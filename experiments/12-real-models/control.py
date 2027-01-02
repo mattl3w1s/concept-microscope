@@ -35,13 +35,15 @@ def name_mask(tok, people, length):
     return mask
 
 
-def teach(model, tok, home, epochs, rng):
+def teach(model, tok, home, epochs, rng, clip=None, decay=False):
     # feed-forward only: everything the teaching changes is then in the states themselves
     adapt(model, attention=False)
     items = [(p, s.format(p=p, c=c)) for p, c in home.items() for s in CITY_SAID]
     weights = [w for w in model.parameters() if w.requires_grad]
     optimizer = torch.optim.AdamW(weights, lr=1e-3)
     for epoch in range(epochs):
+        if decay:  # straight line down to a tenth
+            optimizer.param_groups[0]["lr"] = 1e-3 * (1 - 0.9 * epoch / max(1, epochs - 1))
         rng.shuffle(items)
         total = 0.0
         for i in range(0, len(items), 16):
@@ -51,6 +53,8 @@ def teach(model, tok, home, epochs, rng):
             labels = batch.input_ids.masked_fill(batch.attention_mask == 0, -100)
             loss = model(**batch, labels=labels, use_cache=False).loss
             loss.backward()
+            if clip:
+                torch.nn.utils.clip_grad_norm_(weights, clip)
             optimizer.step()
             optimizer.zero_grad()
             total += loss.item()

@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
-"""Verdicts for experiment 12, as RULES.md states them.    python3 judge.py"""
+"""Verdicts for experiment 12, as RULES.md states them.    python3 judge.py [12b-stable-teaching]
+
+12b (RULES-12b.md) adds one condition: both models must have learned their people.
+"""
 import json
 import pathlib
 import statistics
+import sys
 
 OUT = pathlib.Path(__file__).resolve().parents[2] / "papers/12-real-models"
 
@@ -31,6 +35,11 @@ def judge(runs):
             word = "void: the mispaired map also works"
         out[name] = {"verdict": word, "wins": wins, "gaps": [round(g, 3) for g in gaps],
                      "mispaired_gap": round(control[key], 3)}
+    if any("learned" in r and min(r["learned"].values()) < 0.9 for r in runs):
+        for name in ("H1", "H2"):
+            out[name]["verdict"] = "no verdict: a model did not learn its people"
+    if all("learned" in r for r in runs):
+        out["learned"] = [r["learned"] for r in runs]
     out["reported"] = {
         "sender_city": [r["rows"][0]["sender_city"] for r in runs],
         "sender_country": [r["rows"][0]["sender_country"] for r in runs],
@@ -40,6 +49,8 @@ def judge(runs):
 
 
 if __name__ == "__main__":
+    if len(sys.argv) > 1:
+        OUT = OUT.parent / sys.argv[1]
     result = judge([json.loads(p.read_text()) for p in sorted(OUT.glob("run-*.json"))])
     (OUT / "verdict.json").write_text(json.dumps(result, indent=1))
     print(json.dumps(result, indent=1))
