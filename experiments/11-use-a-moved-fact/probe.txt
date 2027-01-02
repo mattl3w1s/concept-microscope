@@ -1,0 +1,14 @@
+== layers/decay 4 0.1
+step   2000 loss 0.000 taught lives 1.00  taught two-step 1.00  held lives 1.00  held two-step 1.00  31s
+step   4000 loss 0.000 taught lives 1.00  taught two-step 1.00  held lives 1.00  held two-step 1.00  69s
+step   6000 loss 0.000 taught lives 1.00  taught two-step 1.00  held lives 1.00  held two-step 1.00  127s
+step   8000 loss 0.000 taught lives 1.00  taught two-step 1.00  held lives 1.00  held two-step 1.00  186s
+step  10000 loss 0.000 taught lives 1.00  taught two-step 1.00  held lives 1.00  held two-step 1.00  245s
+step  12000 loss 0.000 taught lives 1.00  taught two-step 1.00  held lives 1.00  held two-step 1.00  304s
+step  14000 loss 0.000 taught lives 1.00  taught two-step 1.00  held lives 1.00  held two-step 1.00  363s
+step  16000 loss 0.000 taught lives 1.00  taught two-step 1.00  held lives 1.00  held two-step 1.00  422s
+== layers/decay 4 1.0
+step   2000 loss 0.013 taught lives 1.00  taught two-step 1.00  held lives 1.00  held two-step 0.98  29s
+step   4000 loss 0.015 taught lives 1.00  taught two-step 1.00  held lives 1.00  held two-step 1.00  60s
+step   6000 loss 0.015 taught lives 1.00  taught two-step 1.00  held lives 1.00  held two-step 1.00  90s
+step   8000 loss 0.017 taught lives 1.00  taught two-step 1.00  held lives 1.00  held two-step 1.00  136s

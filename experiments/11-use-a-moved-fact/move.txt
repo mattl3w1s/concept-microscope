@@ -1,0 +1,5 @@
+layer 0  receiver alone: 0.05 0.19  |  sender: one 0.46 two 0.63 two-if-one 0.91  |  sender 6x96: one 0.38 two 0.64 two-if-one 0.89  |  blank: one 0.06 two 0.21 two-if-one 1.00
+layer 1  receiver alone: 0.05 0.19  |  sender: one 0.79 two 0.88 two-if-one 0.94  |  sender 6x96: one 0.86 two 0.97 two-if-one 0.98  |  blank: one 0.03 two 0.21 two-if-one 1.00
+layer 2  receiver alone: 0.05 0.19  |  sender: one 0.19 two 0.85 two-if-one 1.00  |  sender 6x96: one 0.17 two 0.88 two-if-one 1.00  |  blank: one 0.03 two 0.21 two-if-one 0.33
+layer 3  receiver alone: 0.05 0.19  |  sender: one 0.09 two 0.32 two-if-one 0.89  |  sender 6x96: one 0.09 two 0.38 two-if-one 0.89  |  blank: one 0.03 two 0.14 two-if-one 0.67
+layer 4  receiver alone: 0.05 0.19  |  sender: one 0.05 two 0.19 two-if-one 0.80  |  sender 6x96: one 0.05 two 0.19 two-if-one 0.80  |  blank: one 0.05 two 0.19 two-if-one 0.80
