@@ -23,7 +23,7 @@ Draft, 2027-01-01. Rules were [committed first](../../experiments/11-use-a-moved
 
 **Limits.**
 - Toy models and word-level facts. Both models learn the same sentence forms and share the name tokens.
-- The map needs 500 people both models already know.
+- The map needs people both models already know, and many of them. A one-world probe (`anchors.py`): with 500, the country is right 80% of the time; with 256, 67%; with 128 or fewer, about 40–57%.
 - The layers were chosen in a probe on another world; other layers do much worse (after layer 3, near chance).
 - The sender of "another shape" differs in depth and width, not in kind.
 

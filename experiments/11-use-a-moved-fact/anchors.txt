@@ -1,0 +1,5 @@
+map fitted on 500 people (width 128): city 0.63  country 0.80
+map fitted on 256 people (width 128): city 0.44  country 0.67
+map fitted on 128 people (width 128): city 0.16  country 0.44
+map fitted on  64 people (width 128): city 0.30  country 0.57
+map fitted on  32 people (width 128): city 0.23  country 0.41

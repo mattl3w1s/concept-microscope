@@ -49,3 +49,4 @@ Newest last. Mistakes stay in.
 - **Averaging on the language loop (probe): nothing.** Experiment 01 had no drops to stop, and averaging saved checkpoints did not raise its end level.
 - Reading pass before building: picked an untested question from a few searches (two-step use of a moved fact).
 - **11 result: all supported.** Facts moved by a linear map are used in two-step questions through the receiver's own geography (84%, sender's 4%). After layer 2 the receiver uses a fact it mostly cannot name; within-country confusion does not explain it.
+- 11 probe: the map needs hundreds of shared people (country 80% at 500, 67% at 256, 41% at 32).
