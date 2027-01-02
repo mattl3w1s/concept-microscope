@@ -18,11 +18,11 @@ GOAL = slice(-5, -2)      # the coded goal among the inputs
 MARK = slice(-2, None)    # the marker
 
 
-def reliance(policy, states):
+def reliance(policy, states, links=LINKS):
     """Share of the action's sensitivity to goal-or-marker that goes to the goal."""
     spread = states.std(0)
     goal = mark = 0.0
-    for k in range(LINKS):
+    for k in range(links):
         g = mx.grad(lambda x: policy(x)[:, k].sum())(states) * spread
         goal += mx.linalg.norm(g[:, GOAL], axis=1).mean().item()
         mark += mx.linalg.norm(g[:, MARK], axis=1).mean().item()

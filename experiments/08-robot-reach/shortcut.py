@@ -35,8 +35,8 @@ def elsewhere(rng):
     return radius * np.array([np.cos(angle), np.sin(angle)])
 
 
-def demonstrate(share, episodes=2000, seed=0):
-    world, rng, seen, did = Reach(LINKS), np.random.default_rng(seed), [], []
+def demonstrate(share, episodes=2000, seed=0, links=LINKS):
+    world, rng, seen, did = Reach(links), np.random.default_rng(seed), [], []
     for _ in range(episodes):
         world.reset(rng)
         marker = world.target.copy() if rng.random() < share else elsewhere(rng)
@@ -44,13 +44,13 @@ def demonstrate(share, episodes=2000, seed=0):
             action = world.expert()
             seen.append(observe(world, marker))
             did.append(action)
-            world.step(action + 0.2 * rng.standard_normal(LINKS))
+            world.step(action + 0.2 * rng.standard_normal(links))
     return mx.array(np.stack(seen)), mx.array(np.stack(did))
 
 
-def conflict(policy, agree=False, episodes=200, seed=999):
+def conflict(policy, agree=False, episodes=200, seed=999, links=LINKS):
     """Shares of episodes ending on the goal, and on the marker. agree: marker on the goal."""
-    world, rng, goal, mark = Reach(LINKS), np.random.default_rng(seed), 0, 0
+    world, rng, goal, mark = Reach(links), np.random.default_rng(seed), 0, 0
     for _ in range(episodes):
         world.reset(rng)
         marker = world.target.copy() if agree else elsewhere(rng)
