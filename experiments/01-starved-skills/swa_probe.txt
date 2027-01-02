@@ -1,0 +1,6 @@
+natural 1 last 1: 0.586 last 3: 0.588 last 5: 0.586 last 10: 0.587
+natural 2 last 1: 0.584 last 3: 0.585 last 5: 0.586 last 10: 0.585
+natural 3 last 1: 0.664 last 3: 0.663 last 5: 0.666 last 10: 0.667
+replay 1 last 1: 0.641 last 3: 0.641 last 5: 0.638 last 10: 0.632
+replay 2 last 1: 0.593 last 3: 0.599 last 5: 0.599 last 10: 0.596
+replay 3 last 1: 0.691 last 3: 0.697 last 5: 0.695 last 10: 0.692

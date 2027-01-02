@@ -27,7 +27,7 @@ Nothing here has established that knowledge comes in modules that can be swapped
 | 06 | [Is a stronger map enough to use another model's memory?](papers/06-using-across/draft.md) | [done](papers/06-using-across/draft.md): no |
 | 08 | [Can one reaching policy use what another computed?](papers/08-robot-stitching/draft.md) | [done](papers/08-robot-stitching/draft.md): yes through a linear map, same body |
 | 09b | [Can one alarm level catch shortcuts in policies it was not set on?](papers/09b-alarm/draft.md) | [done](papers/09b-alarm/draft.md): yes in a toy, if you already know which input is the cue |
-| 10 | [When a learner trains on its own checked attempts, why does it slip back?](papers/10-own-success/draft.md) | [done](papers/10-own-success/draft.md): mostly weight jitter; a running average steadies and lifts it |
+| 10 | [When a learner trains on its own checked attempts, why does it slip back?](papers/10-own-success/draft.md) | [done](papers/10-own-success/draft.md): mostly weight jitter; a running average steadies and lifts it (replicates Block et al. 2023) |
 
 ## How we work
 

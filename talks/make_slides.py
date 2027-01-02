@@ -368,7 +368,7 @@ def steady_curves():
 slide("steady", head("EXPERIMENT 6 · LEARNING FROM ITSELF", "Slipping back is mostly jitter", "A weak policy trains on its own attempts, round after round. Median success of twelve runs:")
   + steady_curves()
   + lab(128, 790, 1664, "<b>A running average of the weights</b> climbs higher, with smaller setbacks.", f"color:{ROSE};font-size:40px")
-  + foot("One toy arm, success still low · weight averaging and hindsight relabeling are long known · pre-set tests passed"),
+  + foot("One toy arm, success still low · Block et al. 2023 found this first, in imitation learning · pre-set tests passed"),
   "The setbacks are within single runs, so medians of the plain line look smoother than each run: median largest one-round drop 7.5 points against 3. Checking what is kept still matters: unchecked falls from 7 percent to 4.")
 
 slide("close", '<div style="position:absolute;left:128px;top:250px;width:1100px"><p class="eyebrow">WHERE THIS IS GOING</p><h1 class="rise">“I know kung fu.”</h1><p class="lead rise d2" style="font-size:44px">Not yet. First: what exactly would be loaded, and how would we know it was understanding?</p><p class="rise d4" style="margin-top:48px">Code, rules and mistakes, in the open:<br>github.com/mattl3w1s/concept-microscope</p></div>'
