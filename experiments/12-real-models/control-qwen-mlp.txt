@@ -1,0 +1,20 @@
+  epoch 1 loss 3.380
+  epoch 2 loss 1.216
+  epoch 3 loss 0.752
+  epoch 4 loss 0.569
+  epoch 5 loss 0.514
+  epoch 6 loss 0.433
+  epoch 7 loss 0.387
+  epoch 8 loss 0.366
+  epoch 9 loss 0.338
+  epoch 10 loss 0.324
+  epoch 11 loss 0.328
+  epoch 12 loss 0.318
+adapter off                      city 0.12 country 0.10  (97s)
+adapter on the name              city 1.00 country 0.97  (101s)
+patched at depth 0.15            city 0.50 country 0.42  (106s)
+patched at depth 0.30            city 0.80 country 0.80  (109s)
+patched at depth 0.45            city 0.97 country 0.95  (112s)
+patched at depth 0.60            city 0.97 country 0.97  (115s)
+patched at every block           city 1.00 country 0.97  (119s)
+patched 0.15 to 0.6              city 0.97 country 0.97  (122s)

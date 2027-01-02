@@ -1,0 +1,5 @@
+Qwen/Qwen2.5-1.5B -> Qwen/Qwen2.5-1.5B
+depth 0.3   x1:  own: city 0.68 country 0.55  other's: city 0.10 country 0.07  (155s)
+depth 0.45  x1:  own: city 0.93 country 0.82  other's: city 0.10 country 0.05  (162s)
+depth 0.6   x1:  own: city 0.90 country 0.88  other's: city 0.05 country 0.10  (168s)
+all three   x1:  own: city 0.95 country 0.85  other's: city 0.05 country 0.05  (175s)

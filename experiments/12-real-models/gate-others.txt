@@ -1,0 +1,30 @@
+[practised 0] Qwen/Qwen2.5-1.5B: knows which country 1.00 of the cities are in (chance 0.05)
+[practised 0] before    held: city 0.05 country 0.05  (4s)
+[practised 0] epoch 2   held: city 0.50 country 0.30  (14s)
+[practised 0]          loss 1.043
+[practised 0] epoch 4   held: city 0.95 country 0.95  (24s)
+[practised 0]          loss 0.359
+[practised 0] epoch 6   held: city 0.95 country 0.95  (34s)
+[practised 0]          loss 0.320
+[practised 0] epoch 8   held: city 1.00 country 1.00  (44s)
+[practised 0]          loss 0.209
+[practised 40] HuggingFaceTB/SmolLM2-1.7B: knows which country 1.00 of the cities are in (chance 0.05)
+[practised 40] before    practised: city 0.05 country 0.07  held: city 0.05 country 0.00  (9s)
+[practised 40] epoch 2   practised: city 0.30 country 0.28  held: city 0.15 country 0.10  (50s)
+[practised 40]          loss 0.761
+[practised 40] epoch 4   practised: city 0.97 country 0.97  held: city 1.00 country 0.90  (91s)
+[practised 40]          loss 0.525
+[practised 40] epoch 6   practised: city 0.95 country 0.97  held: city 0.95 country 0.95  (131s)
+[practised 40]          loss 0.425
+[practised 40] epoch 8   practised: city 1.00 country 1.00  held: city 1.00 country 1.00  (172s)
+[practised 40]          loss 0.438
+[practised 0] HuggingFaceTB/SmolLM2-1.7B: knows which country 1.00 of the cities are in (chance 0.05)
+[practised 0] before    held: city 0.05 country 0.05  (3s)
+[practised 0] epoch 2   held: city 0.40 country 0.30  (13s)
+[practised 0]          loss 1.243
+[practised 0] epoch 4   held: city 1.00 country 1.00  (22s)
+[practised 0]          loss 0.407
+[practised 0] epoch 6   held: city 1.00 country 0.95  (31s)
+[practised 0]          loss 0.375
+[practised 0] epoch 8   held: city 1.00 country 0.95  (41s)
+[practised 0]          loss 0.705

@@ -1,0 +1,14 @@
+Qwen/Qwen2.5-1.5B -> HuggingFaceTB/SmolLM2-1.7B
+receiver alone: city 0.05 country 0.07
+depth 0.3   x1:  own: city 0.07 country 0.05  other's: city 0.07 country 0.07  (166s)
+depth 0.3   x2:  own: city 0.07 country 0.15  other's: city 0.10 country 0.05  (173s)
+depth 0.3   x4:  own: city 0.12 country 0.12  other's: city 0.10 country 0.07  (179s)
+depth 0.45  x1:  own: city 0.10 country 0.07  other's: city 0.05 country 0.07  (186s)
+depth 0.45  x2:  own: city 0.03 country 0.05  other's: city 0.03 country 0.07  (192s)
+depth 0.45  x4:  own: city 0.03 country 0.03  other's: city 0.03 country 0.07  (199s)
+depth 0.6   x1:  own: city 0.07 country 0.10  other's: city 0.12 country 0.10  (205s)
+depth 0.6   x2:  own: city 0.07 country 0.07  other's: city 0.12 country 0.10  (212s)
+depth 0.6   x4:  own: city 0.07 country 0.10  other's: city 0.10 country 0.10  (218s)
+all three   x1:  own: city 0.10 country 0.10  other's: city 0.12 country 0.12  (225s)
+all three   x2:  own: city 0.10 country 0.07  other's: city 0.10 country 0.12  (232s)
+all three   x4:  own: city 0.12 country 0.07  other's: city 0.07 country 0.10  (239s)

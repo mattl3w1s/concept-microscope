@@ -1,0 +1,54 @@
+  epoch 1 loss 1.401
+  epoch 2 loss 0.822
+  epoch 3 loss 0.848
+  epoch 4 loss 0.801
+  epoch 5 loss 0.677
+  epoch 6 loss 0.601
+  epoch 7 loss 0.590
+  epoch 8 loss 0.563
+  epoch 9 loss 0.554
+  epoch 10 loss 0.543
+  epoch 11 loss 0.532
+  epoch 12 loss 0.536
+  epoch 13 loss 0.533
+  epoch 14 loss 0.527
+  epoch 15 loss 0.523
+  epoch 16 loss 0.528
+  epoch 17 loss 0.524
+  epoch 18 loss 0.525
+sender itself, patched: city 0.82 country 0.70
+  epoch 1 loss 1.762
+  epoch 2 loss 0.768
+  epoch 3 loss 0.629
+  epoch 4 loss 0.570
+  epoch 5 loss 0.566
+  epoch 6 loss 0.547
+  epoch 7 loss 0.543
+  epoch 8 loss 0.539
+  epoch 9 loss 0.534
+  epoch 10 loss 0.522
+  epoch 11 loss 0.516
+  epoch 12 loss 0.505
+  epoch 13 loss 0.509
+  epoch 14 loss 0.505
+  epoch 15 loss 0.490
+  epoch 16 loss 0.501
+  epoch 17 loss 0.498
+  epoch 18 loss 0.502
+Qwen/Qwen2.5-1.5B -> HuggingFaceTB/SmolLM2-1.7B
+receiver alone: city 0.12 country 0.10
+240 shared depth 0.3:  own: city 0.05 country 0.05  other's: city 0.10 country 0.10  (1758s)
+240 shared depth 0.45:  own: city 0.53 country 0.47  other's: city 0.07 country 0.05  (1765s)
+240 shared depth 0.6:  own: city 0.55 country 0.42  other's: city 0.07 country 0.07  (1771s)
+120 shared depth 0.3:  own: city 0.05 country 0.05  other's: city 0.05 country 0.10  (1778s)
+120 shared depth 0.45:  own: city 0.33 country 0.30  other's: city 0.07 country 0.07  (1785s)
+120 shared depth 0.6:  own: city 0.42 country 0.45  other's: city 0.10 country 0.05  (1791s)
+ 60 shared depth 0.3:  own: city 0.07 country 0.07  other's: city 0.10 country 0.07  (1798s)
+ 60 shared depth 0.45:  own: city 0.28 country 0.23  other's: city 0.10 country 0.10  (1805s)
+ 60 shared depth 0.6:  own: city 0.25 country 0.30  other's: city 0.07 country 0.10  (1811s)
+ 20 shared depth 0.3:  own: city 0.07 country 0.12  other's: city 0.10 country 0.10  (1818s)
+ 20 shared depth 0.45:  own: city 0.15 country 0.20  other's: city 0.17 country 0.10  (1824s)
+ 20 shared depth 0.6:  own: city 0.12 country 0.17  other's: city 0.12 country 0.12  (1831s)
+240 shared mispaired depth 0.3:  own: city 0.10 country 0.05  other's: city 0.07 country 0.12  (1838s)
+240 shared mispaired depth 0.45:  own: city 0.05 country 0.03  other's: city 0.05 country 0.05  (1844s)
+240 shared mispaired depth 0.6:  own: city 0.05 country 0.05  other's: city 0.07 country 0.05  (1851s)
