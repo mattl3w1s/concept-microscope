@@ -29,6 +29,7 @@ Nothing here has established that knowledge comes in modules that can be swapped
 | 09b | [Can one alarm level catch shortcuts in policies it was not set on?](papers/09b-alarm/draft.md) | [done](papers/09b-alarm/draft.md): yes in a toy, if you already know which input is the cue |
 | 10 | [When a learner trains on its own checked attempts, why does it slip back?](papers/10-own-success/draft.md) | [done](papers/10-own-success/draft.md): mostly weight jitter; a running average steadies and lifts it (replicates Block et al. 2023) |
 | 11 | [Can a model reason with a fact moved from another model?](papers/11-use-a-moved-fact/draft.md) | [done](papers/11-use-a-moved-fact/draft.md): yes in tiny models, using its own knowledge for the second step |
+| 12 | [Can a fact taught to one real model be used in another?](papers/12-real-models/draft.md) | [done](papers/12-real-models/draft.md): partly; 4 of 6 runs, short of the pre-set line (unclear) |
 
 ## How we work
 

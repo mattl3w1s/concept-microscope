@@ -1,0 +1,107 @@
+{
+ "sender": "HuggingFaceTB/SmolLM2-1.7B",
+ "receiver": "Qwen/Qwen2.5-1.5B",
+ "seed": 3,
+ "rows": [
+  {
+   "sender_city": 0.85,
+   "sender_country": 0.8
+  },
+  {
+   "shared": 240,
+   "mispaired": false,
+   "depth": 0.45,
+   "who": "own",
+   "city": 0.325,
+   "country": 0.3
+  },
+  {
+   "shared": 240,
+   "mispaired": false,
+   "depth": 0.45,
+   "who": "other's",
+   "city": 0.075,
+   "country": 0.05
+  },
+  {
+   "shared": 240,
+   "mispaired": false,
+   "depth": 0.6,
+   "who": "own",
+   "city": 0.3,
+   "country": 0.3
+  },
+  {
+   "shared": 240,
+   "mispaired": false,
+   "depth": 0.6,
+   "who": "other's",
+   "city": 0.05,
+   "country": 0.075
+  },
+  {
+   "shared": 60,
+   "mispaired": false,
+   "depth": 0.45,
+   "who": "own",
+   "city": 0.175,
+   "country": 0.125
+  },
+  {
+   "shared": 60,
+   "mispaired": false,
+   "depth": 0.45,
+   "who": "other's",
+   "city": 0.05,
+   "country": 0.075
+  },
+  {
+   "shared": 60,
+   "mispaired": false,
+   "depth": 0.6,
+   "who": "own",
+   "city": 0.15,
+   "country": 0.15
+  },
+  {
+   "shared": 60,
+   "mispaired": false,
+   "depth": 0.6,
+   "who": "other's",
+   "city": 0.1,
+   "country": 0.075
+  },
+  {
+   "shared": 240,
+   "mispaired": true,
+   "depth": 0.45,
+   "who": "own",
+   "city": 0.025,
+   "country": 0.05
+  },
+  {
+   "shared": 240,
+   "mispaired": true,
+   "depth": 0.45,
+   "who": "other's",
+   "city": 0.075,
+   "country": 0.075
+  },
+  {
+   "shared": 240,
+   "mispaired": true,
+   "depth": 0.6,
+   "who": "own",
+   "city": 0.05,
+   "country": 0.05
+  },
+  {
+   "shared": 240,
+   "mispaired": true,
+   "depth": 0.6,
+   "who": "other's",
+   "city": 0.05,
+   "country": 0.075
+  }
+ ]
+}

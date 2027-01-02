@@ -1,0 +1,45 @@
+  epoch 1 loss 1.618
+  epoch 2 loss 0.771
+  epoch 3 loss 0.621
+  epoch 4 loss 0.571
+  epoch 5 loss 0.559
+  epoch 6 loss 0.569
+  epoch 7 loss 0.581
+  epoch 8 loss 0.556
+  epoch 9 loss 0.541
+  epoch 10 loss 0.523
+  epoch 11 loss 0.515
+  epoch 12 loss 0.512
+  epoch 13 loss 0.499
+  epoch 14 loss 0.496
+  epoch 15 loss 0.491
+  epoch 16 loss 0.490
+  epoch 17 loss 0.483
+  epoch 18 loss 0.478
+sender itself, patched: city 0.95 country 0.88
+  epoch 1 loss 1.477
+  epoch 2 loss 0.835
+  epoch 3 loss 0.738
+  epoch 4 loss 0.657
+  epoch 5 loss 0.583
+  epoch 6 loss 0.566
+  epoch 7 loss 0.570
+  epoch 8 loss 0.576
+  epoch 9 loss 0.581
+  epoch 10 loss 0.620
+  epoch 11 loss 0.599
+  epoch 12 loss 0.570
+  epoch 13 loss 0.578
+  epoch 14 loss 0.549
+  epoch 15 loss 0.563
+  epoch 16 loss 0.578
+  epoch 17 loss 0.584
+  epoch 18 loss 0.639
+HuggingFaceTB/SmolLM2-1.7B -> Qwen/Qwen2.5-1.5B
+receiver alone: city 0.05 country 0.03
+240 shared depth 0.45:  own: city 0.25 country 0.33  other's: city 0.00 country 0.05  (1794s)
+240 shared depth 0.6:  own: city 0.30 country 0.33  other's: city 0.05 country 0.03  (1801s)
+ 60 shared depth 0.45:  own: city 0.15 country 0.20  other's: city 0.05 country 0.03  (1808s)
+ 60 shared depth 0.6:  own: city 0.15 country 0.23  other's: city 0.05 country 0.05  (1815s)
+240 shared mispaired depth 0.45:  own: city 0.05 country 0.05  other's: city 0.03 country 0.07  (1822s)
+240 shared mispaired depth 0.6:  own: city 0.00 country 0.03  other's: city 0.00 country 0.03  (1829s)

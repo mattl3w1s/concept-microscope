@@ -35,7 +35,7 @@ p {{ font-size:32px; line-height:1.4; margin:0; }}
 .todo {{ box-sizing:border-box; border:2px dashed {AMBER}; border-radius:2px; padding:32px; }}
 """
 order, sections = [], {}
-ROMAN = "I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX XXI XXII XXIII XXIV".split()
+ROMAN = "I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX XXI XXII XXIII XXIV XXV".split()
 def frame(n):
     ticks = "".join(f'<line x1="{x}" y1="8" x2="{x}" y2="{20 if x%200==0 else 14}" stroke="{PAPER}" stroke-width="1"/>' for x in range(40, 1840, 40))
     return (f'<svg data-alt="decorative" style="position:absolute;left:28px;top:28px" width="1864" height="1024" viewBox="0 0 1864 1024">'
@@ -382,6 +382,20 @@ slide("reason", head("EXPERIMENT 7 · KNOWLEDGE THAT MOVES", "Loaded, then reaso
   + lab(128, 790, 1664, "<b>The fact moves; the reasoning stays the receiver’s own.</b>", f"color:{ROSE};font-size:40px")
   + foot("Median of 20 pairs · tiny models, made-up world, shared names · pre-set tests passed · a few searches found no earlier test of this"),
   "This is the closest we have to I know kung fu: a fact, not a skill. The map needs people both models already know.")
+
+def real_bars():
+    runs = [json.loads(p.read_text())["rows"] for p in sorted((pathlib.Path(__file__).resolve().parents[1] / "papers/12-real-models").glob("run-*.json"))]
+    mean = lambda rows, who, mispaired=False: statistics.mean(r["city"] for r in rows[1:] if (r["shared"], r["mispaired"], r["who"]) == (240, mispaired, who))
+    med = lambda *a: statistics.median(mean(rows, *a) for rows in runs)
+    return (bar(0, "sender, on its own fact", statistics.median(rows[0]["sender_city"] for rows in runs), TEAL)
+            + bar(1, "receiver, handed that fact", med("own"), TEAL) + bar(2, "handed someone else’s", med("other's"), AMBER)
+            + bar(3, "map fitted on mismatched people", med("own", True), ROSE))
+
+slide("real", head("EXPERIMENT 8 · KNOWLEDGE THAT MOVES", "Real models: sometimes", "Two public models, Qwen and SmolLM2. A city taught to one is handed to the other. Share right:")
+  + real_bars()
+  + lab(128, 790, 1664, "<b>It crosses, weakly. One of six runs moved nothing.</b>", f"color:{ROSE};font-size:40px")
+  + foot("Median of 6 runs, 40 people each · chance 5% · short of the pre-set line: unclear · the receiver learns shared people first"),
+  "Four of six runs cleared the gap we set in advance and five were needed. Teaching was unstable; the next run checks it.")
 
 slide("close", '<div style="position:absolute;left:128px;top:250px;width:1100px"><p class="eyebrow">WHERE THIS IS GOING</p><h1 class="rise">“I know kung fu.”</h1><p class="lead rise d2" style="font-size:44px">Not yet. First: what exactly would be loaded, and how would we know it was understanding?</p><p class="rise d4" style="margin-top:48px">Code, rules and mistakes, in the open:<br>github.com/mattl3w1s/concept-microscope</p></div>'
   + svg(1200, 200, 620, 680, net(310, 340, 280, AMBER, 1), "A turning constellation")

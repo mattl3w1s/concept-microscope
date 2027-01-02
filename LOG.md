@@ -50,3 +50,6 @@ Newest last. Mistakes stay in.
 - Reading pass before building: picked an untested question from a few searches (two-step use of a moved fact).
 - **11 result: all supported.** Facts moved by a linear map are used in two-step questions through the receiver's own geography (84%, sender's 4%). After layer 2 the receiver uses a fact it mostly cannot name; within-country confusion does not explain it.
 - 11 probe: the map needs hundreds of shared people (country 80% at 500, 67% at 256, 41% at 32).
+- 12 pilots: a map fitted on made-up names did not carry facts between two real models; one fitted on shared taught people did, in part. **Mistake:** the first transfer run had no positive control, and with attention adapters even same-model patching failed.
+- **12 result: unclear.** 4 of 6 runs cleared a gap of 0.2, 5 were needed; one run transferred nothing. Mispaired maps showed nothing.
+- **Mistake (12):** the confirmatory run did not check how well each model had learned the shared people. Teaching loss spiked in several runs and ended high in the failed one.
