@@ -39,7 +39,7 @@ def calibrate(scores, failing):
 def judge(rows):
     def of(group):
         at = [r for r in rows if r["group"] == group]
-        return at, [r["goal"] < 0.5 for r in at]
+        return at, [bool(r["goal"] < 0.5) for r in at]
 
     at, failing = of("calibration")
     if len(set(failing)) < 2:
@@ -53,7 +53,7 @@ def judge(rows):
             found["verdict"] = "no verdict"
         else:
             for k in SCORES:
-                flagged = [r[k] < levels[k] for r in at]
+                flagged = [bool(r[k] < levels[k]) for r in at]
                 found[k] = balanced(flagged, failing)
                 found[k + "_missed"] = sum(bad and not f for f, bad in zip(flagged, failing))
                 found[k + "_false"] = sum(f and not bad for f, bad in zip(flagged, failing))

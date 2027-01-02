@@ -1,6 +1,9 @@
+import json
 import pathlib
 import sys
 import unittest
+
+import numpy as np
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "experiments/08-robot-reach"))
 from alarm import GROUPS, balanced, calibrate, hidden_share, judge
@@ -27,6 +30,12 @@ class Alarm(unittest.TestCase):
         self.assertEqual(good["groups"]["same"]["verdict"], "supported")
         flat = judge(rows(lambda i: 0.9, lambda i: 1.0))
         self.assertEqual(flat["groups"]["same"]["verdict"], "not supported")
+
+    def test_numpy_rows_can_be_saved(self):
+        data = rows(lambda i: np.float64(i), lambda i: np.float64(1.0))
+        for r in data:
+            r["goal"] = np.float64(r["goal"])
+        json.dumps(judge(data))
 
     def test_one_sided_group_has_no_verdict(self):
         data = rows(lambda i: i, lambda i: 1.0)

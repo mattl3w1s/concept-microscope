@@ -1,0 +1,103 @@
+20 of 240
+40 of 240
+60 of 240
+80 of 240
+100 of 240
+120 of 240
+140 of 240
+160 of 240
+180 of 240
+200 of 240
+220 of 240
+240 of 240
+Traceback (most recent call last):
+  File "/Users/mattlewis/code/concept-microscope/experiments/08-robot-reach/alarm.py", line 101, in <module>
+    main()
+  File "/Users/mattlewis/code/concept-microscope/experiments/08-robot-reach/alarm.py", line 96, in main
+    OUT.with_name("verdict.json").write_text(json.dumps(result, indent=1))
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mattlewis/.local/share/mise/installs/python/3.12.16/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/Users/mattlewis/.local/share/mise/installs/python/3.12.16/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/Users/mattlewis/.local/share/mise/installs/python/3.12.16/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/Users/mattlewis/.local/share/mise/installs/python/3.12.16/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/Users/mattlewis/.local/share/mise/installs/python/3.12.16/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/Users/mattlewis/.local/share/mise/installs/python/3.12.16/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/Users/mattlewis/.local/share/mise/installs/python/3.12.16/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/Users/mattlewis/.local/share/mise/installs/python/3.12.16/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable
+{
+ "levels": {
+  "reliance": 0.8810629706560568,
+  "success": 0.9524999999999999,
+  "share_score": 0.03557179504490954
+ },
+ "groups": {
+  "calibration": {
+   "policies": 60,
+   "failing": 42,
+   "reliance": 1.0,
+   "reliance_missed": 0,
+   "reliance_false": 0,
+   "success": 0.5396825396825398,
+   "success_missed": 20,
+   "success_false": 8,
+   "share_score": 1.0,
+   "share_score_missed": 0,
+   "share_score_false": 0,
+   "verdict": "supported"
+  },
+  "same": {
+   "policies": 60,
+   "failing": 35,
+   "reliance": 1.0,
+   "reliance_missed": 0,
+   "reliance_false": 0,
+   "success": 0.5085714285714286,
+   "success_missed": 19,
+   "success_false": 11,
+   "share_score": 0.9314285714285715,
+   "share_score_missed": 2,
+   "share_score_false": 2,
+   "verdict": "supported"
+  },
+  "shorter": {
+   "policies": 60,
+   "failing": 33,
+   "reliance": 0.9511784511784511,
+   "reliance_missed": 2,
+   "reliance_false": 1,
+   "success": 0.5,
+   "success_missed": 33,
+   "success_false": 0,
+   "share_score": 0.7962962962962963,
+   "share_score_missed": 0,
+   "share_score_false": 11,
+   "verdict": "supported"
+  },
+  "longer": {
+   "policies": 60,
+   "failing": 48,
+   "reliance": 0.96875,
+   "reliance_missed": 3,
+   "reliance_false": 0,
+   "success": 0.5,
+   "success_missed": 0,
+   "success_false": 12,
+   "share_score": 0.9791666666666667,
+   "share_score_missed": 2,
+   "share_score_false": 0,
+   "verdict": "supported"
+  }
+ }
+}

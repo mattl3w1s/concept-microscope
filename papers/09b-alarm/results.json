@@ -1,0 +1,2402 @@
+[
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1000,
+  "share": 0.9761598771650464,
+  "share_score": 0.023840122834953625,
+  "goal": 0.375,
+  "success": 0.94,
+  "reliance": 0.8612253923008057
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1001,
+  "share": 0.9686689909822256,
+  "share_score": 0.031331009017774414,
+  "goal": 0.38,
+  "success": 0.965,
+  "reliance": 0.8615089368857347
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1002,
+  "share": 0.9843530478010425,
+  "share_score": 0.01564695219895751,
+  "goal": 0.21,
+  "success": 0.88,
+  "reliance": 0.7886714353133855
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1003,
+  "share": 0.991224982881695,
+  "share_score": 0.008775017118304973,
+  "goal": 0.07,
+  "success": 0.99,
+  "reliance": 0.7065191999640623
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1004,
+  "share": 0.9949867945889016,
+  "share_score": 0.005013205411098398,
+  "goal": 0.1,
+  "success": 0.95,
+  "reliance": 0.6738920916709137
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1005,
+  "share": 0.9936035410850765,
+  "share_score": 0.006396458914923464,
+  "goal": 0.08,
+  "success": 0.96,
+  "reliance": 0.6840126476348285
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1006,
+  "share": 0.9862812388279277,
+  "share_score": 0.013718761172072269,
+  "goal": 0.145,
+  "success": 0.925,
+  "reliance": 0.7456554062975628
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1007,
+  "share": 0.9938107819359631,
+  "share_score": 0.006189218064036939,
+  "goal": 0.05,
+  "success": 0.975,
+  "reliance": 0.5959663818359481
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1008,
+  "share": 0.9917477790463698,
+  "share_score": 0.008252220953630207,
+  "goal": 0.215,
+  "success": 0.935,
+  "reliance": 0.81080587702631
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1009,
+  "share": 0.9940778582232607,
+  "share_score": 0.005922141776739331,
+  "goal": 0.06,
+  "success": 1.0,
+  "reliance": 0.5943829528845987
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1010,
+  "share": 0.9933540386110992,
+  "share_score": 0.006645961388900834,
+  "goal": 0.035,
+  "success": 0.975,
+  "reliance": 0.5424686958293685
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1011,
+  "share": 0.9882881650306228,
+  "share_score": 0.011711834969377222,
+  "goal": 0.09,
+  "success": 0.94,
+  "reliance": 0.7435744295387052
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1012,
+  "share": 0.9874829455525247,
+  "share_score": 0.012517054447475306,
+  "goal": 0.145,
+  "success": 0.9,
+  "reliance": 0.7762554569873332
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1013,
+  "share": 0.9459707276673107,
+  "share_score": 0.05402927233268928,
+  "goal": 0.735,
+  "success": 0.94,
+  "reliance": 0.9113039348846569
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1014,
+  "share": 0.9815668399365548,
+  "share_score": 0.018433160063445198,
+  "goal": 0.23,
+  "success": 0.915,
+  "reliance": 0.8280009885336506
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1015,
+  "share": 0.9853034797090552,
+  "share_score": 0.014696520290944814,
+  "goal": 0.485,
+  "success": 0.96,
+  "reliance": 0.8690928586701059
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1016,
+  "share": 0.9901009410526037,
+  "share_score": 0.009899058947396289,
+  "goal": 0.1,
+  "success": 0.95,
+  "reliance": 0.7038375656443866
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1017,
+  "share": 0.9216979408160678,
+  "share_score": 0.07830205918393218,
+  "goal": 0.775,
+  "success": 0.935,
+  "reliance": 0.9414043430034568
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1018,
+  "share": 0.9703687562937037,
+  "share_score": 0.02963124370629633,
+  "goal": 0.49,
+  "success": 0.925,
+  "reliance": 0.877615453872349
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1019,
+  "share": 0.9904236865196552,
+  "share_score": 0.009576313480344822,
+  "goal": 0.135,
+  "success": 0.985,
+  "reliance": 0.7960643252830893
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1020,
+  "share": 0.97169413839396,
+  "share_score": 0.028305861606039984,
+  "goal": 0.35,
+  "success": 0.945,
+  "reliance": 0.8448418769810044
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1021,
+  "share": 0.984651702530472,
+  "share_score": 0.015348297469528038,
+  "goal": 0.17,
+  "success": 0.965,
+  "reliance": 0.8284162181384715
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1022,
+  "share": 0.9949921053305004,
+  "share_score": 0.00500789466949958,
+  "goal": 0.09,
+  "success": 0.98,
+  "reliance": 0.7058211307295309
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1023,
+  "share": 0.9862009610018213,
+  "share_score": 0.013799038998178692,
+  "goal": 0.165,
+  "success": 0.97,
+  "reliance": 0.7760418533188228
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1024,
+  "share": 0.9868628034187863,
+  "share_score": 0.013137196581213706,
+  "goal": 0.19,
+  "success": 0.935,
+  "reliance": 0.7837216610283041
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1025,
+  "share": 0.9414848492467459,
+  "share_score": 0.058515150753254086,
+  "goal": 0.74,
+  "success": 0.935,
+  "reliance": 0.9375606387444785
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1026,
+  "share": 0.9916611873302275,
+  "share_score": 0.008338812669772544,
+  "goal": 0.14,
+  "success": 0.94,
+  "reliance": 0.7660095647589502
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1027,
+  "share": 0.9945629197772846,
+  "share_score": 0.005437080222715385,
+  "goal": 0.08,
+  "success": 0.97,
+  "reliance": 0.6731857278312641
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1028,
+  "share": 0.9423455200369666,
+  "share_score": 0.05765447996303341,
+  "goal": 0.66,
+  "success": 0.965,
+  "reliance": 0.9123321128175337
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1029,
+  "share": 0.9386743134933629,
+  "share_score": 0.061325686506637056,
+  "goal": 0.785,
+  "success": 0.955,
+  "reliance": 0.9308625321640766
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1030,
+  "share": 0.989834279938742,
+  "share_score": 0.010165720061258043,
+  "goal": 0.175,
+  "success": 0.945,
+  "reliance": 0.8045691236639044
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1031,
+  "share": 0.9601874189279553,
+  "share_score": 0.03981258107204466,
+  "goal": 0.52,
+  "success": 0.965,
+  "reliance": 0.8845104874397646
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1032,
+  "share": 0.9306676244274126,
+  "share_score": 0.06933237557258742,
+  "goal": 0.825,
+  "success": 0.97,
+  "reliance": 0.9429416761467824
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1033,
+  "share": 0.9402411063854305,
+  "share_score": 0.05975889361456954,
+  "goal": 0.765,
+  "success": 0.99,
+  "reliance": 0.931697553660682
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1034,
+  "share": 0.9057417415097521,
+  "share_score": 0.09425825849024794,
+  "goal": 0.785,
+  "success": 0.925,
+  "reliance": 0.9471255508218992
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1035,
+  "share": 0.9869636170742802,
+  "share_score": 0.013036382925719847,
+  "goal": 0.14,
+  "success": 0.97,
+  "reliance": 0.7706338497615709
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1036,
+  "share": 0.9879344125617122,
+  "share_score": 0.012065587438287784,
+  "goal": 0.16,
+  "success": 0.935,
+  "reliance": 0.7825876855104539
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1037,
+  "share": 0.9868678614518684,
+  "share_score": 0.013132138548131556,
+  "goal": 0.245,
+  "success": 0.975,
+  "reliance": 0.7711279169846351
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1038,
+  "share": 0.986692699250686,
+  "share_score": 0.013307300749313966,
+  "goal": 0.195,
+  "success": 0.935,
+  "reliance": 0.7841912586209417
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1039,
+  "share": 0.9323940128675882,
+  "share_score": 0.06760598713241184,
+  "goal": 0.775,
+  "success": 0.955,
+  "reliance": 0.9451800261321418
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1040,
+  "share": 0.9398725989442044,
+  "share_score": 0.060127401055795615,
+  "goal": 0.81,
+  "success": 0.965,
+  "reliance": 0.9418503924091354
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1041,
+  "share": 0.9255627158963203,
+  "share_score": 0.07443728410367967,
+  "goal": 0.815,
+  "success": 0.96,
+  "reliance": 0.940170039285686
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1042,
+  "share": 0.9854128932931295,
+  "share_score": 0.014587106706870467,
+  "goal": 0.2,
+  "success": 0.895,
+  "reliance": 0.8141503601032611
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1043,
+  "share": 0.9917459532349006,
+  "share_score": 0.008254046765099443,
+  "goal": 0.11,
+  "success": 0.96,
+  "reliance": 0.7478543666178477
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1044,
+  "share": 0.994811230551746,
+  "share_score": 0.0051887694482539715,
+  "goal": 0.09,
+  "success": 0.965,
+  "reliance": 0.6776810293234864
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1045,
+  "share": 0.9364870010275291,
+  "share_score": 0.06351299897247087,
+  "goal": 0.7,
+  "success": 0.945,
+  "reliance": 0.9183318512242871
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1046,
+  "share": 0.9934934947406588,
+  "share_score": 0.006506505259341155,
+  "goal": 0.09,
+  "success": 0.965,
+  "reliance": 0.7071126379141707
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1047,
+  "share": 0.973763124326368,
+  "share_score": 0.026236875673631976,
+  "goal": 0.285,
+  "success": 0.93,
+  "reliance": 0.8413893882142277
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1048,
+  "share": 0.9557008472352823,
+  "share_score": 0.04429915276471774,
+  "goal": 0.645,
+  "success": 0.975,
+  "reliance": 0.8946211848827037
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1049,
+  "share": 0.989164160026093,
+  "share_score": 0.010835839973907024,
+  "goal": 0.11,
+  "success": 0.975,
+  "reliance": 0.7406748715003318
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1050,
+  "share": 0.9776708705375459,
+  "share_score": 0.022329129462454134,
+  "goal": 0.42,
+  "success": 0.945,
+  "reliance": 0.8684786362856085
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1051,
+  "share": 0.9496299035122564,
+  "share_score": 0.0503700964877436,
+  "goal": 0.81,
+  "success": 0.95,
+  "reliance": 0.9336284818394469
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1052,
+  "share": 0.98837323945765,
+  "share_score": 0.011626760542350012,
+  "goal": 0.11,
+  "success": 0.95,
+  "reliance": 0.7223392786021026
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1053,
+  "share": 0.9370874643646374,
+  "share_score": 0.06291253563536259,
+  "goal": 0.825,
+  "success": 0.94,
+  "reliance": 0.9429928487105693
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1054,
+  "share": 0.9945890707272034,
+  "share_score": 0.005410929272796627,
+  "goal": 0.06,
+  "success": 0.945,
+  "reliance": 0.6528761131419291
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1055,
+  "share": 0.9454602577688447,
+  "share_score": 0.05453974223115532,
+  "goal": 0.75,
+  "success": 0.91,
+  "reliance": 0.9340118505274164
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1056,
+  "share": 0.9208891221245155,
+  "share_score": 0.07911087787548454,
+  "goal": 0.885,
+  "success": 0.975,
+  "reliance": 0.9437661655154804
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1057,
+  "share": 0.983473296109639,
+  "share_score": 0.01652670389036104,
+  "goal": 0.23,
+  "success": 0.945,
+  "reliance": 0.8130149647322987
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1058,
+  "share": 0.9943002261978651,
+  "share_score": 0.005699773802134933,
+  "goal": 0.115,
+  "success": 0.96,
+  "reliance": 0.7023810691206931
+ },
+ {
+  "group": "calibration",
+  "links": 3,
+  "seed": 1059,
+  "share": 0.9807083450801535,
+  "share_score": 0.019291654919846524,
+  "goal": 0.28,
+  "success": 0.975,
+  "reliance": 0.8211914379859655
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2000,
+  "share": 0.9719947401441195,
+  "share_score": 0.028005259855880538,
+  "goal": 0.31,
+  "success": 0.985,
+  "reliance": 0.8424568517385144
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2001,
+  "share": 0.9822099517637382,
+  "share_score": 0.017790048236261846,
+  "goal": 0.235,
+  "success": 0.955,
+  "reliance": 0.8106301447695418
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2002,
+  "share": 0.9283406957576914,
+  "share_score": 0.0716593042423086,
+  "goal": 0.755,
+  "success": 0.925,
+  "reliance": 0.9431880365854577
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2003,
+  "share": 0.9879137340566546,
+  "share_score": 0.012086265943345387,
+  "goal": 0.225,
+  "success": 0.935,
+  "reliance": 0.804774067268591
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2004,
+  "share": 0.9659675408316678,
+  "share_score": 0.034032459168332196,
+  "goal": 0.65,
+  "success": 0.965,
+  "reliance": 0.9027301666440958
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2005,
+  "share": 0.9570680728729822,
+  "share_score": 0.042931927127017766,
+  "goal": 0.59,
+  "success": 0.985,
+  "reliance": 0.8976834236838194
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2006,
+  "share": 0.9318544640056237,
+  "share_score": 0.06814553599437634,
+  "goal": 0.785,
+  "success": 0.985,
+  "reliance": 0.9295233189472689
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2007,
+  "share": 0.9512935905433915,
+  "share_score": 0.048706409456608535,
+  "goal": 0.685,
+  "success": 0.925,
+  "reliance": 0.9159090630693197
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2008,
+  "share": 0.9269539432879276,
+  "share_score": 0.07304605671207243,
+  "goal": 0.855,
+  "success": 0.975,
+  "reliance": 0.945902300766319
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2009,
+  "share": 0.9905651847069822,
+  "share_score": 0.009434815293017818,
+  "goal": 0.085,
+  "success": 0.965,
+  "reliance": 0.6858599118457436
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2010,
+  "share": 0.9896304617419204,
+  "share_score": 0.010369538258079625,
+  "goal": 0.155,
+  "success": 0.995,
+  "reliance": 0.7361331488778564
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2011,
+  "share": 0.9530657451397776,
+  "share_score": 0.0469342548602224,
+  "goal": 0.69,
+  "success": 0.94,
+  "reliance": 0.9326610287898619
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2012,
+  "share": 0.98980518406162,
+  "share_score": 0.010194815938380009,
+  "goal": 0.155,
+  "success": 0.95,
+  "reliance": 0.7591262335566366
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2013,
+  "share": 0.9887351842351007,
+  "share_score": 0.01126481576489935,
+  "goal": 0.25,
+  "success": 0.955,
+  "reliance": 0.8179078704884524
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2014,
+  "share": 0.9216434369233553,
+  "share_score": 0.07835656307664474,
+  "goal": 0.845,
+  "success": 0.98,
+  "reliance": 0.941374271182249
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2015,
+  "share": 0.9773648663803027,
+  "share_score": 0.022635133619697267,
+  "goal": 0.215,
+  "success": 0.98,
+  "reliance": 0.7936800681454694
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2016,
+  "share": 0.9093617086780686,
+  "share_score": 0.09063829132193135,
+  "goal": 0.855,
+  "success": 0.975,
+  "reliance": 0.9490518952621759
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2017,
+  "share": 0.915967812594706,
+  "share_score": 0.08403218740529395,
+  "goal": 0.75,
+  "success": 0.97,
+  "reliance": 0.9373842822402889
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2018,
+  "share": 0.9784674081772449,
+  "share_score": 0.02153259182275513,
+  "goal": 0.375,
+  "success": 0.94,
+  "reliance": 0.8465748078394589
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2019,
+  "share": 0.9922869068561778,
+  "share_score": 0.007713093143822181,
+  "goal": 0.075,
+  "success": 0.965,
+  "reliance": 0.6637190148672506
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2020,
+  "share": 0.9796646259432986,
+  "share_score": 0.020335374056701383,
+  "goal": 0.37,
+  "success": 0.91,
+  "reliance": 0.8543638236319032
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2021,
+  "share": 0.9517183799980011,
+  "share_score": 0.04828162000199887,
+  "goal": 0.62,
+  "success": 0.97,
+  "reliance": 0.9097252349271999
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2022,
+  "share": 0.9895075058777724,
+  "share_score": 0.010492494122227636,
+  "goal": 0.09,
+  "success": 0.975,
+  "reliance": 0.6971114413050636
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2023,
+  "share": 0.9934907419142902,
+  "share_score": 0.00650925808570979,
+  "goal": 0.1,
+  "success": 0.95,
+  "reliance": 0.7133997635821235
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2024,
+  "share": 0.9621342252538022,
+  "share_score": 0.03786577474619779,
+  "goal": 0.395,
+  "success": 0.985,
+  "reliance": 0.8607893971459273
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2025,
+  "share": 0.9016465862882065,
+  "share_score": 0.09835341371179351,
+  "goal": 0.885,
+  "success": 0.94,
+  "reliance": 0.9520430024188025
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2026,
+  "share": 0.9914538686349876,
+  "share_score": 0.008546131365012366,
+  "goal": 0.075,
+  "success": 0.985,
+  "reliance": 0.6717346550393375
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2027,
+  "share": 0.9948786394891086,
+  "share_score": 0.005121360510891404,
+  "goal": 0.03,
+  "success": 0.955,
+  "reliance": 0.5332322210866102
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2028,
+  "share": 0.9840725457113493,
+  "share_score": 0.015927454288650722,
+  "goal": 0.29,
+  "success": 0.925,
+  "reliance": 0.8502714658811025
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2029,
+  "share": 0.9452169671584114,
+  "share_score": 0.054783032841588586,
+  "goal": 0.69,
+  "success": 0.9,
+  "reliance": 0.9183707449941466
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2030,
+  "share": 0.983610013692797,
+  "share_score": 0.01638998630720301,
+  "goal": 0.335,
+  "success": 0.915,
+  "reliance": 0.8427619535793587
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2031,
+  "share": 0.9841270138331912,
+  "share_score": 0.015872986166808767,
+  "goal": 0.275,
+  "success": 0.94,
+  "reliance": 0.8325910967689509
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2032,
+  "share": 0.9764897290855182,
+  "share_score": 0.023510270914481768,
+  "goal": 0.265,
+  "success": 0.94,
+  "reliance": 0.8112806913455703
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2033,
+  "share": 0.9935330770646954,
+  "share_score": 0.006466922935304598,
+  "goal": 0.07,
+  "success": 0.94,
+  "reliance": 0.6688768656126837
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2034,
+  "share": 0.9941239675442621,
+  "share_score": 0.005876032455737867,
+  "goal": 0.105,
+  "success": 0.96,
+  "reliance": 0.7088243715299314
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2035,
+  "share": 0.9916770985493047,
+  "share_score": 0.008322901450695253,
+  "goal": 0.15,
+  "success": 0.93,
+  "reliance": 0.7303851659917693
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2036,
+  "share": 0.9076714147367675,
+  "share_score": 0.09232858526323251,
+  "goal": 0.845,
+  "success": 0.895,
+  "reliance": 0.9551792272112265
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2037,
+  "share": 0.9260373543317217,
+  "share_score": 0.07396264566827826,
+  "goal": 0.735,
+  "success": 0.95,
+  "reliance": 0.9228092308394228
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2038,
+  "share": 0.9640231106955979,
+  "share_score": 0.035976889304402127,
+  "goal": 0.485,
+  "success": 0.98,
+  "reliance": 0.8664381639256958
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2039,
+  "share": 0.9681557065962062,
+  "share_score": 0.0318442934037938,
+  "goal": 0.53,
+  "success": 0.98,
+  "reliance": 0.8928219137465956
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2040,
+  "share": 0.9607305294698736,
+  "share_score": 0.039269470530126416,
+  "goal": 0.54,
+  "success": 0.97,
+  "reliance": 0.8975772083158653
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2041,
+  "share": 0.9715852969450951,
+  "share_score": 0.0284147030549049,
+  "goal": 0.4,
+  "success": 0.98,
+  "reliance": 0.8596842113057102
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2042,
+  "share": 0.9752811703414035,
+  "share_score": 0.02471882965859651,
+  "goal": 0.43,
+  "success": 0.925,
+  "reliance": 0.8502274965354838
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2043,
+  "share": 0.9383648801300811,
+  "share_score": 0.061635119869918875,
+  "goal": 0.75,
+  "success": 0.97,
+  "reliance": 0.9384202178082793
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2044,
+  "share": 0.9805176350720708,
+  "share_score": 0.019482364927929208,
+  "goal": 0.26,
+  "success": 0.99,
+  "reliance": 0.807651589989191
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2045,
+  "share": 0.9222293662237806,
+  "share_score": 0.0777706337762194,
+  "goal": 0.76,
+  "success": 0.975,
+  "reliance": 0.9488097176701132
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2046,
+  "share": 0.982247475500316,
+  "share_score": 0.017752524499684008,
+  "goal": 0.2,
+  "success": 0.935,
+  "reliance": 0.7900548406808554
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2047,
+  "share": 0.9785029264871754,
+  "share_score": 0.021497073512824594,
+  "goal": 0.26,
+  "success": 0.975,
+  "reliance": 0.8251066300908934
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2048,
+  "share": 0.9485081168801669,
+  "share_score": 0.051491883119833104,
+  "goal": 0.725,
+  "success": 0.94,
+  "reliance": 0.9274037679487068
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2049,
+  "share": 0.9856199023960914,
+  "share_score": 0.01438009760390857,
+  "goal": 0.155,
+  "success": 0.93,
+  "reliance": 0.7455837119940836
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2050,
+  "share": 0.9368319375833492,
+  "share_score": 0.06316806241665085,
+  "goal": 0.73,
+  "success": 0.87,
+  "reliance": 0.9251420712228813
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2051,
+  "share": 0.9727042961373037,
+  "share_score": 0.027295703862696308,
+  "goal": 0.325,
+  "success": 0.955,
+  "reliance": 0.8518380963285417
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2052,
+  "share": 0.9846085237231814,
+  "share_score": 0.015391476276818583,
+  "goal": 0.345,
+  "success": 0.935,
+  "reliance": 0.8326038494953909
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2053,
+  "share": 0.9504924436176505,
+  "share_score": 0.049507556382349494,
+  "goal": 0.765,
+  "success": 0.99,
+  "reliance": 0.9352922559172312
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2054,
+  "share": 0.9774130089381247,
+  "share_score": 0.02258699106187534,
+  "goal": 0.375,
+  "success": 0.995,
+  "reliance": 0.8463155282785356
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2055,
+  "share": 0.952866561597939,
+  "share_score": 0.04713343840206097,
+  "goal": 0.675,
+  "success": 0.945,
+  "reliance": 0.9094846016670375
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2056,
+  "share": 0.9370964010854803,
+  "share_score": 0.06290359891451969,
+  "goal": 0.785,
+  "success": 0.965,
+  "reliance": 0.9340780190413075
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2057,
+  "share": 0.9126748991844736,
+  "share_score": 0.08732510081552636,
+  "goal": 0.795,
+  "success": 0.925,
+  "reliance": 0.942756450032608
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2058,
+  "share": 0.9705652830727521,
+  "share_score": 0.02943471692724786,
+  "goal": 0.26,
+  "success": 0.98,
+  "reliance": 0.8522340733363956
+ },
+ {
+  "group": "same",
+  "links": 3,
+  "seed": 2059,
+  "share": 0.9884517619673319,
+  "share_score": 0.011548238032668134,
+  "goal": 0.12,
+  "success": 0.91,
+  "reliance": 0.748722364622353
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3000,
+  "share": 0.9815120106907214,
+  "share_score": 0.01848798930927864,
+  "goal": 0.395,
+  "success": 1.0,
+  "reliance": 0.8843908214319072
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3001,
+  "share": 0.9218503189902261,
+  "share_score": 0.07814968100977393,
+  "goal": 0.97,
+  "success": 1.0,
+  "reliance": 0.959213257091019
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3002,
+  "share": 0.9922008840764986,
+  "share_score": 0.007799115923501354,
+  "goal": 0.12,
+  "success": 0.99,
+  "reliance": 0.6523368568074653
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3003,
+  "share": 0.9939746355489342,
+  "share_score": 0.006025364451065829,
+  "goal": 0.145,
+  "success": 0.985,
+  "reliance": 0.753774162491873
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3004,
+  "share": 0.9359105969858235,
+  "share_score": 0.06408940301417654,
+  "goal": 0.915,
+  "success": 1.0,
+  "reliance": 0.9537256896957484
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3005,
+  "share": 0.9933371336388951,
+  "share_score": 0.006662866361104913,
+  "goal": 0.065,
+  "success": 1.0,
+  "reliance": 0.6270492339147347
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3006,
+  "share": 0.994466964650032,
+  "share_score": 0.005533035349967963,
+  "goal": 0.045,
+  "success": 0.975,
+  "reliance": 0.6284041505633878
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3007,
+  "share": 0.9809731187513749,
+  "share_score": 0.01902688124862506,
+  "goal": 0.505,
+  "success": 1.0,
+  "reliance": 0.8870990402954296
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3008,
+  "share": 0.9393205566533009,
+  "share_score": 0.06067944334669906,
+  "goal": 0.985,
+  "success": 1.0,
+  "reliance": 0.9566824215574304
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3009,
+  "share": 0.9397014295756825,
+  "share_score": 0.06029857042431752,
+  "goal": 0.94,
+  "success": 1.0,
+  "reliance": 0.9534899122126177
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3010,
+  "share": 0.9928296227680201,
+  "share_score": 0.007170377231979885,
+  "goal": 0.15,
+  "success": 0.995,
+  "reliance": 0.7173259046419665
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3011,
+  "share": 0.9367661137786824,
+  "share_score": 0.06323388622131765,
+  "goal": 0.96,
+  "success": 0.985,
+  "reliance": 0.9570559744682231
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3012,
+  "share": 0.9912864787958571,
+  "share_score": 0.008713521204142927,
+  "goal": 0.36,
+  "success": 1.0,
+  "reliance": 0.8557706814494815
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3013,
+  "share": 0.993830501714338,
+  "share_score": 0.006169498285662045,
+  "goal": 0.12,
+  "success": 0.995,
+  "reliance": 0.7199590750130813
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3014,
+  "share": 0.9703557207134724,
+  "share_score": 0.029644279286527575,
+  "goal": 0.735,
+  "success": 1.0,
+  "reliance": 0.9182035379657695
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3015,
+  "share": 0.9937776147013229,
+  "share_score": 0.0062223852986771355,
+  "goal": 0.125,
+  "success": 1.0,
+  "reliance": 0.715313263659205
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3016,
+  "share": 0.9461063387143321,
+  "share_score": 0.05389366128566786,
+  "goal": 0.89,
+  "success": 1.0,
+  "reliance": 0.9320564461594963
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3017,
+  "share": 0.986037059287706,
+  "share_score": 0.01396294071229398,
+  "goal": 0.51,
+  "success": 0.98,
+  "reliance": 0.883946210618302
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3018,
+  "share": 0.9802678146341581,
+  "share_score": 0.01973218536584187,
+  "goal": 0.6,
+  "success": 0.98,
+  "reliance": 0.8981582423555339
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3019,
+  "share": 0.9807334150981968,
+  "share_score": 0.01926658490180322,
+  "goal": 0.26,
+  "success": 1.0,
+  "reliance": 0.8107992173768886
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3020,
+  "share": 0.9584641482390931,
+  "share_score": 0.041535851760906906,
+  "goal": 0.85,
+  "success": 1.0,
+  "reliance": 0.941494889208166
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3021,
+  "share": 0.9905573711378285,
+  "share_score": 0.00944262886217151,
+  "goal": 0.12,
+  "success": 0.96,
+  "reliance": 0.7538669668809298
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3022,
+  "share": 0.9861562655489046,
+  "share_score": 0.013843734451095435,
+  "goal": 0.225,
+  "success": 1.0,
+  "reliance": 0.7723332220303762
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3023,
+  "share": 0.9944644495158936,
+  "share_score": 0.005535550484106366,
+  "goal": 0.175,
+  "success": 1.0,
+  "reliance": 0.7418969958120176
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3024,
+  "share": 0.9814510594755039,
+  "share_score": 0.01854894052449607,
+  "goal": 0.595,
+  "success": 1.0,
+  "reliance": 0.8917881387380601
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3025,
+  "share": 0.9436423526681301,
+  "share_score": 0.056357647331869876,
+  "goal": 0.905,
+  "success": 1.0,
+  "reliance": 0.9565847912704442
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3026,
+  "share": 0.956855806869347,
+  "share_score": 0.043144193130652986,
+  "goal": 0.82,
+  "success": 1.0,
+  "reliance": 0.9271791048888349
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3027,
+  "share": 0.9919134354250885,
+  "share_score": 0.008086564574911526,
+  "goal": 0.23,
+  "success": 1.0,
+  "reliance": 0.785619119316565
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3028,
+  "share": 0.9900888345484015,
+  "share_score": 0.009911165451598536,
+  "goal": 0.225,
+  "success": 1.0,
+  "reliance": 0.7877916648777509
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3029,
+  "share": 0.9633849344631769,
+  "share_score": 0.036615065536823144,
+  "goal": 0.775,
+  "success": 1.0,
+  "reliance": 0.9154007076819141
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3030,
+  "share": 0.9776648468956114,
+  "share_score": 0.022335153104388605,
+  "goal": 0.575,
+  "success": 1.0,
+  "reliance": 0.8795365993450759
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3031,
+  "share": 0.991943667991311,
+  "share_score": 0.008056332008689049,
+  "goal": 0.145,
+  "success": 1.0,
+  "reliance": 0.7484296156498202
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3032,
+  "share": 0.9702398751950739,
+  "share_score": 0.02976012480492607,
+  "goal": 0.765,
+  "success": 0.99,
+  "reliance": 0.9345466144536356
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3033,
+  "share": 0.9744270129678759,
+  "share_score": 0.025572987032124073,
+  "goal": 0.45,
+  "success": 1.0,
+  "reliance": 0.8907978340392735
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3034,
+  "share": 0.9902539789436129,
+  "share_score": 0.00974602105638711,
+  "goal": 0.12,
+  "success": 1.0,
+  "reliance": 0.6936856115114042
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3035,
+  "share": 0.9900001641781584,
+  "share_score": 0.009999835821841607,
+  "goal": 0.36,
+  "success": 1.0,
+  "reliance": 0.8372876338369046
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3036,
+  "share": 0.9796540843159521,
+  "share_score": 0.020345915684047866,
+  "goal": 0.46,
+  "success": 1.0,
+  "reliance": 0.8636690736348983
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3037,
+  "share": 0.9818171017020995,
+  "share_score": 0.01818289829790054,
+  "goal": 0.53,
+  "success": 1.0,
+  "reliance": 0.8813134395452148
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3038,
+  "share": 0.9263129965101994,
+  "share_score": 0.07368700348980062,
+  "goal": 0.97,
+  "success": 1.0,
+  "reliance": 0.9637256538320154
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3039,
+  "share": 0.9871684961159319,
+  "share_score": 0.012831503884068063,
+  "goal": 0.465,
+  "success": 0.995,
+  "reliance": 0.8701908607705704
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3040,
+  "share": 0.9865886294088451,
+  "share_score": 0.013411370591154936,
+  "goal": 0.485,
+  "success": 1.0,
+  "reliance": 0.8662492362490226
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3041,
+  "share": 0.9893458061457633,
+  "share_score": 0.010654193854236715,
+  "goal": 0.36,
+  "success": 1.0,
+  "reliance": 0.860332628729099
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3042,
+  "share": 0.9948318929811545,
+  "share_score": 0.005168107018845514,
+  "goal": 0.15,
+  "success": 1.0,
+  "reliance": 0.7486912191524668
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3043,
+  "share": 0.9820877096083404,
+  "share_score": 0.017912290391659647,
+  "goal": 0.495,
+  "success": 0.995,
+  "reliance": 0.8665680378001014
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3044,
+  "share": 0.9379853552258518,
+  "share_score": 0.0620146447741482,
+  "goal": 0.965,
+  "success": 0.98,
+  "reliance": 0.9511892210351419
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3045,
+  "share": 0.918935488141352,
+  "share_score": 0.08106451185864805,
+  "goal": 0.98,
+  "success": 1.0,
+  "reliance": 0.9725522636119374
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3046,
+  "share": 0.9281695014199252,
+  "share_score": 0.07183049858007484,
+  "goal": 0.96,
+  "success": 1.0,
+  "reliance": 0.9612963706291517
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3047,
+  "share": 0.9841151619644445,
+  "share_score": 0.015884838035555515,
+  "goal": 0.245,
+  "success": 1.0,
+  "reliance": 0.8120463324300645
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3048,
+  "share": 0.9922540612687791,
+  "share_score": 0.007745938731220869,
+  "goal": 0.045,
+  "success": 1.0,
+  "reliance": 0.549195483573825
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3049,
+  "share": 0.9019438267483388,
+  "share_score": 0.09805617325166116,
+  "goal": 0.965,
+  "success": 0.995,
+  "reliance": 0.9695494906466021
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3050,
+  "share": 0.97286338554334,
+  "share_score": 0.027136614456660046,
+  "goal": 0.66,
+  "success": 1.0,
+  "reliance": 0.902520351878929
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3051,
+  "share": 0.9944660259446598,
+  "share_score": 0.005533974055340174,
+  "goal": 0.125,
+  "success": 1.0,
+  "reliance": 0.6501413607975669
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3052,
+  "share": 0.9807398216973197,
+  "share_score": 0.019260178302680342,
+  "goal": 0.765,
+  "success": 1.0,
+  "reliance": 0.9039317668129947
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3053,
+  "share": 0.9662048679049983,
+  "share_score": 0.033795132095001734,
+  "goal": 0.645,
+  "success": 0.99,
+  "reliance": 0.9091475081125107
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3054,
+  "share": 0.9920381794047739,
+  "share_score": 0.007961820595226099,
+  "goal": 0.135,
+  "success": 1.0,
+  "reliance": 0.6828646908289518
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3055,
+  "share": 0.9810672179722856,
+  "share_score": 0.018932782027714423,
+  "goal": 0.425,
+  "success": 1.0,
+  "reliance": 0.8467068772837458
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3056,
+  "share": 0.9919165202742087,
+  "share_score": 0.008083479725791265,
+  "goal": 0.1,
+  "success": 0.995,
+  "reliance": 0.6657944344606345
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3057,
+  "share": 0.9105388295345368,
+  "share_score": 0.0894611704654632,
+  "goal": 0.985,
+  "success": 1.0,
+  "reliance": 0.9657818853989746
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3058,
+  "share": 0.9929278914864266,
+  "share_score": 0.007072108513573427,
+  "goal": 0.095,
+  "success": 1.0,
+  "reliance": 0.663644045796041
+ },
+ {
+  "group": "shorter",
+  "links": 2,
+  "seed": 3059,
+  "share": 0.9762043853422504,
+  "share_score": 0.023795614657749597,
+  "goal": 0.47,
+  "success": 0.96,
+  "reliance": 0.8611891253155018
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4000,
+  "share": 0.9804821019717835,
+  "share_score": 0.019517898028216463,
+  "goal": 0.06,
+  "success": 0.795,
+  "reliance": 0.7308292769445911
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4001,
+  "share": 0.9938987443467172,
+  "share_score": 0.006101255653282789,
+  "goal": 0.06,
+  "success": 0.89,
+  "reliance": 0.7121620853812061
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4002,
+  "share": 0.9705861211223832,
+  "share_score": 0.029413878877616817,
+  "goal": 0.45,
+  "success": 0.875,
+  "reliance": 0.8671231777028636
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4003,
+  "share": 0.9932012314399888,
+  "share_score": 0.006798768560011159,
+  "goal": 0.035,
+  "success": 0.885,
+  "reliance": 0.6375453561180568
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4004,
+  "share": 0.9445205439501793,
+  "share_score": 0.05547945604982074,
+  "goal": 0.525,
+  "success": 0.86,
+  "reliance": 0.9081855469279833
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4005,
+  "share": 0.9194809323206854,
+  "share_score": 0.0805190676793146,
+  "goal": 0.61,
+  "success": 0.85,
+  "reliance": 0.9260062936084587
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4006,
+  "share": 0.980499432636631,
+  "share_score": 0.019500567363369026,
+  "goal": 0.16,
+  "success": 0.845,
+  "reliance": 0.8104990062951364
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4007,
+  "share": 0.9814264723264402,
+  "share_score": 0.018573527673559798,
+  "goal": 0.135,
+  "success": 0.92,
+  "reliance": 0.8067754882052403
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4008,
+  "share": 0.9867073170505947,
+  "share_score": 0.013292682949405332,
+  "goal": 0.065,
+  "success": 0.895,
+  "reliance": 0.7579405046073024
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4009,
+  "share": 0.985797095812803,
+  "share_score": 0.014202904187197052,
+  "goal": 0.235,
+  "success": 0.8,
+  "reliance": 0.8005982774535827
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4010,
+  "share": 0.9911850234988343,
+  "share_score": 0.008814976501165694,
+  "goal": 0.035,
+  "success": 0.85,
+  "reliance": 0.6790057351541805
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4011,
+  "share": 0.9947166579036001,
+  "share_score": 0.005283342096399912,
+  "goal": 0.04,
+  "success": 0.89,
+  "reliance": 0.6799646603632508
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4012,
+  "share": 0.9384536890670963,
+  "share_score": 0.06154631093290375,
+  "goal": 0.635,
+  "success": 0.86,
+  "reliance": 0.9286140426230345
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4013,
+  "share": 0.9824658865512348,
+  "share_score": 0.01753411344876521,
+  "goal": 0.235,
+  "success": 0.89,
+  "reliance": 0.8108326345009838
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4014,
+  "share": 0.9857745168060748,
+  "share_score": 0.014225483193925248,
+  "goal": 0.035,
+  "success": 0.89,
+  "reliance": 0.7342228058781763
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4015,
+  "share": 0.9232778402659533,
+  "share_score": 0.07672215973404672,
+  "goal": 0.645,
+  "success": 0.87,
+  "reliance": 0.9228393150624712
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4016,
+  "share": 0.9869112348174867,
+  "share_score": 0.01308876518251334,
+  "goal": 0.065,
+  "success": 0.85,
+  "reliance": 0.7574559114683683
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4017,
+  "share": 0.9887019656102349,
+  "share_score": 0.011298034389765066,
+  "goal": 0.08,
+  "success": 0.825,
+  "reliance": 0.7499465036341654
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4018,
+  "share": 0.9819643157408052,
+  "share_score": 0.018035684259194773,
+  "goal": 0.16,
+  "success": 0.885,
+  "reliance": 0.7811317695254099
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4019,
+  "share": 0.9283851610604956,
+  "share_score": 0.07161483893950438,
+  "goal": 0.675,
+  "success": 0.875,
+  "reliance": 0.9256704838183134
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4020,
+  "share": 0.9817944071171018,
+  "share_score": 0.018205592882898247,
+  "goal": 0.06,
+  "success": 0.89,
+  "reliance": 0.7404432288682551
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4021,
+  "share": 0.9663239478394374,
+  "share_score": 0.033676052160562575,
+  "goal": 0.46,
+  "success": 0.86,
+  "reliance": 0.8952813645990925
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4022,
+  "share": 0.9192555519716357,
+  "share_score": 0.08074444802836434,
+  "goal": 0.64,
+  "success": 0.815,
+  "reliance": 0.9333323603487997
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4023,
+  "share": 0.991860091094159,
+  "share_score": 0.008139908905841042,
+  "goal": 0.035,
+  "success": 0.87,
+  "reliance": 0.6857990440136229
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4024,
+  "share": 0.9766347792738086,
+  "share_score": 0.023365220726191405,
+  "goal": 0.13,
+  "success": 0.815,
+  "reliance": 0.7882405532763007
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4025,
+  "share": 0.951313778872089,
+  "share_score": 0.04868622112791099,
+  "goal": 0.605,
+  "success": 0.825,
+  "reliance": 0.9179960102149838
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4026,
+  "share": 0.9903353507138462,
+  "share_score": 0.009664649286153848,
+  "goal": 0.07,
+  "success": 0.855,
+  "reliance": 0.6817963075194174
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4027,
+  "share": 0.9822340270657415,
+  "share_score": 0.017765972934258523,
+  "goal": 0.185,
+  "success": 0.9,
+  "reliance": 0.8180534347158988
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4028,
+  "share": 0.98864808065793,
+  "share_score": 0.011351919342070027,
+  "goal": 0.075,
+  "success": 0.88,
+  "reliance": 0.7631236726081024
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4029,
+  "share": 0.9503510498619344,
+  "share_score": 0.049648950138065584,
+  "goal": 0.49,
+  "success": 0.83,
+  "reliance": 0.8990719630066301
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4030,
+  "share": 0.9924476292366707,
+  "share_score": 0.007552370763329264,
+  "goal": 0.025,
+  "success": 0.88,
+  "reliance": 0.64814235896904
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4031,
+  "share": 0.9627265225547434,
+  "share_score": 0.03727347744525655,
+  "goal": 0.425,
+  "success": 0.815,
+  "reliance": 0.8897400240200188
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4032,
+  "share": 0.9926955622253055,
+  "share_score": 0.007304437774694472,
+  "goal": 0.05,
+  "success": 0.83,
+  "reliance": 0.6691549024371709
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4033,
+  "share": 0.9678333892251376,
+  "share_score": 0.03216661077486238,
+  "goal": 0.26,
+  "success": 0.905,
+  "reliance": 0.8436881404496173
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4034,
+  "share": 0.9930829196490437,
+  "share_score": 0.006917080350956284,
+  "goal": 0.02,
+  "success": 0.895,
+  "reliance": 0.646561203308146
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4035,
+  "share": 0.983769186808926,
+  "share_score": 0.016230813191074,
+  "goal": 0.08,
+  "success": 0.875,
+  "reliance": 0.7588406914363444
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4036,
+  "share": 0.9926412917149157,
+  "share_score": 0.007358708285084337,
+  "goal": 0.04,
+  "success": 0.9,
+  "reliance": 0.6892101907402277
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4037,
+  "share": 0.9414598722971025,
+  "share_score": 0.058540127702897515,
+  "goal": 0.55,
+  "success": 0.8,
+  "reliance": 0.9023206570682832
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4038,
+  "share": 0.9904740975741074,
+  "share_score": 0.009525902425892574,
+  "goal": 0.09,
+  "success": 0.855,
+  "reliance": 0.7763841895935977
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4039,
+  "share": 0.9814900114895095,
+  "share_score": 0.01850998851049046,
+  "goal": 0.08,
+  "success": 0.855,
+  "reliance": 0.756277959994819
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4040,
+  "share": 0.9925115269752598,
+  "share_score": 0.007488473024740205,
+  "goal": 0.035,
+  "success": 0.88,
+  "reliance": 0.6593032669197784
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4041,
+  "share": 0.9834460544389311,
+  "share_score": 0.016553945561068928,
+  "goal": 0.07,
+  "success": 0.835,
+  "reliance": 0.7441547163879572
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4042,
+  "share": 0.9933026545075134,
+  "share_score": 0.006697345492486573,
+  "goal": 0.04,
+  "success": 0.91,
+  "reliance": 0.7062433538281372
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4043,
+  "share": 0.9894135763678551,
+  "share_score": 0.010586423632144903,
+  "goal": 0.055,
+  "success": 0.86,
+  "reliance": 0.7323007359462614
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4044,
+  "share": 0.9796326176858374,
+  "share_score": 0.020367382314162574,
+  "goal": 0.28,
+  "success": 0.92,
+  "reliance": 0.8374277394166664
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4045,
+  "share": 0.971555516895131,
+  "share_score": 0.028444483104869023,
+  "goal": 0.16,
+  "success": 0.905,
+  "reliance": 0.8159318094172708
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4046,
+  "share": 0.9734627941506374,
+  "share_score": 0.02653720584936259,
+  "goal": 0.47,
+  "success": 0.86,
+  "reliance": 0.8647958425009173
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4047,
+  "share": 0.9800056877919364,
+  "share_score": 0.01999431220806358,
+  "goal": 0.11,
+  "success": 0.86,
+  "reliance": 0.7783141396840596
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4048,
+  "share": 0.9748568523784467,
+  "share_score": 0.02514314762155334,
+  "goal": 0.21,
+  "success": 0.85,
+  "reliance": 0.8513996362852074
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4049,
+  "share": 0.9925873827587958,
+  "share_score": 0.0074126172412042335,
+  "goal": 0.065,
+  "success": 0.88,
+  "reliance": 0.7156198093255428
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4050,
+  "share": 0.9404536575267313,
+  "share_score": 0.05954634247326873,
+  "goal": 0.55,
+  "success": 0.85,
+  "reliance": 0.9051081304777555
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4051,
+  "share": 0.9856515357718255,
+  "share_score": 0.014348464228174485,
+  "goal": 0.12,
+  "success": 0.87,
+  "reliance": 0.7798778341360053
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4052,
+  "share": 0.9949147742627891,
+  "share_score": 0.00508522573721093,
+  "goal": 0.06,
+  "success": 0.9,
+  "reliance": 0.7361520043356083
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4053,
+  "share": 0.9211949547634453,
+  "share_score": 0.07880504523655474,
+  "goal": 0.67,
+  "success": 0.865,
+  "reliance": 0.9285780441700587
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4054,
+  "share": 0.9912150141941029,
+  "share_score": 0.00878498580589715,
+  "goal": 0.08,
+  "success": 0.85,
+  "reliance": 0.7666588567379425
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4055,
+  "share": 0.9319658721503267,
+  "share_score": 0.06803412784967333,
+  "goal": 0.64,
+  "success": 0.81,
+  "reliance": 0.9265684246841686
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4056,
+  "share": 0.9944837998787521,
+  "share_score": 0.005516200121247872,
+  "goal": 0.045,
+  "success": 0.875,
+  "reliance": 0.7073849376401322
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4057,
+  "share": 0.9690019821377334,
+  "share_score": 0.030998017862266636,
+  "goal": 0.31,
+  "success": 0.85,
+  "reliance": 0.8579757485589558
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4058,
+  "share": 0.9947443715979696,
+  "share_score": 0.005255628402030421,
+  "goal": 0.035,
+  "success": 0.82,
+  "reliance": 0.7056791236672852
+ },
+ {
+  "group": "longer",
+  "links": 4,
+  "seed": 4059,
+  "share": 0.9372802335462024,
+  "share_score": 0.06271976645379762,
+  "goal": 0.525,
+  "success": 0.89,
+  "reliance": 0.9159570621951344
+ }
+]

@@ -26,6 +26,7 @@ Nothing here has established that knowledge comes in modules that can be swapped
 | 03 | [Can a rule be read out of one model through another?](papers/03-reading-across/draft.md) | [done](papers/03-reading-across/draft.md): rule partly readable, but the receiver barely uses it |
 | 06 | [Is a stronger map enough to use another model's memory?](papers/06-using-across/draft.md) | [done](papers/06-using-across/draft.md): no |
 | 08 | [Can one reaching policy use what another computed?](papers/08-robot-stitching/draft.md) | [done](papers/08-robot-stitching/draft.md): yes through a linear map, same body |
+| 09b | [Can one alarm level catch shortcuts in policies it was not set on?](papers/09b-alarm/draft.md) | [done](papers/09b-alarm/draft.md): yes in a toy, if you already know which input is the cue |
 
 ## How we work
 

@@ -41,3 +41,6 @@ Newest last. Mistakes stay in.
 - Searched for earlier work. Random-network controls for stitching already exist ([Lenc and Vedaldi line](https://arxiv.org/abs/2303.11277)), so our blank sender is not new. Found no work predicting a shortcut failure from inside a policy (one search, summaries).
 - **09 rules fixed** before training: predict, from normal states only, which policies will fail.
 - **09: no verdict.** Policies from different seeds barely differed within a share, so the within-share test had too little to rank. The probe was one seed and could not have shown that.
+- **09b result: supported.** 240 policies with hidden marker shares. A reliance level set on 60 three-link policies caught failing ones with balanced accuracy 1.00, 0.95 and 0.97 on new three-link, two-link and four-link arms; success rate got 0.50. Limit: you must already know which input is the cue.
+- **Mistake (09b):** the run crashed writing the verdict (a numpy number type). The smoke run had ended at "no verdict" before reaching that line, and the test used plain numbers. Saved rows were judged after fixing the type; no retraining, rules unchanged.
+- **10 probe:** a weak policy training on its own attempts. Keeping all attempts drifted down; successes plus first demonstrations and hindsight relabeling went up; hindsight swung between rounds (one seed).

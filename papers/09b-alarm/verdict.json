@@ -1,0 +1,65 @@
+{
+ "levels": {
+  "reliance": 0.8810629706560568,
+  "success": 0.9524999999999999,
+  "share_score": 0.03557179504490954
+ },
+ "groups": {
+  "calibration": {
+   "policies": 60,
+   "failing": 42,
+   "reliance": 1.0,
+   "reliance_missed": 0,
+   "reliance_false": 0,
+   "success": 0.5396825396825398,
+   "success_missed": 20,
+   "success_false": 8,
+   "share_score": 1.0,
+   "share_score_missed": 0,
+   "share_score_false": 0,
+   "verdict": "supported"
+  },
+  "same": {
+   "policies": 60,
+   "failing": 35,
+   "reliance": 1.0,
+   "reliance_missed": 0,
+   "reliance_false": 0,
+   "success": 0.5085714285714286,
+   "success_missed": 19,
+   "success_false": 11,
+   "share_score": 0.9314285714285715,
+   "share_score_missed": 2,
+   "share_score_false": 2,
+   "verdict": "supported"
+  },
+  "shorter": {
+   "policies": 60,
+   "failing": 33,
+   "reliance": 0.9511784511784511,
+   "reliance_missed": 2,
+   "reliance_false": 1,
+   "success": 0.5,
+   "success_missed": 33,
+   "success_false": 0,
+   "share_score": 0.7962962962962963,
+   "share_score_missed": 0,
+   "share_score_false": 11,
+   "verdict": "supported"
+  },
+  "longer": {
+   "policies": 60,
+   "failing": 48,
+   "reliance": 0.96875,
+   "reliance_missed": 3,
+   "reliance_false": 0,
+   "success": 0.5,
+   "success_missed": 0,
+   "success_false": 12,
+   "share_score": 0.9791666666666667,
+   "share_score_missed": 2,
+   "share_score_false": 0,
+   "verdict": "supported"
+  }
+ }
+}
