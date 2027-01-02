@@ -28,6 +28,7 @@ Nothing here has established that knowledge comes in modules that can be swapped
 | 08 | [Can one reaching policy use what another computed?](papers/08-robot-stitching/draft.md) | [done](papers/08-robot-stitching/draft.md): yes through a linear map, same body |
 | 09b | [Can one alarm level catch shortcuts in policies it was not set on?](papers/09b-alarm/draft.md) | [done](papers/09b-alarm/draft.md): yes in a toy, if you already know which input is the cue |
 | 10 | [When a learner trains on its own checked attempts, why does it slip back?](papers/10-own-success/draft.md) | [done](papers/10-own-success/draft.md): mostly weight jitter; a running average steadies and lifts it (replicates Block et al. 2023) |
+| 11 | [Can a model reason with a fact moved from another model?](papers/11-use-a-moved-fact/draft.md) | [done](papers/11-use-a-moved-fact/draft.md): yes in tiny models, using its own knowledge for the second step |
 
 ## How we work
 

@@ -47,3 +47,5 @@ Newest last. Mistakes stay in.
 - **10 result: all supported.** 12 new seeds. A running average of the weights ended 8 points higher than none and cut the largest drop from 7.5 to 3; letting it also collect the data added 3 (barely over the line); checked data still mattered. The drops are mostly weight jitter, not data going bad.
 - **Mistake (10):** searched prior work after the run. Block et al. 2023 (arXiv 2310.11428) had already shown that SGD noise makes policy reward oscillate and that averaging fixes it. Write-up and slide now call ours a replication.
 - **Averaging on the language loop (probe): nothing.** Experiment 01 had no drops to stop, and averaging saved checkpoints did not raise its end level.
+- Reading pass before building: picked an untested question from a few searches (two-step use of a moved fact).
+- **11 result: all supported.** Facts moved by a linear map are used in two-step questions through the receiver's own geography (84%, sender's 4%). After layer 2 the receiver uses a fact it mostly cannot name; within-country confusion does not explain it.

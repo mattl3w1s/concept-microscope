@@ -1,0 +1,33 @@
+world 10 done at 160s
+world 11 done at 356s
+world 12 done at 553s
+world 13 done at 742s
+world 14 done at 938s
+world 15 done at 1135s
+world 16 done at 1331s
+world 17 done at 1528s
+world 18 done at 1725s
+world 19 done at 1921s
+{
+ "H1": {
+  "verdict": "supported",
+  "one": 0.64,
+  "blank": 0.05
+ },
+ "H2": {
+  "verdict": "supported",
+  "receiver_table": 0.843,
+  "sender_table": 0.038,
+  "blank": 0.183
+ },
+ "H3": {
+  "verdict": "supported",
+  "wins": 17,
+  "one_l2": 0.175,
+  "two_l2": 0.75
+ },
+ "reported": {
+  "wrong_city_right_country_l2": 0.308,
+  "two_step_l1": 0.85
+ }
+}
