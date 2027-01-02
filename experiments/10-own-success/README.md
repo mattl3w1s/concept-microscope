@@ -8,3 +8,5 @@ One seed, so only directions:
 - Hindsight relabeling (a miss counts as a reach to where the arm ended) rose to about 0.30, then swung between 0.18 and 0.30.
 
 Both methods are known ([GCSL](https://arxiv.org/abs/1912.06088), self-imitation). The open part for this program is the swinging: what makes a learner that only trains on verified data get worse from one round to the next, and does anything simple stop it. Next: several seeds, to see whether the swings are real and repeatable.
+
+Confirmed on seeds 20 to 31: see [the write-up](../../papers/10-own-success/draft.md) and [rules](RULES.md).

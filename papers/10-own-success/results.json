@@ -1,0 +1,33 @@
+{
+ "H1": {
+  "verdict": "supported",
+  "wins": 11,
+  "median_gain": 0.084
+ },
+ "H2": {
+  "verdict": "supported",
+  "wins": 10,
+  "median_gain": 0.033
+ },
+ "H3": {
+  "verdict": "supported",
+  "wins": 12,
+  "median_gain": 0.089
+ },
+ "median_largest_drop": {
+  "hindsight-all": 0.075,
+  "hindsight-all-readout": 0.025,
+  "hindsight-all-averaged": 0.03,
+  "successes-averaged": 0.02,
+  "everything": 0.03,
+  "everything-averaged": 0.02
+ },
+ "median_end": {
+  "hindsight-all": 0.25,
+  "hindsight-all-readout": 0.294,
+  "hindsight-all-averaged": 0.335,
+  "successes-averaged": 0.152,
+  "everything": 0.037,
+  "everything-averaged": 0.06
+ }
+}
