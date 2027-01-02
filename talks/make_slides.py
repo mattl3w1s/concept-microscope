@@ -1,4 +1,5 @@
 import json
+import re
 import statistics, math, pathlib, random
 ROOT = pathlib.Path(__file__).resolve().parents[1] / "runs/deck/project"
 (ROOT / "slides").mkdir(parents=True, exist_ok=True)
@@ -34,7 +35,7 @@ p {{ font-size:32px; line-height:1.4; margin:0; }}
 .todo {{ box-sizing:border-box; border:2px dashed {AMBER}; border-radius:2px; padding:32px; }}
 """
 order, sections = [], {}
-ROMAN = "I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX XXI XXII".split()
+ROMAN = "I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX XXI XXII XXIII".split()
 def frame(n):
     ticks = "".join(f'<line x1="{x}" y1="8" x2="{x}" y2="{20 if x%200==0 else 14}" stroke="{PAPER}" stroke-width="1"/>' for x in range(40, 1840, 40))
     return (f'<svg data-alt="decorative" style="position:absolute;left:28px;top:28px" width="1864" height="1024" viewBox="0 0 1864 1024">'
@@ -344,9 +345,31 @@ def shortcut_curves():
 
 slide("quiet", head("EXPERIMENT 5 · SHORTCUTS", "Perfect until the marker moves", "A marker usually sat on the goal during training. Across: how often it did. Eight policies each, medians.")
   + shortcut_curves()
-  + lab(128, 790, 1664, "<b>Ordinary testing sees nothing.</b> Predicting failure policy by policy: no verdict.", f"color:{ROSE};font-size:40px")
+  + lab(128, 790, 1664, "<b>Ordinary testing sees nothing.</b> A follow-up alarm works, if you know the suspect input.", f"color:{ROSE};font-size:40px")
   + foot("One toy arm with a planted cue · shortcut learning is long known · the score was not the pre-set test"),
-  "The reliance score falls in step but is badly calibrated: 0.71 for a policy that reaches one goal in ten. The pre-set test could not be judged, so show this as an observation.")
+  "The reliance score falls in step but is badly calibrated: 0.71 for a policy that reaches one goal in ten. The pre-set test here could not be judged. The follow-up with hidden shares passed: a reliance level set on one group of policies caught failing ones in others (balanced accuracy 0.95 to 1.00), but you must already know which input is the cue.")
+
+def steady_curves():
+    logs = sorted((pathlib.Path(__file__).resolve().parents[1] / "experiments/10-own-success/confirm").glob("*.txt"))
+    runs = {}
+    for log in logs:
+        for name, round_, value in re.findall(r"^(\S+)\s+round (\d+): ([\d.]+)", log.read_text(), re.M):
+            runs.setdefault(name, {}).setdefault(int(round_), []).append(float(value))
+    x = lambda i: 110 + i * 82
+    y = lambda v: 310 - v * 700
+    out = "".join(f'<line x1="90" x2="1422" y1="{y(v)}" y2="{y(v)}" stroke="{DIM}" stroke-dasharray="3 7"/><text x="78" y="{y(v)+8}" text-anchor="end" font-size="24" fill="{PAPER}">{v:.0%}</text>' for v in (0, .2, .4))
+    for key, color, name in (("hindsight-all-averaged", TEAL, "averaged weights"), ("hindsight-all", AMBER, "plain"), ("everything", ROSE, "nothing checked")):
+        pts = [(x(i), y(statistics.median(runs[key][i]))) for i in range(17)]
+        out += f'<polyline points="{" ".join(f"{a},{b:.0f}" for a, b in pts)}" fill="none" stroke="{color}" stroke-width="5"/>'
+        out += f'<text x="1438" y="{pts[-1][1]+8:.0f}" font-size="24" fill="{color}">{name}</text>'
+    out += "".join(f'<text x="{x(i)}" y="345" text-anchor="middle" font-size="24" fill="{PAPER}">{i}</text>' for i in range(0, 17, 4))
+    return svg(128, 390, 1790, 360, out, "Over sixteen rounds of training on its own attempts, a policy with averaged weights climbs highest and most smoothly, the plain one climbs lower and unevenly, and one that keeps unchecked attempts falls")
+
+slide("steady", head("EXPERIMENT 6 · LEARNING FROM ITSELF", "Slipping back is mostly jitter", "A weak policy trains on its own attempts, round after round. Median success of twelve runs:")
+  + steady_curves()
+  + lab(128, 790, 1664, "<b>A running average of the weights</b> climbs higher, with smaller setbacks.", f"color:{ROSE};font-size:40px")
+  + foot("One toy arm, success still low · weight averaging and hindsight relabeling are long known · pre-set tests passed"),
+  "The setbacks are within single runs, so medians of the plain line look smoother than each run: median largest one-round drop 7.5 points against 3. Checking what is kept still matters: unchecked falls from 7 percent to 4.")
 
 slide("close", '<div style="position:absolute;left:128px;top:250px;width:1100px"><p class="eyebrow">WHERE THIS IS GOING</p><h1 class="rise">“I know kung fu.”</h1><p class="lead rise d2" style="font-size:44px">Not yet. First: what exactly would be loaded, and how would we know it was understanding?</p><p class="rise d4" style="margin-top:48px">Code, rules and mistakes, in the open:<br>github.com/mattl3w1s/concept-microscope</p></div>'
   + svg(1200, 200, 620, 680, net(310, 340, 280, AMBER, 1), "A turning constellation")
