@@ -1,0 +1,36 @@
+successes        round 0: 0.12  quarters 0.15 0.19 0.02 0.14  kept 39
+successes        round 1: 0.09  quarters 0.09 0.10 0.02 0.14  kept 38
+successes        round 2: 0.10  quarters 0.15 0.11 0.05 0.11  kept 34
+successes        round 3: 0.11  quarters 0.13 0.13 0.04 0.14  kept 36
+successes        round 4: 0.12  quarters 0.10 0.16 0.04 0.18  kept 53
+successes        round 5: 0.13  quarters 0.10 0.19 0.03 0.21  kept 34
+successes        round 6: 0.13  quarters 0.12 0.18 0.05 0.20  kept 53
+successes        round 7: 0.13  quarters 0.15 0.16 0.05 0.18  kept 57
+successes        round 8: 0.14  quarters 0.13 0.18 0.06 0.19
+successes+demos  round 0: 0.12  quarters 0.15 0.19 0.02 0.14  kept 39
+successes+demos  round 1: 0.10  quarters 0.09 0.16 0.02 0.14  kept 45
+successes+demos  round 2: 0.11  quarters 0.12 0.11 0.03 0.20  kept 34
+successes+demos  round 3: 0.12  quarters 0.11 0.16 0.05 0.18  kept 42
+successes+demos  round 4: 0.10  quarters 0.10 0.13 0.04 0.14  kept 45
+successes+demos  round 5: 0.15  quarters 0.21 0.11 0.06 0.22  kept 42
+successes+demos  round 6: 0.16  quarters 0.23 0.16 0.06 0.18  kept 46
+successes+demos  round 7: 0.15  quarters 0.19 0.14 0.03 0.26  kept 45
+successes+demos  round 8: 0.20  quarters 0.31 0.18 0.05 0.27
+everything       round 0: 0.12  quarters 0.15 0.19 0.02 0.14  kept 400
+everything       round 1: 0.09  quarters 0.08 0.16 0.02 0.09  kept 400
+everything       round 2: 0.10  quarters 0.07 0.18 0.03 0.15  kept 400
+everything       round 3: 0.12  quarters 0.10 0.22 0.05 0.14  kept 400
+everything       round 4: 0.08  quarters 0.09 0.13 0.02 0.09  kept 400
+everything       round 5: 0.09  quarters 0.09 0.19 0.03 0.07  kept 400
+everything       round 6: 0.07  quarters 0.07 0.14 0.02 0.04  kept 400
+everything       round 7: 0.05  quarters 0.04 0.12 0.00 0.04  kept 400
+everything       round 8: 0.08  quarters 0.09 0.16 0.03 0.04
+hindsight        round 0: 0.12  quarters 0.15 0.19 0.02 0.14  kept 400
+hindsight        round 1: 0.16  quarters 0.14 0.26 0.13 0.10  kept 400
+hindsight        round 2: 0.23  quarters 0.13 0.34 0.18 0.29  kept 400
+hindsight        round 3: 0.26  quarters 0.29 0.22 0.22 0.31  kept 400
+hindsight        round 4: 0.26  quarters 0.29 0.26 0.19 0.30  kept 400
+hindsight        round 5: 0.26  quarters 0.30 0.24 0.18 0.30  kept 400
+hindsight        round 6: 0.18  quarters 0.19 0.11 0.19 0.24  kept 400
+hindsight        round 7: 0.30  quarters 0.31 0.35 0.21 0.34  kept 400
+hindsight        round 8: 0.18  quarters 0.16 0.10 0.16 0.32
